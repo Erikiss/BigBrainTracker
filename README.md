@@ -120,7 +120,7 @@ Er schreibt `report.md`,
 | ------------------------ | -------- | ------------------------------------------- |
 | `LOOKBACK_DAYS`          | `14`     | Suchfenster arXiv in Tagen                  |
 | `OPENALEX_LOOKBACK_DAYS` | `45`     | Suchfenster OpenAlex in Tagen               |
-| `OPENALEX_MAILTO`        | –        | E-Mail für den schnelleren „polite pool“ von OpenAlex; im Repo als Secret `OPENALEX_MAILTO` hinterlegbar (optional) |
+| `OPENALEX_MAILTO`        | –        | E-Mail für den schnelleren „polite pool“ von OpenAlex; als Secret `OPENALEX_MAILTO` im Repo empfohlen, um Drosselung zu vermeiden |
 
 ## Projektstruktur
 

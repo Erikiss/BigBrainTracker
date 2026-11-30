@@ -179,6 +179,31 @@ class OpenAlexTests(unittest.TestCase):
         # Namensabgleich ist bei ID-Filter abgeschaltet -> alle frischen Werke bleiben
         self.assertEqual(len(publications), 3)
 
+    def test_fetch_retries_transient_rate_limits(self):
+        limited = requests.Response()
+        limited.status_code = 429
+        limited.url = openalex.API_URL
+        success = requests.Response()
+        success.status_code = 200
+        success.url = openalex.API_URL
+        success._content = b'{"results":[]}'
+
+        with mock.patch.object(
+            openalex.http._session, "get",
+            side_effect=[limited, limited, limited, limited, success],
+        ) as get, mock.patch.object(openalex.http.time, "sleep") as sleep:
+            publications = openalex.fetch(
+                Researcher(name="Karl Friston", openalex_id="A5000000001"),
+                cutoff=dt.date(2026, 6, 1),
+            )
+
+        self.assertEqual(publications, [])
+        self.assertEqual(get.call_count, 5)
+        self.assertEqual(
+            [call.args[0] for call in sleep.call_args_list],
+            [5.0, 10.0, 20.0, 40.0],
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

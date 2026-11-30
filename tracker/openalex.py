@@ -15,6 +15,8 @@ from .names import matches
 API_URL = "https://api.openalex.org/works"
 MIN_INTERVAL_SECONDS = 1.0
 PER_PAGE = 50
+HTTP_RETRIES = 5
+HTTP_BACKOFF_SECONDS = 5.0
 
 _SELECT = "id,display_name,publication_date,doi,primary_location,authorships"
 
@@ -75,7 +77,12 @@ def fetch(person: Researcher, cutoff: dt.date) -> list[Publication]:
         }
         if mailto:
             params["mailto"] = mailto
-        payload = http.get(API_URL, params=params).json()
+        payload = http.get(
+            API_URL,
+            params=params,
+            retries=HTTP_RETRIES,
+            backoff=HTTP_BACKOFF_SECONDS,
+        ).json()
         for work in payload.get("results") or []:
             date_text = work.get("publication_date") or ""
             title = " ".join((work.get("display_name") or "").split())
