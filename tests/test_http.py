@@ -23,7 +23,23 @@ class HttpTests(unittest.TestCase):
         self.assertIs(result, success)
         sleep.assert_called_once_with(30.0)
 
-    def test_long_retry_after_fails_without_waiting(self):
+    def test_retry_after_within_limit_is_respected(self):
+        limited = requests.Response()
+        limited.status_code = 429
+        limited.url = "https://example.com"
+        limited.headers["Retry-After"] = "80"
+        success = requests.Response()
+        success.status_code = 200
+        success.url = "https://example.com"
+
+        with mock.patch.object(http._session, "get", side_effect=[limited, success]), \
+                mock.patch.object(http.time, "sleep") as sleep:
+            result = http.get("https://example.com", retries=1, backoff=2)
+
+        self.assertIs(result, success)
+        sleep.assert_called_once_with(80.0)
+
+    def test_retry_after_over_limit_fails_without_waiting(self):
         limited = requests.Response()
         limited.status_code = 429
         limited.url = "https://example.com"
