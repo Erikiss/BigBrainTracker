@@ -15,6 +15,8 @@ from .names import matches
 API_URL = "https://export.arxiv.org/api/query"
 MIN_INTERVAL_SECONDS = 3.0   # arXiv bittet um max. 1 Anfrage alle 3 Sekunden
 MAX_RESULTS = 50
+HTTP_RETRIES = 5
+HTTP_BACKOFF_SECONDS = 3.0
 
 _ATOM = "{http://www.w3.org/2005/Atom}"
 _ID_RE = re.compile(r"arxiv\.org/abs/(?P<id>.+?)(?:v\d+)?$")
@@ -51,7 +53,7 @@ def fetch(person: Researcher, cutoff: dt.date) -> list[Publication]:
             "sortOrder": "descending",
             "start": "0",
             "max_results": str(MAX_RESULTS),
-        })
+        }, retries=HTTP_RETRIES, backoff=HTTP_BACKOFF_SECONDS)
         root = ET.fromstring(response.content)
         for entry in root.iter(f"{_ATOM}entry"):
             id_match = _ID_RE.search((entry.findtext(f"{_ATOM}id") or "").strip())
