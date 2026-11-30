@@ -110,7 +110,8 @@ python -m unittest discover -s tests                           # Tests
 ```
 
 Die Dauer eines vollen Laufs (`python -m tracker`) wächst mit der Zahl der
-Personen und Namensvarianten (arXiv: 1 Anfrage / 3 s). Er schreibt `report.md`,
+Personen (arXiv: 1 Anfrage / 3 s; Namensvarianten werden gemeinsam gesucht).
+Er schreibt `report.md`,
 `report_title.txt` (beide git-ignoriert), `LATEST.md` und `data/seen.json`.
 
 ### Konfiguration

@@ -107,8 +107,10 @@ class ArxivTests(unittest.TestCase):
         person = Researcher(name="Quoc Le", aliases=("Quoc V. Le",))
         with mock.patch.object(arxiv.http, "get", return_value=_FakeResponse(ARXIV_FEED)) as get:
             publications = arxiv.fetch(person, cutoff=dt.date(2026, 7, 1))
-        # eine Anfrage je Suchname, Ergebnisse per ID dedupliziert
-        self.assertEqual(get.call_count, len(person.query_names()))
+        get.assert_called_once()
+        query = get.call_args.kwargs["params"]["search_query"]
+        for name in person.query_names():
+            self.assertIn(f'au:"{name}"', query)
         self.assertEqual(len(publications), 1)
         publication = publications[0]
         self.assertEqual(publication.pid, "arxiv:2507.01234")

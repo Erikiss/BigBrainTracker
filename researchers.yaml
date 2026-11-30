@@ -3,7 +3,7 @@
 #
 # Format je Eintrag:
 #   name:             Anzeigename, wird auch als Suchanfrage verwendet
-#   aliases:          weitere Schreibweisen (zusätzliche Suchanfragen + Namensabgleich),
+#   aliases:          weitere Schreibweisen (gemeinsame Suche + Namensabgleich),
 #                     z. B. Varianten mit mittlerem Initial ("Quoc V. Le")
 #   categories:       Tags, nur für die Gruppierung im Report
 #   sources:          Teilmenge von [arxiv, openalex]; Standard: beide.

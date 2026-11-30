@@ -45,53 +45,53 @@ def _matches_categories(person: Researcher, categories: list[str]) -> bool:
 def fetch(person: Researcher, cutoff: dt.date) -> list[Publication]:
     """Neueste arXiv-Einreichungen von ``person`` ab ``cutoff`` (einschließlich)."""
     found: dict[str, Publication] = {}
-    for query_name in person.query_names():
-        _throttle()
-        response = http.get(API_URL, params={
-            "search_query": f'au:"{query_name}"',
-            "sortBy": "submittedDate",
-            "sortOrder": "descending",
-            "start": "0",
-            "max_results": str(MAX_RESULTS),
-        }, retries=HTTP_RETRIES, backoff=HTTP_BACKOFF_SECONDS)
-        root = ET.fromstring(response.content)
-        for entry in root.iter(f"{_ATOM}entry"):
-            id_match = _ID_RE.search((entry.findtext(f"{_ATOM}id") or "").strip())
-            published_text = (entry.findtext(f"{_ATOM}published") or "").strip()
-            if not id_match or not published_text:
-                continue
-            published = dt.datetime.fromisoformat(published_text.replace("Z", "+00:00")).date()
-            if published < cutoff:
-                # Sortierung folgt dem Datum der letzten Version; ältere
-                # Erstveröffentlichungen können dazwischen liegen -> weiter prüfen.
-                continue
-            authors = [
-                author.findtext(f"{_ATOM}name") or ""
-                for author in entry.findall(f"{_ATOM}author")
-            ]
-            if not any(matches(author, person.search_names()) for author in authors):
-                continue
-            categories = [
-                category.get("term") or ""
-                for category in entry.findall(f"{_ATOM}category")
-            ]
-            categories = [category for category in categories if category]
-            if not _matches_categories(person, categories):
-                continue
-            arxiv_id = id_match.group("id")
-            pid = f"arxiv:{arxiv_id}"
-            if pid in found:
-                continue
-            title = " ".join((entry.findtext(f"{_ATOM}title") or "").split())
-            if not title:
-                continue
-            found[pid] = Publication(
-                source="arxiv",
-                pid=pid,
-                title=title,
-                url=f"https://arxiv.org/abs/{arxiv_id}",
-                published=published,
-                authors=authors,
-                categories=categories,
-            )
+    query = " OR ".join(f'au:"{name}"' for name in person.query_names())
+    _throttle()
+    response = http.get(API_URL, params={
+        "search_query": f"({query})",
+        "sortBy": "submittedDate",
+        "sortOrder": "descending",
+        "start": "0",
+        "max_results": str(MAX_RESULTS),
+    }, retries=HTTP_RETRIES, backoff=HTTP_BACKOFF_SECONDS)
+    root = ET.fromstring(response.content)
+    for entry in root.iter(f"{_ATOM}entry"):
+        id_match = _ID_RE.search((entry.findtext(f"{_ATOM}id") or "").strip())
+        published_text = (entry.findtext(f"{_ATOM}published") or "").strip()
+        if not id_match or not published_text:
+            continue
+        published = dt.datetime.fromisoformat(published_text.replace("Z", "+00:00")).date()
+        if published < cutoff:
+            # Sortierung folgt dem Datum der letzten Version; ältere
+            # Erstveröffentlichungen können dazwischen liegen -> weiter prüfen.
+            continue
+        authors = [
+            author.findtext(f"{_ATOM}name") or ""
+            for author in entry.findall(f"{_ATOM}author")
+        ]
+        if not any(matches(author, person.search_names()) for author in authors):
+            continue
+        categories = [
+            category.get("term") or ""
+            for category in entry.findall(f"{_ATOM}category")
+        ]
+        categories = [category for category in categories if category]
+        if not _matches_categories(person, categories):
+            continue
+        arxiv_id = id_match.group("id")
+        pid = f"arxiv:{arxiv_id}"
+        if pid in found:
+            continue
+        title = " ".join((entry.findtext(f"{_ATOM}title") or "").split())
+        if not title:
+            continue
+        found[pid] = Publication(
+            source="arxiv",
+            pid=pid,
+            title=title,
+            url=f"https://arxiv.org/abs/{arxiv_id}",
+            published=published,
+            authors=authors,
+            categories=categories,
+        )
     return list(found.values())
