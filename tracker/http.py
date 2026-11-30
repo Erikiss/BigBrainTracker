@@ -11,7 +11,7 @@ import requests
 USER_AGENT = "BigBrainTracker/1.0 (+https://github.com/Erikiss/BigBrainTracker)"
 
 _RETRY_STATUS = {429, 500, 502, 503, 504}
-MAX_RETRY_AFTER_SECONDS = 60
+MAX_RETRY_AFTER_SECONDS = 120
 
 _session = requests.Session()
 _session.headers["User-Agent"] = USER_AGENT
