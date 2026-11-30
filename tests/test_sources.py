@@ -2,6 +2,8 @@ import datetime as dt
 import unittest
 from unittest import mock
 
+import requests
+
 from tracker import arxiv, openalex
 from tracker.config import Researcher
 
@@ -120,6 +122,26 @@ class ArxivTests(unittest.TestCase):
         with mock.patch.object(arxiv.http, "get", return_value=_FakeResponse(ARXIV_FEED)):
             publications = arxiv.fetch(person, cutoff=dt.date(2026, 7, 1))
         self.assertEqual(publications, [])
+
+    def test_fetch_recovers_from_transient_rate_limits(self):
+        limited = requests.Response()
+        limited.status_code = 429
+        limited.url = arxiv.API_URL
+        success = requests.Response()
+        success.status_code = 200
+        success.url = arxiv.API_URL
+        success._content = ARXIV_FEED
+
+        with mock.patch.object(
+            arxiv.http._session, "get", side_effect=[limited, limited, limited, limited, success]
+        ) as get, mock.patch.object(arxiv.http.time, "sleep"):
+            publications = arxiv.fetch(
+                Researcher(name="Quoc V. Le"),
+                cutoff=dt.date(2026, 7, 1),
+            )
+
+        self.assertEqual(len(publications), 1)
+        self.assertEqual(get.call_count, 5)
 
 
 class OpenAlexTests(unittest.TestCase):
