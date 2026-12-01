@@ -21,9 +21,11 @@ def _entry_date(value: str, fallback: dt.date) -> dt.date:
 class State:
     """Map aus "Person|Publikations-Schlüssel" -> Datum der ersten Sichtung."""
 
-    def __init__(self, path: str | Path, entries: dict[str, str] | None = None):
+    def __init__(self, path: str | Path, entries: dict[str, str] | None = None,
+                 scan_cursors: dict[str, str] | None = None):
         self.path = Path(path)
         self.entries: dict[str, str] = dict(entries or {})
+        self.scan_cursors: dict[str, str] = dict(scan_cursors or {})
 
     @classmethod
     def load(cls, path: str | Path) -> "State":
@@ -34,11 +36,22 @@ class State:
         entries = data.get("entries")
         if not isinstance(entries, dict):
             entries = {}
-        return cls(file_path, entries)
+        scan_cursors = data.get("scan_cursors")
+        if not isinstance(scan_cursors, dict):
+            scan_cursors = {}
+        scan_cursors = {
+            source: name for source, name in scan_cursors.items()
+            if isinstance(source, str) and isinstance(name, str)
+        }
+        return cls(file_path, entries, scan_cursors)
 
     def save(self) -> None:
         self.path.parent.mkdir(parents=True, exist_ok=True)
-        payload = {"version": 1, "entries": dict(sorted(self.entries.items()))}
+        payload = {
+            "version": 2,
+            "entries": dict(sorted(self.entries.items())),
+            "scan_cursors": dict(sorted(self.scan_cursors.items())),
+        }
         self.path.write_text(
             json.dumps(payload, indent=1, ensure_ascii=False) + "\n",
             encoding="utf-8",

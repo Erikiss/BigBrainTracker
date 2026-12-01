@@ -54,27 +54,6 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     return parser.parse_args(argv)
 
 
-def _collect(person: Researcher, cutoffs: dict[str, dt.date]
-             ) -> tuple[list[Publication], int, int, bool]:
-    publications: list[Publication] = []
-    fetches_ok = 0
-    fetches_failed = 0
-    for source_name, module in _SOURCE_MODULES.items():
-        if source_name not in person.sources:
-            continue
-        try:
-            publications.extend(module.fetch(person, cutoffs[source_name]))
-            fetches_ok += 1
-        except http.RateLimitError as exc:
-            fetches_failed += 1
-            print(f"WARNUNG {person.name} [{source_name}]: {exc}", file=sys.stderr, flush=True)
-            return publications, fetches_ok, fetches_failed, True
-        except Exception as exc:  # noqa: BLE001 – eine Quelle/Person darf den Lauf nicht stoppen
-            fetches_failed += 1
-            print(f"WARNUNG {person.name} [{source_name}]: {exc}", file=sys.stderr, flush=True)
-    return publications, fetches_ok, fetches_failed, False
-
-
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
     researchers = load_config(args.config)
@@ -95,16 +74,58 @@ def main(argv: list[str] | None = None) -> int:
     }
     state = State.load(args.state)
 
-    findings: list[tuple[Researcher, list[Publication]]] = []
+    publications_by_person: dict[str, list[Publication]] = {
+        person.name: [] for person in enabled
+    }
     fetches_ok = 0
     fetches_failed = 0
-    rate_limit_aborted = False
-    for index, person in enumerate(enabled, start=1):
-        collected, ok, failed, rate_limited = _collect(person, cutoffs)
-        fetches_ok += ok
-        fetches_failed += failed
-        rate_limit_aborted = rate_limit_aborted or rate_limited
+    other_failures = 0
+    rate_limited_sources: set[str] = set()
 
+    for source_name, module in _SOURCE_MODULES.items():
+        candidates = [person for person in enabled if source_name in person.sources]
+        if not candidates:
+            state.scan_cursors.pop(source_name, None)
+            continue
+
+        cursor = state.scan_cursors.get(source_name)
+        start = next(
+            (index for index, person in enumerate(candidates) if person.name == cursor),
+            0,
+        )
+        ordered = candidates[start:] + candidates[:start]
+        for index, person in enumerate(ordered):
+            try:
+                publications_by_person[person.name].extend(
+                    module.fetch(person, cutoffs[source_name])
+                )
+                fetches_ok += 1
+                print(
+                    f"[{source_name} {index + 1}/{len(ordered)}] {person.name} abgefragt",
+                    flush=True,
+                )
+            except http.RateLimitError as exc:
+                fetches_failed += 1
+                rate_limited_sources.add(source_name)
+                next_person = ordered[(index + 1) % len(ordered)]
+                state.scan_cursors[source_name] = next_person.name
+                print(
+                    f"WARNUNG {person.name} [{source_name}]: {exc}; "
+                    f"Quelle pausiert, Fortsetzung bei {next_person.name}.",
+                    file=sys.stderr,
+                    flush=True,
+                )
+                break
+            except Exception as exc:  # noqa: BLE001 – eine Quelle/Person darf den Lauf nicht stoppen
+                fetches_failed += 1
+                other_failures += 1
+                print(f"WARNUNG {person.name} [{source_name}]: {exc}", file=sys.stderr, flush=True)
+        else:
+            state.scan_cursors.pop(source_name, None)
+
+    findings: list[tuple[Researcher, list[Publication]]] = []
+    for index, person in enumerate(enabled, start=1):
+        collected = publications_by_person[person.name]
         new_publications: list[Publication] = []
         titles_this_run: set[str] = set()
         for publication in sorted(collected, key=lambda p: (p.published, p.pid), reverse=True):
@@ -121,8 +142,6 @@ def main(argv: list[str] | None = None) -> int:
                 for publication in new_publications:
                     state.mark_seen(person.name, publication, today)
         print(f"[{index}/{len(enabled)}] {person.name}: {len(new_publications)} neu", flush=True)
-        if rate_limited:
-            break
 
     findings.sort(key=lambda item: item[0].name.casefold())
     # Keep the per-person seen state above, but display coauthored works once.
@@ -134,15 +153,25 @@ def main(argv: list[str] | None = None) -> int:
         f"Quellen-Abrufe ok={fetches_ok}, fehlgeschlagen={fetches_failed}.",
         flush=True,
     )
-    if rate_limit_aborted:
+    if rate_limited_sources:
+        if args.dry_run:
+            progress_message = (
+                "würden gespeichert (Dry-Run speichert keinen Fortschritt); "
+                "der nächste reguläre Lauf beginnt erneut"
+            )
+        else:
+            progress_message = (
+                "werden gespeichert, die Abfrage wird beim nächsten Lauf fortgesetzt"
+            )
         print(
-            "Rate-Limit erreicht – Lauf abgebrochen; es wurden keine Daten gespeichert.",
+            "Rate-Limit bei "
+            f"{', '.join(sorted(rate_limited_sources))}; erfolgreiche Ergebnisse "
+            f"{progress_message}.",
             file=sys.stderr,
         )
-        return 1
-    if fetches_failed:
+    if other_failures:
         print(
-            f"{fetches_failed} Quellenabruf(e) fehlgeschlagen – "
+            f"{other_failures} Quellenabruf(e) fehlgeschlagen – "
             "Lauf wird als unvollständig markiert.",
             file=sys.stderr,
         )
@@ -155,6 +184,19 @@ def main(argv: list[str] | None = None) -> int:
     if findings:
         title, body = render_report(findings, today,
                                     args.lookback_days, args.openalex_lookback_days)
+        if rate_limited_sources:
+            if args.dry_run:
+                body += (
+                    "\n\n> **Teilweise Abfrage (Dry-Run):** Wegen eines API-Rate-Limits "
+                    f"wurden die Quellen {', '.join(sorted(rate_limited_sources))} nicht "
+                    "vollständig durchsucht. Der Fortschritt wurde nicht gespeichert."
+                )
+            else:
+                body += (
+                    "\n\n> **Teilweise Abfrage:** Wegen eines API-Rate-Limits wurden "
+                    f"die Quellen {', '.join(sorted(rate_limited_sources))} nicht vollständig "
+                    "durchsucht. Der nächste Lauf setzt die Abfrage an der offenen Stelle fort."
+                )
         if args.dry_run:
             print(f"\n--- REPORT (dry-run) ---\n# {title}\n\n{body}")
         else:

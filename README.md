@@ -111,6 +111,9 @@ python -m unittest discover -s tests                           # Tests
 
 Die Dauer eines vollen Laufs (`python -m tracker`) wächst mit der Zahl der
 Personen (arXiv: 1 Anfrage / 3 s; Namensvarianten werden gemeinsam gesucht).
+Bei einem API-Rate-Limit speichert der Lauf bereits erfolgreich gefundene
+Publikationen und setzt die betroffene Quelle beim nächsten Lauf an der ersten
+noch nicht abgefragten Person fort.
 Er schreibt `report.md`,
 `report_title.txt` (beide git-ignoriert), `LATEST.md` und `data/seen.json`.
 

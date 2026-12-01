@@ -181,21 +181,49 @@ class MainTests(unittest.TestCase):
             for path in ("report.md", "report_title.txt", "LATEST.md", "data/seen.json"):
                 self.assertFalse((tmp / path).exists(), path)
 
-    def test_rate_limit_stops_scanning_and_does_not_save_partial_data(self):
+    def test_rate_limit_saves_partial_results_and_resumes_source_next_run(self):
         with tempfile.TemporaryDirectory() as tmp_name:
             tmp = Path(tmp_name)
             (tmp / "researchers.yaml").write_text(
                 "researchers:\n  - name: Jane Doe\n  - name: John Doe\n",
                 encoding="utf-8",
             )
-            with mock.patch("tracker.arxiv.fetch", side_effect=RateLimitError("HTTP 429")) as fetch, \
-                    mock.patch("tracker.openalex.fetch", return_value=[]):
+            jane_publication = _publication("arxiv:2507.55555", "Jane Paper")
+            john_publication = _publication("arxiv:2507.66666", "John Paper")
+            with mock.patch(
+                "tracker.arxiv.fetch",
+                side_effect=[[jane_publication], RateLimitError("HTTP 429")],
+            ) as arxiv_fetch, mock.patch(
+                "tracker.openalex.fetch", return_value=[]
+            ) as openalex_fetch:
                 exit_code = main(self._argv(tmp))
 
-            self.assertEqual(exit_code, 1)
-            self.assertEqual(fetch.call_count, 1)
-            for path in ("report.md", "report_title.txt", "LATEST.md", "data/seen.json"):
-                self.assertFalse((tmp / path).exists(), path)
+            self.assertEqual(exit_code, 0)
+            self.assertEqual(arxiv_fetch.call_count, 2)
+            self.assertEqual(openalex_fetch.call_count, 2)
+            report = (tmp / "report.md").read_text(encoding="utf-8")
+            self.assertIn("Jane Paper", report)
+            self.assertIn("Teilweise Abfrage", report)
+            state = State.load(tmp / "data" / "seen.json")
+            self.assertTrue(state.is_seen("Jane Doe", jane_publication))
+            self.assertEqual(state.scan_cursors, {"arxiv": "Jane Doe"})
+
+            with mock.patch(
+                "tracker.arxiv.fetch",
+                side_effect=lambda person, cutoff: (
+                    [john_publication] if person.name == "John Doe" else []
+                ),
+            ) as resumed_fetch, mock.patch("tracker.openalex.fetch", return_value=[]):
+                exit_code = main(self._argv(tmp))
+
+            self.assertEqual(exit_code, 0)
+            self.assertEqual(
+                [call.args[0].name for call in resumed_fetch.call_args_list],
+                ["Jane Doe", "John Doe"],
+            )
+            resumed_state = State.load(tmp / "data" / "seen.json")
+            self.assertTrue(resumed_state.is_seen("John Doe", john_publication))
+            self.assertEqual(resumed_state.scan_cursors, {})
 
 
 if __name__ == "__main__":
