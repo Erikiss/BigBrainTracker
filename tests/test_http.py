@@ -52,6 +52,19 @@ class HttpTests(unittest.TestCase):
 
         sleep.assert_not_called()
 
+    def test_forbidden_pauses_source_without_retrying(self):
+        forbidden = requests.Response()
+        forbidden.status_code = 403
+        forbidden.url = "https://example.com"
+
+        with mock.patch.object(http._session, "get", return_value=forbidden) as get, \
+                mock.patch.object(http.time, "sleep") as sleep:
+            with self.assertRaises(http.SourcePausedError):
+                http.get("https://example.com", retries=3)
+
+        get.assert_called_once()
+        sleep.assert_not_called()
+
     def test_retry_after_http_date_is_respected(self):
         response = requests.Response()
         response.headers["Retry-After"] = "Wed, 21 Oct 2099 07:28:00 GMT"

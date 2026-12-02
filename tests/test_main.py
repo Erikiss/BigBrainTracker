@@ -7,7 +7,7 @@ from pathlib import Path
 from unittest import mock
 
 from tracker.__main__ import main
-from tracker.http import RateLimitError
+from tracker.http import RateLimitError, SourcePausedError
 from tracker.model import Publication
 from tracker.state import State
 
@@ -224,6 +224,29 @@ class MainTests(unittest.TestCase):
             resumed_state = State.load(tmp / "data" / "seen.json")
             self.assertTrue(resumed_state.is_seen("John Doe", john_publication))
             self.assertEqual(resumed_state.scan_cursors, {})
+
+    def test_forbidden_source_saves_partial_results_and_resumes_later(self):
+        with tempfile.TemporaryDirectory() as tmp_name:
+            tmp = Path(tmp_name)
+            (tmp / "researchers.yaml").write_text(
+                "researchers:\n  - name: Jane Doe\n  - name: John Doe\n",
+                encoding="utf-8",
+            )
+            jane_publication = _publication("arxiv:2507.77777", "Jane Paper")
+            with mock.patch(
+                "tracker.arxiv.fetch",
+                side_effect=[[jane_publication], SourcePausedError("HTTP 403")],
+            ) as arxiv_fetch, mock.patch(
+                "tracker.openalex.fetch", return_value=[]
+            ):
+                exit_code = main(self._argv(tmp))
+
+            self.assertEqual(exit_code, 0)
+            self.assertEqual(arxiv_fetch.call_count, 2)
+            self.assertIn("Jane Paper", (tmp / "report.md").read_text(encoding="utf-8"))
+            state = State.load(tmp / "data" / "seen.json")
+            self.assertTrue(state.is_seen("Jane Doe", jane_publication))
+            self.assertEqual(state.scan_cursors, {"arxiv": "Jane Doe"})
 
 
 if __name__ == "__main__":
