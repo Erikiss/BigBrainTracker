@@ -80,7 +80,7 @@ def main(argv: list[str] | None = None) -> int:
     fetches_ok = 0
     fetches_failed = 0
     other_failures = 0
-    rate_limited_sources: set[str] = set()
+    paused_sources: set[str] = set()
 
     for source_name, module in _SOURCE_MODULES.items():
         candidates = [person for person in enabled if source_name in person.sources]
@@ -104,9 +104,9 @@ def main(argv: list[str] | None = None) -> int:
                     f"[{source_name} {index + 1}/{len(ordered)}] {person.name} abgefragt",
                     flush=True,
                 )
-            except http.RateLimitError as exc:
+            except http.SourcePausedError as exc:
                 fetches_failed += 1
-                rate_limited_sources.add(source_name)
+                paused_sources.add(source_name)
                 next_person = ordered[(index + 1) % len(ordered)]
                 state.scan_cursors[source_name] = next_person.name
                 print(
@@ -153,7 +153,7 @@ def main(argv: list[str] | None = None) -> int:
         f"Quellen-Abrufe ok={fetches_ok}, fehlgeschlagen={fetches_failed}.",
         flush=True,
     )
-    if rate_limited_sources:
+    if paused_sources:
         if args.dry_run:
             progress_message = (
                 "würden gespeichert (Dry-Run speichert keinen Fortschritt); "
@@ -164,8 +164,8 @@ def main(argv: list[str] | None = None) -> int:
                 "werden gespeichert, die Abfrage wird beim nächsten Lauf fortgesetzt"
             )
         print(
-            "Rate-Limit bei "
-            f"{', '.join(sorted(rate_limited_sources))}; erfolgreiche Ergebnisse "
+            "Quelle(n) pausiert bei "
+            f"{', '.join(sorted(paused_sources))}; erfolgreiche Ergebnisse "
             f"{progress_message}.",
             file=sys.stderr,
         )
@@ -184,17 +184,17 @@ def main(argv: list[str] | None = None) -> int:
     if findings:
         title, body = render_report(findings, today,
                                     args.lookback_days, args.openalex_lookback_days)
-        if rate_limited_sources:
+        if paused_sources:
             if args.dry_run:
                 body += (
-                    "\n\n> **Teilweise Abfrage (Dry-Run):** Wegen eines API-Rate-Limits "
-                    f"wurden die Quellen {', '.join(sorted(rate_limited_sources))} nicht "
+                    "\n\n> **Teilweise Abfrage (Dry-Run):** Wegen einer Zugriffsbeschränkung "
+                    f"wurden die Quellen {', '.join(sorted(paused_sources))} nicht "
                     "vollständig durchsucht. Der Fortschritt wurde nicht gespeichert."
                 )
             else:
                 body += (
-                    "\n\n> **Teilweise Abfrage:** Wegen eines API-Rate-Limits wurden "
-                    f"die Quellen {', '.join(sorted(rate_limited_sources))} nicht vollständig "
+                    "\n\n> **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung wurden "
+                    f"die Quellen {', '.join(sorted(paused_sources))} nicht vollständig "
                     "durchsucht. Der nächste Lauf setzt die Abfrage an der offenen Stelle fort."
                 )
         if args.dry_run:

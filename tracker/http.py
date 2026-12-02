@@ -21,7 +21,11 @@ class HttpError(RuntimeError):
     """Request failed after all retries (or with a non-retryable status)."""
 
 
-class RateLimitError(HttpError):
+class SourcePausedError(HttpError):
+    """Source denied access; pause it and resume on a later run."""
+
+
+class RateLimitError(SourcePausedError):
     """Request was rate-limited beyond the retry budget."""
 
 
@@ -51,6 +55,8 @@ def get(url: str, params: dict | None = None, *,
             response = _session.get(url, params=params, timeout=timeout)
             if response.status_code in _RETRY_STATUS:
                 last_error = HttpError(f"HTTP {response.status_code} für {response.url}")
+            elif response.status_code == 403:
+                raise SourcePausedError(f"HTTP 403 für {response.url}")
             else:
                 response.raise_for_status()
                 return response
