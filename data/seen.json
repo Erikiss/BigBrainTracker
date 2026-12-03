@@ -447,6 +447,7 @@
   "Ekdeep Singh Lubana|title:multi dimensional featurizers yield fine grained steering and data shaping in robot foundation models": "2026-11-16",
   "Ekdeep Singh Lubana|title:neural geometry as a learning signal": "2026-11-23",
   "Ekdeep Singh Lubana|title:shaping monitoring models through their internal representations": "2026-11-16",
+  "Emma Brunskill|arxiv:2510.13036": "2026-12-03",
   "Emma Brunskill|arxiv:2608.14851": "2026-08-20",
   "Emma Brunskill|arxiv:2609.15544": "2026-09-16",
   "Emma Brunskill|arxiv:2610.02568": "2026-10-05",
@@ -474,6 +475,7 @@
   "Emma Brunskill|title:multi objective artificial intelligence alignment": "2026-09-04",
   "Emma Brunskill|title:optimization over graphs policies and games": "2026-08-07",
   "Emma Brunskill|title:promoting agency in human ai interaction insights from ai health coaching": "2026-09-03",
+  "Emma Brunskill|title:repairing reward functions with feedback to mitigate reward hacking": "2026-12-03",
   "Emma Brunskill|title:replication package for a statistical test for the benefits of personalizing interventions": "2026-07-15",
   "Emma Brunskill|title:robust machine learning methods for heterogeneous treatment effect estimation": "2026-09-04",
   "Emma Brunskill|title:specifying reward functions for rl without environment sampling": "2026-09-16",
@@ -577,6 +579,8 @@
   "Fei-Fei Li|doi:10.1007/s10904-026-04528-x": "2026-09-07",
   "Fei-Fei Li|doi:10.1007/s11064-026-04870-z": "2026-08-27",
   "Fei-Fei Li|doi:10.1007/s11481-026-10316-8": "2026-09-03",
+  "Fei-Fei Li|doi:10.1007/s11523-026-01276-3": "2026-12-03",
+  "Fei-Fei Li|doi:10.1007/s11655-026-4254-1": "2026-12-03",
   "Fei-Fei Li|doi:10.1007/s11664-026-13179-0": "2026-10-13",
   "Fei-Fei Li|doi:10.1007/s11665-026-14621-4": "2026-07-22",
   "Fei-Fei Li|doi:10.1007/s11665-026-15329-1": "2026-10-17",
@@ -1120,6 +1124,7 @@
   "Fei-Fei Li|title:hydraulic characteristics and coarse particle lifting performance of a large area ratio annular jet pump": "2026-11-26",
   "Fei-Fei Li|title:i lactobacillus johnsonii i mediates the protective effects of pristimerin against ulcerative colitis and concomitant liver injury through remodeling hepatic lipid metabolism via lxr scd1 axis": "2026-07-20",
   "Fei-Fei Li|title:i3l iterative interactive imitation learning for whole body mobile manipulation": "2026-10-14",
+  "Fei-Fei Li|title:imbalance of lncrna in fibroblast like synoviocytes of rheumatoid arthritis and potential mechanisms of chinese medicine treatment": "2026-12-03",
   "Fei-Fei Li|title:immune dysregulation in recurrent in stent restenosis mechanisms biomarkers and therapy": "2026-11-15",
   "Fei-Fei Li|title:immune related genetic polymorphisms in the pathogenesis of biliary atresia recent advances": "2026-07-29",
   "Fei-Fei Li|title:immunomodulatory and gut microbiota regulating effects of low molecular weight sodium alginate in cyclophosphamide induced immunosuppressed mice": "2026-10-29",
@@ -1137,6 +1142,7 @@
   "Fei-Fei Li|title:interpretation of chirality imprinted on photoelectron momentum spectra by three dimensional light fields": "2026-09-17",
   "Fei-Fei Li|title:intrinsic chiralfiber lasers enabled by chiral supramolecularglasses": "2026-08-08",
   "Fei-Fei Li|title:investigation of cold flow field characteristics in strut cavity integrated afterburner": "2026-08-08",
+  "Fei-Fei Li|title:isatuximab subcutaneous delivery via on body injector in relapsed refractory multiple myeloma patients east asian subgroup results from the phase iii iraklia study": "2026-12-03",
   "Fei-Fei Li|title:isotope labeled methanol derived i o i alkylisoureas as versatile and practical agents for d sub 3 sub methylation sup 13 sup c methylation and sup 13 sup cd sub 3 sub methylation": "2026-07-28",
   "Fei-Fei Li|title:keratinocyte derived chi3l2 reprograms phospholipid metabolism to promote skin inflammation in psoriasis": "2026-10-29",
   "Fei-Fei Li|title:klf6 driven macrophage to myofibroblast transition promotes pd l1 mediated immune evasion in bladder cancer": "2026-08-13",
@@ -2583,6 +2589,7 @@
   "Yann LeCun|title:world models enabling the next ai revolution": "2026-11-15",
   "Yann LeCun|title:world models for learning dexterous hand object interactions from human videos": "2026-11-16",
   "Yann LeCun|title:you don t need strong assumptions visual representation learning via temporal differences": "2026-07-15",
+  "Yoshua Bengio|arxiv:2505.16896": "2026-12-03",
   "Yoshua Bengio|arxiv:2606.11063": "2026-07-15",
   "Yoshua Bengio|arxiv:2606.27361": "2026-07-15",
   "Yoshua Bengio|arxiv:2606.29657": "2026-07-15",
@@ -2629,6 +2636,7 @@
   "Yoshua Bengio|title:pyine a framework for scalable elicitation and oversight via code execution": "2026-10-06",
   "Yoshua Bengio|title:realigning ai technology towards the sustainable development goals": "2026-07-16",
   "Yoshua Bengio|title:safety from honesty in a disinterested ai predictor": "2026-07-15",
+  "Yoshua Bengio|title:structure aligned protein language model": "2026-12-03",
   "Yoshua Bengio|title:the 2026 singapore consensus on global ai safety research priorities": "2026-08-20",
   "Yoshua Bengio|title:the smart buildings challenge learning foundation models for real world optimization at scale": "2026-10-14",
   "Yoshua Bengio|title:understanding ai from the inside the state of mechanistic interpretability for ai safety": "2026-11-06",
@@ -2637,7 +2645,7 @@
   "Zoubin Ghahramani|title:advancedhmc jl": "2026-07-15"
  },
  "scan_cursors": {
-  "arxiv": "Murat Cubuktepe",
-  "openalex": "Jason Wei"
+  "arxiv": "Blaise Agüera y Arcas",
+  "openalex": "Mark Bissell"
  }
 }
