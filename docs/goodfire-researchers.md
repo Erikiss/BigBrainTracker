@@ -17,10 +17,9 @@ Forschungs-Coautorenschaft aufgenommen; daraus wird keine Forschungs-Stellenbeze
 
 ## Nachweise je Person
 
-Die Quellen belegen die Aufnahme, nicht eine automatische Überwachung dieser URLs.
-Die laufende Suche verwendet weiterhin die in `researchers.yaml` festgelegten
-Quellen arXiv und OpenAlex. Eine neue Aufnahme löst keinen separaten historischen
-Backfill aus; es gelten die bestehenden Suchfenster.
+Diese Quellen dokumentieren die Aufnahme in die Liste. Der Tracker sucht nach den
+Namen über die Google-Websuche. Für eine neu aufgenommene Person gilt zunächst
+das reguläre Suchfenster. Ältere Zeiträume lassen sich manuell nachholen.
 
 | Person | Forschungsquelle / Datum | Zusätzliche Belege / Einordnung |
 | --- | --- | --- |
@@ -110,9 +109,7 @@ Andrew Lee, Eric Ho, Michael Anderson, Nam Nguyen und Nicholas Wang sind vorerst
 auf arXiv mit den Kategorien `cs.`, `stat.` und `q-bio.` beschränkt, entsprechend
 der bestehenden Vorgehensweise bei anderen häufigen Namen. Das verringert
 fachfremde Treffer, ist aber kein eindeutiger Identitätsnachweis und kann relevante
-Arbeiten außerhalb dieser Kategorien oder außerhalb arXivs auslassen. Für eine
-präzisere OpenAlex-Abdeckung sollte später jeweils eine verifizierte Autoren-ID
-hinterlegt werden. Es wurden keine unbestätigten OpenAlex-IDs eingetragen.
+Arbeiten außerhalb dieser Kategorien oder außerhalb arXivs auslassen.
 
 Externe Coautorenschaft allein genügt nicht für den Goodfire-Tag. Beispielsweise
 sind Thomas Serre (Brown in [BSF](https://www.goodfire.com/research/bsf-vision)),

@@ -1,214 +1,236 @@
-"""Einstiegspunkt: python -m tracker
-
-Fragt arXiv und OpenAlex für alle aktiven Personen aus researchers.yaml ab,
-vergleicht mit dem gespeicherten Zustand (data/seen.json) und schreibt bei
-neuen Publikationen report.md / report_title.txt / LATEST.md.
-"""
+"""Run the daily Google publication search and render the tracker reports."""
 
 from __future__ import annotations
 
 import argparse
 import datetime as dt
 import os
+import signal
 import sys
+from collections import defaultdict
+from collections.abc import Callable
+from dataclasses import asdict
 from pathlib import Path
+from threading import Event
 
-from . import arxiv, http, openalex
-from .config import Researcher, load_config
+from . import verification
+from .config import ConfigError, Researcher, load_config
+from .google import BudgetExhausted, GoogleSearch, ProviderPaused, SearchError
+from .identity import arxiv_id, canonical_url, identity_keys, normalize_doi
 from .model import Publication
-from .report import deduplicate_findings, render_latest, render_report
+from .report import RunStats, render_latest, render_report
+from .search_plan import QueryTemplates, Window, plan
 from .state import State
-
-_SOURCE_MODULES = {"arxiv": arxiv, "openalex": openalex}
-
-
-def _env_int(name: str, default: int) -> int:
-    try:
-        return int(os.environ.get(name, ""))
-    except ValueError:
-        return default
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
-    parser = argparse.ArgumentParser(
-        prog="tracker",
-        description="Täglicher Publikations-Check für die BigBrains-Liste.",
-    )
+    parser = argparse.ArgumentParser(prog="tracker", description="Publikationen über die Google-Websuche finden.")
     parser.add_argument("--config", default="researchers.yaml")
     parser.add_argument("--state", default="data/seen.json")
     parser.add_argument("--report", default="report.md")
     parser.add_argument("--title-file", default="report_title.txt")
     parser.add_argument("--latest", default="LATEST.md")
-    parser.add_argument("--lookback-days", type=int,
-                        default=_env_int("LOOKBACK_DAYS", 14),
-                        help="Suchfenster arXiv in Tagen (Standard: 14 bzw. $LOOKBACK_DAYS)")
-    parser.add_argument("--openalex-lookback-days", type=int,
-                        default=_env_int("OPENALEX_LOOKBACK_DAYS", 45),
-                        help="Suchfenster OpenAlex in Tagen (Standard: 45, wegen Indexierungsverzug)")
-    parser.add_argument("--only", default="",
-                        help="Kommagetrennte Namensliste – nur diese Personen abfragen (für Tests)")
-    parser.add_argument("--dry-run", action="store_true",
-                        help="Nichts schreiben, Report auf stdout ausgeben")
-    parser.add_argument("--check-config", action="store_true",
-                        help="Nur die Konfiguration validieren und beenden")
+    parser.add_argument("--lookback-days", type=int, default=os.getenv("LOOKBACK_DAYS") or "1",
+                        help="1 = letzte 24 Stunden, sonst Anzahl UTC-Kalendertage einschließlich heute")
+    parser.add_argument("--start-date", type=dt.date.fromisoformat, help="Beginn eines Nachholfensters (JJJJ-MM-TT)")
+    parser.add_argument("--end-date", type=dt.date.fromisoformat, help="Ende des Nachholfensters (einschließlich)")
+    parser.add_argument("--only", default="", help="Nur diese Personen abfragen (kommagetrennt)")
+    parser.add_argument("--dry-run", action="store_true", help="Bericht anzeigen, nichts schreiben")
+    parser.add_argument("--check-config", action="store_true", help="Konfiguration offline validieren")
     return parser.parse_args(argv)
 
 
-def main(argv: list[str] | None = None) -> int:
-    args = parse_args(argv)
+def _setting(name: str, default: int, minimum: int) -> int:
+    try:
+        value = int(os.getenv(name) or default)
+    except ValueError:
+        raise ConfigError(f"{name} muss eine ganze Zahl sein.") from None
+    if value < minimum:
+        raise ConfigError(f"{name} muss mindestens {minimum} sein.")
+    return value
+
+
+class Discoveries:
+    """Verify against the whole watchlist, even during a single-author backfill."""
+
+    def __init__(self, state: State, people: list[Researcher]):
+        self.state = state
+        self.people = people
+        self.checked: dict[str, verification.Verification] = {}
+
+    def process(self, hit: dict, person: str, now: dt.datetime) -> None:
+        link = hit.get("link")
+        url = canonical_url(link) if isinstance(link, str) else ""
+        result = self.checked.get(url)
+        if result is None:
+            result = verification.verify(hit, self.people, now)
+            if url and result.status != "unresolved":
+                self.checked[url] = result
+
+        publication = result.publication
+        keys = list(identity_keys(publication)) if publication else []
+        # A previously blocked DOI/arXiv result can now have a foreign byline,
+        # or a provider may have replaced its former Google wrapper URL.
+        for value in (url, hit.get("original_link")):
+            if not isinstance(value, str) or not value:
+                continue
+            keys.append("url:" + canonical_url(value))
+            if base := arxiv_id(value):
+                keys.append("arxiv:" + base)
+            if doi := normalize_doi(value):
+                keys.append("doi:" + doi)
+        candidates = self.state.candidates
+        previous = [candidates.pop(key) for key in dict.fromkeys(keys) if key in candidates]
+        if publication is None or not keys:
+            return
+        if previous:
+            earliest = min(previous, key=lambda item: item["discovered_at"])
+            if not publication.discovered_at or earliest["discovered_at"] < publication.discovered_at:
+                publication.discovered_at = earliest["discovered_at"]
+                publication.google_date = earliest.get("google_date")
+        if result.status == "confirmed":
+            self.state.record(publication, result.matched_names)
+        elif result.status == "unresolved" and not self.state.is_seen(person, publication):
+            names = {person}
+            for item in previous:
+                names.update(item["query_authors"])
+            candidate = asdict(publication)
+            candidate.update(published=publication.published.isoformat() if publication.published else None,
+                             reason=result.reason, person=", ".join(sorted(names)), query_authors=sorted(names))
+            candidates[keys[0]] = candidate
+
+
+def scan(tasks: list[dict], client: GoogleSearch, discoveries: Discoveries,
+         page_budget: int, checkpoint: Callable[[], None], stopped: Callable[[], bool]) -> tuple[bool, int]:
+    budget_limited = False
+    page_limited = 0
+    for task in tasks:
+        if task["status"] == "done":
+            continue
+        if task["rolling"]:
+            dates = {}
+        else:
+            dates = {"start_date": dt.date.fromisoformat(task["start_date"]),
+                     "end_date": dt.date.fromisoformat(task["end_date"])}
+        for _ in range(page_budget):
+            if stopped():
+                return budget_limited, page_limited
+            try:
+                page = client.search(task["query"], task["cursor"], **dates)
+                now = dt.datetime.now(dt.timezone.utc)
+                for hit in page.results:
+                    discoveries.process(hit, task["person"], now)
+                # Resolve can fail after a successful SERP. Keep verified direct
+                # links and retry the same cursor for the unresolved part.
+                if page.page_error:
+                    raise page.page_error
+            except BudgetExhausted:
+                task["status"] = "budget"
+                budget_limited = True
+                break
+            except SearchError as error:
+                task.update(status="failed", error=str(error))
+                print(f'{task["person"]} · {task["query"]} · {error}', file=sys.stderr, flush=True)
+                checkpoint()
+                if isinstance(error, ProviderPaused):
+                    return budget_limited, page_limited
+                break
+
+            task["pages"] += 1
+            task["organic_results"] += len(page.results)
+            task.pop("error", None)
+            task.update(cursor=page.next_cursor, status="done" if page.next_cursor is None else "pending")
+            checkpoint()
+            if page.next_cursor is None:
+                break
+        else:
+            task["status"] = "page_limit"
+            page_limited += 1
+        if budget_limited:
+            break
+    return budget_limited, page_limited
+
+
+def run(args: argparse.Namespace, stopped: Callable[[], bool]) -> int:
     researchers = load_config(args.config)
-    enabled = [researcher for researcher in researchers if researcher.enabled]
-
+    people = [person for person in researchers if person.enabled]
+    templates = QueryTemplates.load()
+    now = dt.datetime.now(dt.timezone.utc)
+    window = Window.for_run(now.date(), args.lookback_days, args.start_date, args.end_date)
+    client = GoogleSearch(os.getenv("SEARCH_PROVIDER") or "serpapi",
+                          _setting("SEARCH_REQUEST_BUDGET", 1000, 0), _setting("SEARCH_RETRIES", 2, 0))
+    page_budget = _setting("SEARCH_PAGE_BUDGET", 3, 1)
     if args.check_config:
-        print(f"Konfiguration OK: {len(researchers)} Einträge, {len(enabled)} aktiv.")
+        print(f"Konfiguration OK: {len(researchers)} Einträge, {len(people)} aktiv.")
         return 0
-
+    selected = people
     if args.only:
         wanted = {name.strip().casefold() for name in args.only.split(",") if name.strip()}
-        enabled = [researcher for researcher in enabled if researcher.name.casefold() in wanted]
+        selected = [person for person in people if person.name.casefold() in wanted]
+        if not selected or len(selected) != len(wanted):
+            raise ConfigError("--only enthält einen unbekannten oder deaktivierten Namen.")
 
-    today = dt.date.today()
-    cutoffs = {
-        "arxiv": today - dt.timedelta(days=args.lookback_days),
-        "openalex": today - dt.timedelta(days=args.openalex_lookback_days),
-    }
     state = State.load(args.state)
+    tasks = plan(state, selected, templates, window, now, client)
+    checkpoint = (lambda: None) if args.dry_run else state.save
+    checkpoint()
+    discoveries = Discoveries(state, people)
+    budget_limited, page_limited = scan(tasks, client, discoveries, page_budget, checkpoint, stopped)
 
-    publications_by_person: dict[str, list[Publication]] = {
-        person.name: [] for person in enabled
-    }
-    fetches_ok = 0
-    fetches_failed = 0
-    other_failures = 0
-    paused_sources: set[str] = set()
-
-    for source_name, module in _SOURCE_MODULES.items():
-        candidates = [person for person in enabled if source_name in person.sources]
-        if not candidates:
-            state.scan_cursors.pop(source_name, None)
-            continue
-
-        cursor = state.scan_cursors.get(source_name)
-        start = next(
-            (index for index, person in enumerate(candidates) if person.name == cursor),
-            0,
-        )
-        ordered = candidates[start:] + candidates[:start]
-        for index, person in enumerate(ordered):
-            try:
-                publications_by_person[person.name].extend(
-                    module.fetch(person, cutoffs[source_name])
-                )
-                fetches_ok += 1
-                print(
-                    f"[{source_name} {index + 1}/{len(ordered)}] {person.name} abgefragt",
-                    flush=True,
-                )
-            except http.SourcePausedError as exc:
-                fetches_failed += 1
-                paused_sources.add(source_name)
-                next_person = ordered[(index + 1) % len(ordered)]
-                state.scan_cursors[source_name] = next_person.name
-                print(
-                    f"WARNUNG {person.name} [{source_name}]: {exc}; "
-                    f"Quelle pausiert, Fortsetzung bei {next_person.name}.",
-                    file=sys.stderr,
-                    flush=True,
-                )
-                break
-            except Exception as exc:  # noqa: BLE001 – eine Quelle/Person darf den Lauf nicht stoppen
-                fetches_failed += 1
-                other_failures += 1
-                print(f"WARNUNG {person.name} [{source_name}]: {exc}", file=sys.stderr, flush=True)
-        else:
-            state.scan_cursors.pop(source_name, None)
-
-    findings: list[tuple[Researcher, list[Publication]]] = []
-    for index, person in enumerate(enabled, start=1):
-        collected = publications_by_person[person.name]
-        new_publications: list[Publication] = []
-        titles_this_run: set[str] = set()
-        for publication in sorted(collected, key=lambda p: (p.published, p.pid), reverse=True):
-            if state.is_seen(person.name, publication):
-                continue
-            if publication.title_id and publication.title_id in titles_this_run:
-                continue  # gleiche Arbeit aus zweiter Quelle
-            titles_this_run.add(publication.title_id)
-            new_publications.append(publication)
-
-        if new_publications:
-            findings.append((person, new_publications))
-            if not args.dry_run:
-                for publication in new_publications:
-                    state.mark_seen(person.name, publication, today)
-        print(f"[{index}/{len(enabled)}] {person.name}: {len(new_publications)} neu", flush=True)
-
-    findings.sort(key=lambda item: item[0].name.casefold())
-    # Keep the per-person seen state above, but display coauthored works once.
-    findings = deduplicate_findings(findings)
-    total = sum(len(publications) for _, publications in findings)
-
-    print(
-        f"Fertig: {total} neue Publikation(en) bei {len(findings)} Person(en); "
-        f"Quellen-Abrufe ok={fetches_ok}, fehlgeschlagen={fetches_failed}.",
-        flush=True,
+    open_tasks = [task for task in tasks if task["status"] != "done"]
+    failed = sum(task["status"] == "failed" for task in open_tasks)
+    windows = list(dict.fromkeys("letzte 24 Stunden" if task["rolling"] else
+                                 f'{task["start_date"]} bis {task["end_date"]}' for task in tasks))
+    description = ", ".join(windows[:3]) or window.key
+    if len(windows) > 3:
+        description += f" und {len(windows) - 3} weitere Nachholfenster"
+    labels = {"queued": "ausstehend", "pending": "weitere Seiten", "page_limit": "Seitenlimit",
+              "budget": "Request-Budget", "failed": "Fehler"}
+    examples = sorted(open_tasks, key=lambda task: task["status"] != "failed")[:3]
+    stats = RunStats(
+        provider=client.provider, window=description, planned_authors=len(selected),
+        completed_authors=len(selected) - len({task["person"] for task in open_tasks}),
+        planned_queries=len(tasks), open_queries=len(open_tasks), failed_queries=failed,
+        page_limited=page_limited, api_calls=client.calls, request_budget=client.request_budget,
+        budget_limited=budget_limited, interrupted=stopped(),
+        open_examples=tuple(f'{t["query"]} · {t.get("error") or labels[t["status"]]}' for t in examples),
+        empty_queries=sum(t["status"] == "done" and t["organic_results"] == 0 for t in tasks),
     )
-    if paused_sources:
-        if args.dry_run:
-            progress_message = (
-                "würden gespeichert (Dry-Run speichert keinen Fortschritt); "
-                "der nächste reguläre Lauf beginnt erneut"
-            )
-        else:
-            progress_message = (
-                "werden gespeichert, die Abfrage wird beim nächsten Lauf fortgesetzt"
-            )
-        print(
-            "Quelle(n) pausiert bei "
-            f"{', '.join(sorted(paused_sources))}; erfolgreiche Ergebnisse "
-            f"{progress_message}.",
-            file=sys.stderr,
-        )
-    if other_failures:
-        print(
-            f"{other_failures} Quellenabruf(e) fehlgeschlagen – "
-            "Lauf wird als unvollständig markiert.",
-            file=sys.stderr,
-        )
-        return 1
-
-    if not args.dry_run:
-        state.prune(today)
-        state.save()
-
-    if findings:
-        title, body = render_report(findings, today,
-                                    args.lookback_days, args.openalex_lookback_days)
-        if paused_sources:
-            if args.dry_run:
-                body += (
-                    "\n\n> **Teilweise Abfrage (Dry-Run):** Wegen einer Zugriffsbeschränkung "
-                    f"wurden die Quellen {', '.join(sorted(paused_sources))} nicht "
-                    "vollständig durchsucht. Der Fortschritt wurde nicht gespeichert."
-                )
-            else:
-                body += (
-                    "\n\n> **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung wurden "
-                    f"die Quellen {', '.join(sorted(paused_sources))} nicht vollständig "
-                    "durchsucht. Der nächste Lauf setzt die Abfrage an der offenen Stelle fort."
-                )
-        if args.dry_run:
-            print(f"\n--- REPORT (dry-run) ---\n# {title}\n\n{body}")
-        else:
+    pending = state.pending_publications()
+    by_person: dict[str, list[Publication]] = defaultdict(list)
+    for pub in pending:
+        by_person[pub.matched_authors[0]].append(pub)
+    by_name = {r.name: r for r in researchers}
+    findings = [(by_name.get(name) or Researcher(name), sorted(pubs, key=lambda p: p.title.casefold()))
+                for name, pubs in sorted(by_person.items(), key=lambda item: item[0].casefold())]
+    candidates = sorted(state.candidates.values(), key=lambda c: c["discovered_at"], reverse=True)
+    title, body = render_report(findings, now.date(), stats, candidates)
+    if args.dry_run:
+        print(f"# {title}\n\n{body}")
+    else:
+        latest = render_latest(title, body, dt.datetime.now(dt.timezone.utc))
+        Path(args.latest).write_text(latest, encoding="utf-8")
+        if pending:
             Path(args.report).write_text(body, encoding="utf-8")
             Path(args.title_file).write_text(title + "\n", encoding="utf-8")
-            Path(args.latest).write_text(
-                render_latest(title, body, dt.datetime.now(dt.timezone.utc)),
-                encoding="utf-8",
-            )
+            state.acknowledge(pending)
+        else:
+            Path(args.report).unlink(missing_ok=True)
+            Path(args.title_file).unlink(missing_ok=True)
+        state.save()
+        print(f"{title} · {len(open_tasks)} Abfragen offen · {client.calls} API-Aufrufe.")
+    return 1 if failed or stopped() else 0
 
-    return 0
+
+def main(argv: list[str] | None = None, *, stopped: Callable[[], bool] = lambda: False) -> int:
+    try:
+        return run(parse_args(argv), stopped)
+    except (ValueError, OSError) as exc:
+        print(f"Tracker: {exc}", file=sys.stderr)
+        return 1
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    stop = Event()
+    signal.signal(signal.SIGTERM, lambda *_: stop.set())
+    raise SystemExit(main(stopped=stop.is_set))

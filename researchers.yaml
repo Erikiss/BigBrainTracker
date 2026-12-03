@@ -6,16 +6,17 @@
 #   aliases:          weitere Schreibweisen (gemeinsame Suche + Namensabgleich),
 #                     z. B. Varianten mit mittlerem Initial ("Quoc V. Le")
 #   categories:       Tags, nur für die Gruppierung im Report
-#   sources:          Teilmenge von [arxiv, openalex]; Standard: beide.
-#                     Bei sehr häufigen Namen lohnt es sich, auf arxiv zu beschränken.
+#   affiliations:     Namensbestandteile bekannter Forschungseinrichtungen
+#   coauthors:        bekannte Koautoren als zusätzlicher Identitätsbeleg
+#   sources:          Historischer Plattformfilter; [arxiv] beschränkt bestätigte Treffer
+#                     auf arXiv-Paper. Alle Suchanfragen laufen über Google.
 #   arxiv_categories: Präfix-Filter für arXiv-Kategorien (z. B. ["cs.", "stat."]),
 #                     reduziert Fehltreffer bei Namensgleichheit
-#   openalex_id:      OpenAlex-Autoren-ID (z. B. A5023888391) für exakte Zuordnung statt
-#                     Namenssuche – zu finden über https://api.openalex.org/authors?search=Vorname+Nachname
+#   openalex_id:      Historische OpenAlex-Autoren-ID (wird aufbewahrt).
 #   enabled:          false, um eine Person zu pausieren (Standard: true)
 #
 # Diakritika werden automatisch normalisiert (auch als zusätzliche Suchvariante
-# verwendet), mittlere Namen/Initialen werden beim Abgleich ignoriert.
+# verwendet). Vorhandene Namensvarianten werden beim Abgleich berücksichtigt.
 # Abgekürzte Vornamen ("J. Wei") werden bewusst NICHT akzeptiert, um Fehltreffer
 # bei häufigen Nachnamen zu vermeiden.
 
@@ -54,6 +55,9 @@ researchers:
     categories: [foundation-models, llms-scaling]
   - name: Fei-Fei Li
     aliases: [Li Fei-Fei]
+    # Personenbezogene Belege: https://profiles.stanford.edu/fei-fei-li
+    affiliations: [Stanford, World Labs]
+    coauthors: [Jia Deng]
     categories: [foundation-models, computer-vision]
   - name: Jürgen Schmidhuber
     categories: [foundation-models, theoretical-ai]
@@ -69,7 +73,7 @@ researchers:
     categories: [foundation-models]
   - name: David Silver
     categories: [foundation-models, reinforcement-learning]
-    sources: [arxiv]            # häufiger Name; OpenAlex liefert viele Fremdtreffer
+    sources: [arxiv]            # häufiger Name; nur arXiv-Paper mit passender Fachkategorie
     arxiv_categories: ["cs.", "stat."]
   - name: Koray Kavukcuoglu
     categories: [foundation-models]
@@ -155,7 +159,7 @@ researchers:
     categories: [interpretability-safety, goodfire]
   - name: Andrew Lee
     categories: [interpretability-safety, goodfire]
-    sources: [arxiv]            # Namensgleichheit: vorerst ohne OpenAlex-Namenssuche
+    sources: [arxiv]            # wegen Namensgleichheit auf arXiv-Paper beschränkt
     arxiv_categories: ["cs.", "stat.", "q-bio."]
   - name: Archa Jain
     categories: [interpretability-safety, goodfire]
@@ -193,7 +197,7 @@ researchers:
     categories: [interpretability-safety, goodfire]
   - name: Eric Ho
     categories: [interpretability-safety, goodfire]
-    sources: [arxiv]            # Namensgleichheit: vorerst ohne OpenAlex-Namenssuche
+    sources: [arxiv]            # wegen Namensgleichheit auf arXiv-Paper beschränkt
     arxiv_categories: ["cs.", "stat.", "q-bio."]
   - name: Eric J. Michaud
     categories: [interpretability-safety, goodfire]
@@ -227,7 +231,7 @@ researchers:
     categories: [interpretability-safety, goodfire]
   - name: Michael Anderson
     categories: [interpretability-safety, goodfire]
-    sources: [arxiv]            # Namensgleichheit: vorerst ohne OpenAlex-Namenssuche
+    sources: [arxiv]            # wegen Namensgleichheit auf arXiv-Paper beschränkt
     arxiv_categories: ["cs.", "stat.", "q-bio."]
   - name: Michael Jae Byun
     aliases: [Michael Byun]
@@ -243,14 +247,14 @@ researchers:
     categories: [interpretability-safety, goodfire]
   - name: Nam Nguyen
     categories: [interpretability-safety, goodfire]
-    sources: [arxiv]            # Namensgleichheit: vorerst ohne OpenAlex-Namenssuche
+    sources: [arxiv]            # wegen Namensgleichheit auf arXiv-Paper beschränkt
     arxiv_categories: ["cs.", "stat.", "q-bio."]
   - name: Neehar Kondapaneni
     categories: [interpretability-safety, goodfire]
   - name: Nicholas Wang
     aliases: [Nicholas K. Wang, Nick Wang]
     categories: [interpretability-safety, goodfire]
-    sources: [arxiv]            # Namensgleichheit: vorerst ohne OpenAlex-Namenssuche
+    sources: [arxiv]            # wegen Namensgleichheit auf arXiv-Paper beschränkt
     arxiv_categories: ["cs.", "stat.", "q-bio."]
   - name: Nick Cammarata
     categories: [interpretability-safety, goodfire]
@@ -447,7 +451,7 @@ researchers:
   # ── Eigene Liste ─────────────────────────────────────────────────────
   - name: Ian Gertz
     categories: [eigene-liste]  # Falls hier jemand Bestimmtes gemeint ist: ggf. Schreibweise
-                                # prüfen oder openalex_id ergänzen
+                                # prüfen oder bekannte Affiliations und Koautoren ergänzen
   - name: Timothy Michael Bennett
     aliases: [Michael Timothy Bennett]
     categories: [eigene-liste]  # vermutlich Michael Timothy Bennett (ANU, AGI-Theorie)

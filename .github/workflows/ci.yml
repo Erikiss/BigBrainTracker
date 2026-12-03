@@ -2,6 +2,7 @@ name: CI
 
 on:
   push:
+  pull_request:
 
 permissions:
   contents: read
@@ -22,8 +23,10 @@ jobs:
       - name: Abhängigkeiten installieren
         run: pip install -r requirements.txt
 
-      - name: Konfiguration validieren
-        run: python -m tracker --check-config
+      - name: Konfiguration mit beiden Suchanbietern validieren
+        run: |
+          SEARCH_PROVIDER=serpapi python -m tracker --check-config
+          SEARCH_PROVIDER=searchapi python -m tracker --check-config
 
-      - name: Tests ausführen
+      - name: Offline-Tests für Suche, Verifikation und Report ausführen
         run: python -m unittest discover -s tests -v

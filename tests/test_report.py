@@ -1,90 +1,99 @@
 import datetime as dt
 import unittest
+from dataclasses import replace
 
 from tracker.config import Researcher
 from tracker.model import Publication
-from tracker.report import render_report
+from tracker.report import RunStats, render_latest, render_report
 
 
-RUN_DATE = dt.date(2026, 11, 17)
-
-
-def _publication(pid, title, source="arxiv"):
-    return Publication(
-        source=source,
-        pid=pid,
-        title=title,
-        url=f"https://example.org/{pid}",
-        published=RUN_DATE,
-    )
+RUN_DATE = dt.date(2026, 12, 3)
+STATS = RunStats(
+    provider="serpapi", window="letzte 24 Stunden",
+    planned_authors=2, completed_authors=2, planned_queries=4, open_queries=0,
+    failed_queries=0, page_limited=0, api_calls=4, request_budget=10,
+)
 
 
 class ReportTests(unittest.TestCase):
-    def test_shared_paper_is_displayed_once_and_empty_sections_are_removed(self):
-        shared = _publication("arxiv:2611.07071", "Shared paper")
-        unique = _publication("arxiv:2611.99999", "Distinct paper")
-        findings = [
-            (Researcher("Alice Example"), [shared]),
-            (Researcher("Bob Example"), [shared]),
-            (Researcher("Carol Example"), [unique]),
-        ]
+    def test_confirmed_works_show_coauthors_and_three_distinct_dates(self):
+        alice = Researcher("Alice Example", categories=("computer-vision",))
+        bob = Researcher("Bob Example")
+        paper = Publication(
+            source="example.org", pid="doi:10.1000/test", title="Shared paper",
+            url="https://example.org/shared", doi="10.1000/test",
+            published=dt.date(2026, 11, 12), google_date="vor 9 Stunden",
+            discovered_at="2026-12-03T08:18:00Z",
+            matched_authors=[bob.name, alice.name],
+        )
+        other = replace(paper, url="https://example.org/other", doi="10.1000/other",
+                        pid="doi:10.1000/other", published=None, google_date=None,
+                        matched_authors=[alice.name])
+        title, body = render_report([(alice, [paper, other]), (bob, [])], RUN_DATE, STATS, [])
 
-        title, body = render_report(findings, RUN_DATE, 14, 45)
-
-        self.assertIn("(2)", title)
-        self.assertEqual(body.count("[Shared paper]"), 1)
-        self.assertEqual(body.count("[Distinct paper]"), 1)
-        self.assertIn("### Alice Example", body)
+        self.assertIn("Neu gefundene Veröffentlichungen (2)", title)
+        self.assertIn("### Alice Example _(computer-vision)_", body)
         self.assertNotIn("### Bob Example", body)
-        self.assertIn("### Carol Example", body)
-        self.assertEqual(body.count("### "), 2)
-        # Rendering must not discard the caller's per-person findings.
-        self.assertEqual([len(pubs) for _, pubs in findings], [1, 1, 1])
-        self.assertEqual(render_report(findings, RUN_DATE, 14, 45), (title, body))
+        self.assertIn("Beobachtete Mitautoren **Alice Example, Bob Example**", body)
+        self.assertEqual(body.count("[Shared paper](https://example.org/shared)"), 1)
+        self.assertIn("[Shared paper](https://example.org/other)", body)
+        self.assertIn("example.org · DOI 10.1000/test", body)
+        self.assertIn("Publikationsdatum 2026-11-12 · Google-Datumsangabe vor 9 Stunden", body)
+        self.assertIn("Entdeckt 2026-12-03T08:18:00Z", body)
+        self.assertIn("Publikationsdatum unbekannt · Google-Datumsangabe unbekannt", body)
 
-    def test_cross_source_titles_and_changed_titles_with_same_id_are_duplicates(self):
-        original = _publication("arxiv:2611.07071", "Shared: Paper!")
-        journal = _publication("doi:10.1000/shared", "shared paper", "openalex")
-        revised = _publication("arxiv:2611.07071", "Revised title")
-        findings = [
-            (Researcher("Alice Example"), [original]),
-            (Researcher("Bob Example"), [journal, revised]),
+    def test_partial_run_keeps_failed_limited_and_unresolved_counts_separate(self):
+        stats = replace(STATS, provider="searchapi", completed_authors=1, open_queries=2,
+                        failed_queries=1, page_limited=1, api_calls=10, budget_limited=True)
+        candidate = {"person": "Alice Example", "title": "Blocked paper", "url": "https://example.org/p",
+                     "reason": "Autorenliste nicht abrufbar"}
+        title, body = render_report([], RUN_DATE, stats, [candidate])
+        self.assertIn("(0)", title)
+        self.assertIn("SearchApi.io", body)
+        self.assertIn("Personen **1 von 2**", body)
+        self.assertIn("Offene Abfragen **2 von 4** · davon mit Fehler **1**", body)
+        self.assertIn("Erreichte Seitenlimits **1**", body)
+        self.assertIn("API-Aufrufe einschließlich Wiederholungen **10 von 10**", body)
+        self.assertIn("Request-Budget ist ausgeschöpft", body)
+        self.assertNotIn("Alle geplanten Abfragen abgeschlossen", body)
+        self.assertIn("Ungeklärte Kandidaten **1**", body)
+        self.assertIn("### Ungeklärte Kandidaten", body)
+        self.assertIn("[Blocked paper](https://example.org/p) · Alice Example · Autorenliste", body)
+
+    def test_empty_success_has_coverage_note_and_latest_run_timestamp(self):
+        title, body = render_report([], RUN_DATE, replace(STATS, empty_queries=4), [])
+        self.assertIn("Alle geplanten Abfragen abgeschlossen", body)
+        self.assertIn("ohne organische Treffer **4**", body)
+        self.assertIn("Offene Abfragen **0 von 4**", body)
+        self.assertNotIn("### Ungeklärte Kandidaten", body)
+        when = dt.datetime.fromisoformat("2026-12-03T10:23:00+02:00")
+        self.assertIn("Letzter Suchlauf am 2026-12-03 08:23 UTC", render_latest(title, body, when))
+
+    def test_interruption_reports_examples_and_full_checkpoint(self):
+        examples = ('"Alice" site:arxiv.org · HTTP 429', '"Alice" · offen',
+                    '"Bob" · Seitenlimit', '"Bob" site:arxiv.org · offen')
+        stats = replace(STATS, completed_authors=0, open_queries=4, interrupted=True,
+                        open_examples=examples)
+        _, body = render_report([], RUN_DATE, stats, [])
+        self.assertIn("vorzeitig unterbrochen", body)
+        self.assertIn("data/seen.json", body)
+        for example in examples[:3]:
+            self.assertIn(example, body)
+        self.assertNotIn(examples[3], body)
+
+    def test_candidate_metadata_cannot_change_report_layout_or_link_destination(self):
+        candidates = [
+            {"title": "[Fake](x)\n@team", "url": "javascript:alert(1)",
+             "person": "Alice Example", "reason": "<details>"},
+            {"title": "Example two", "url": "https://example.org/a)b",
+             "person": "Bob Example", "reason": "Autoren unbekannt"},
         ]
-
-        title, body = render_report(findings, RUN_DATE, 14, 45)
-
-        self.assertIn("(1)", title)
-        self.assertEqual(body.count("- **"), 1)
-        self.assertIn("[Shared: Paper!]", body)
-        self.assertNotIn("### Bob Example", body)
-
-    def test_late_duplicate_links_merge_previously_distinct_entries(self):
-        original = _publication("arxiv:2611.07071", "Original title")
-        journal = _publication("doi:10.1000/shared", "Updated title", "openalex")
-        bridge = _publication("arxiv:2611.07071", "Updated title")
-        findings = [
-            (Researcher("Alice Example"), [original]),
-            (Researcher("Bob Example"), [journal]),
-            (Researcher("Carol Example"), [bridge]),
-        ]
-
-        title, body = render_report(findings, RUN_DATE, 14, 45)
-
-        self.assertIn("(1)", title)
-        self.assertEqual(body.count("- **"), 1)
-        self.assertIn("[Original title]", body)
-        self.assertEqual(body.count("### "), 1)
-
-    def test_empty_title_keys_do_not_merge_distinct_publications(self):
-        findings = [
-            (Researcher("Alice Example"), [_publication("arxiv:2611.1", "")]),
-            (Researcher("Bob Example"), [_publication("arxiv:2611.2", "...")]),
-        ]
-
-        title, body = render_report(findings, RUN_DATE, 14, 45)
-
-        self.assertIn("(2)", title)
-        self.assertEqual(body.count("- **"), 2)
+        _, body = render_report([], RUN_DATE, STATS, candidates)
+        self.assertNotIn("javascript:", body)
+        self.assertNotIn("@team", body)
+        self.assertNotIn("<details>", body)
+        self.assertNotIn("[Fake](x)", body)
+        self.assertIn("[Example two](https://example.org/a%29b)", body)
 
 
 if __name__ == "__main__":
