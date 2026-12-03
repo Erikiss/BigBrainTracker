@@ -46,6 +46,12 @@ def name_tokens(name: str) -> list[str]:
     return [token for token in _NON_ALNUM.split(name) if token]
 
 
+def _compound_given_name(name: str) -> bool:
+    # Commas invert the name; hyphenated given names retain all their parts.
+    given = name.split(",", 1)[-1].split()
+    return bool(given and re.search(r"[-‐‑–—]", given[0]))
+
+
 def matches(author_name: str, target_names: Iterable[str]) -> bool:
     """True if ``author_name`` plausibly refers to one of ``target_names``."""
     author = name_tokens(author_name)
@@ -57,6 +63,8 @@ def matches(author_name: str, target_names: Iterable[str]) -> bool:
             continue
         if author == target:
             return True
+        if _compound_given_name(author_name) or _compound_given_name(target_name):
+            continue
         if (
             len(author) >= 2
             and len(target) >= 2

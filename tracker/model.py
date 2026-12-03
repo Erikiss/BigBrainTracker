@@ -10,14 +10,19 @@ from .names import title_key
 
 @dataclass
 class Publication:
-    source: str                 # "arxiv" | "openalex"
-    pid: str                    # canonical id: "arxiv:2507.01234" | "doi:10..." | "openalex:W..."
+    source: str
+    pid: str
     title: str
     url: str
-    published: dt.date
+    published: dt.date | None = None
     authors: list[str] = field(default_factory=list)
     venue: str | None = None
     categories: list[str] = field(default_factory=list)
+    doi: str | None = None
+    arxiv_id: str | None = None
+    google_date: str | None = None
+    discovered_at: str | None = None  # ISO 8601 UTC timestamp
+    matched_authors: list[str] = field(default_factory=list)
 
     @property
     def title_id(self) -> str:

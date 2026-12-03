@@ -1,5 +1,7 @@
 # 🧠 Neue Publikationen (4) – 2026-12-03
 
+> **Archivstand vor der Umstellung auf Google-Websuche.** Die vier Funde und ihre Autorenzuordnungen stammen aus den arXiv- und OpenAlex-Abfragen vom 3. Dezember. Der nächste Suchlauf aktualisiert diese Übersicht.
+
 _Letzter Lauf mit Funden: 2026-12-03 05:32 UTC – erzeugt von [daily-check](.github/workflows/daily-check.yml)._
 
 Automatische Abfrage vom **2026-12-03**: **4** neue Publikation(en), einmalig gelistet unter **3** beobachteten Person(en).

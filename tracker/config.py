@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from pathlib import Path
 
 import yaml
@@ -13,7 +13,7 @@ VALID_SOURCES = ("arxiv", "openalex")
 
 _ALLOWED_KEYS = {
     "name", "aliases", "categories", "sources",
-    "arxiv_categories", "openalex_id", "enabled",
+    "arxiv_categories", "openalex_id", "enabled", "affiliations", "coauthors",
 }
 
 
@@ -30,6 +30,8 @@ class Researcher:
     arxiv_categories: tuple[str, ...] = ()
     openalex_id: str | None = None
     enabled: bool = True
+    affiliations: tuple[str, ...] = ()
+    coauthors: tuple[str, ...] = ()
 
     def search_names(self) -> tuple[str, ...]:
         """Names accepted when checking a result's author list."""
@@ -96,5 +98,7 @@ def load_config(path: str | Path) -> list[Researcher]:
             arxiv_categories=_str_tuple(raw.get("arxiv_categories"), name, "arxiv_categories"),
             openalex_id=openalex_id.strip() if isinstance(openalex_id, str) else None,
             enabled=bool(raw.get("enabled", True)),
+            affiliations=_str_tuple(raw.get("affiliations"), name, "affiliations"),
+            coauthors=_str_tuple(raw.get("coauthors"), name, "coauthors"),
         ))
     return researchers

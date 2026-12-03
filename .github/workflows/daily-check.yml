@@ -2,17 +2,29 @@ name: Täglicher Publikations-Check
 
 on:
   schedule:
-    - cron: "30 5 * * *"   # täglich 05:30 UTC (07:30 MESZ / 06:30 MEZ)
+    - cron: "30 5 * * *"
   workflow_dispatch:
     inputs:
       lookback_days:
-        description: "Suchfenster arXiv (Tage)"
-        required: false
-        default: "14"
+        description: Google-Suchfenster in Tagen (Standard 1)
+        type: string
+      start_date:
+        description: Erster Kalendertag für historische Suche (YYYY-MM-DD, mit end_date)
+        type: string
+      end_date:
+        description: Letzter Kalendertag für historische Suche (YYYY-MM-DD, mit start_date)
+        type: string
+      only:
+        description: Auswahl beobachteter Namen, durch Kommas getrennt (leer für alle)
+        type: string
+      request_budget:
+        description: Maximale API-Aufrufe in diesem Lauf
+        type: string
+      page_budget:
+        description: Maximale Seiten je Suchabfrage in diesem Lauf
+        type: string
 
-permissions:
-  contents: write
-  issues: write
+permissions: {}
 
 concurrency:
   group: publication-check
@@ -21,9 +33,16 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      report_id: ${{ steps.report.outputs.artifact-id }}
+      persisted: ${{ steps.persist.outcome }}
     steps:
-      - name: Repository auschecken
+      - name: Aktuellen Stand des gewählten Branches auschecken
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - name: Python einrichten
         uses: actions/setup-python@v5
@@ -34,34 +53,79 @@ jobs:
       - name: Abhängigkeiten installieren
         run: pip install -r requirements.txt
 
-      - name: Publikationen abfragen
+      - name: Google durchsuchen und Funde prüfen
+        id: search
+        continue-on-error: true
         env:
-          LOOKBACK_DAYS: ${{ inputs.lookback_days || '14' }}
-          OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO }}
-        run: python -m tracker
+          SEARCH_PROVIDER: ${{ vars.SEARCH_PROVIDER || 'serpapi' }}
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+          SEARCHAPI_API_KEY: ${{ secrets.SEARCHAPI_API_KEY }}
+          LOOKBACK_DAYS: ${{ inputs.lookback_days || vars.LOOKBACK_DAYS || '1' }}
+          SEARCH_REQUEST_BUDGET: ${{ inputs.request_budget || vars.SEARCH_REQUEST_BUDGET || '1000' }}
+          SEARCH_PAGE_BUDGET: ${{ inputs.page_budget || vars.SEARCH_PAGE_BUDGET || '3' }}
+          SEARCH_RETRIES: ${{ vars.SEARCH_RETRIES || '2' }}
+          SEARCH_QUERY_TEMPLATES: ${{ vars.SEARCH_QUERY_TEMPLATES }}
+          SEARCH_DOMAINS: ${{ vars.SEARCH_DOMAINS }}
+          START_DATE: ${{ inputs.start_date }}
+          END_DATE: ${{ inputs.end_date }}
+          ONLY_NAMES: ${{ inputs.only }}
+        run: |
+          args=()
+          if [[ -n "$START_DATE" ]]; then args+=(--start-date "$START_DATE"); fi
+          if [[ -n "$END_DATE" ]]; then args+=(--end-date "$END_DATE"); fi
+          if [[ -n "$ONLY_NAMES" ]]; then args+=(--only "$ONLY_NAMES"); fi
+          if [[ -z "$SEARCH_QUERY_TEMPLATES" ]]; then unset SEARCH_QUERY_TEMPLATES; fi
+          if [[ -z "$SEARCH_DOMAINS" ]]; then unset SEARCH_DOMAINS; fi
+          # Vor dem Sechs-Stunden-Limit des Runners den Seitenstand sichern können.
+          timeout --kill-after=5m 320m python -m tracker "${args[@]}"
 
-      - name: Stand committen (data/seen.json, LATEST.md)
+      - name: Bestätigte Neufunde für das Issue bereitstellen
+        id: report
+        if: ${{ hashFiles('report.md') != '' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: publikationsreport-${{ github.run_attempt }}
+          path: |
+            report.md
+            report_title.txt
+          if-no-files-found: error
+
+      - name: Suchfortschritt und LATEST.md sichern
+        id: persist
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/seen.json LATEST.md
-          if git diff --cached --quiet; then
-            echo "Keine Änderungen zu committen."
-          else
+          if ! git diff --cached --quiet; then
             git commit -m "chore: Publikationsstand vom $(date -u +%F)"
             git push
           fi
 
+      - name: Fehler der Suchabfrage melden
+        if: ${{ steps.search.outcome == 'failure' }}
+        run: exit 1
+
+  publish:
+    needs: check
+    if: ${{ !cancelled() && needs.check.outputs.persisted == 'success' && needs.check.outputs.report_id != '' }}
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Report dieses Laufs laden
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: ${{ needs.check.outputs.report_id }}
+          merge-multiple: true
+
       - name: Issue mit neuen Publikationen erstellen
-        if: ${{ hashFiles('report.md') != '' }}
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           gh label create "publikationen" \
             --color "1D76DB" \
             --description "Automatische Publikations-Updates" \
-            --force || true
-          gh issue create \
-            --title "$(cat report_title.txt)" \
-            --body-file report.md \
-            --label "publikationen"
+            --force
+          gh issue create --label "publikationen" \
+            --title "$(cat report_title.txt)" --body-file report.md
