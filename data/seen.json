@@ -1849,7 +1849,11 @@
   "Michael Mahoney|title:where when and how many bits scaling laws for sgd with stochastic rounding": "2026-11-03",
   "Michael Mahoney|title:why heavy tailed weight spectra predict model quality": "2026-10-12",
   "Michael Mahoney|title:zatom 2 multitask pretraining on atomistic data for generative modeling across domains": "2026-10-09",
+  "Michael Pearce|arxiv:2612.03699": "2026-12-06",
+  "Michael Pearce|doi:10.1017/9781009624671": "2026-12-06",
   "Michael Pearce|doi:10.1111/1468-0319.70093": "2026-11-24",
+  "Michael Pearce|title:beyond correspondence cross view robot state geometric similarity from vggt": "2026-12-06",
+  "Michael Pearce|title:the cambridge companion to theatre and ecology": "2026-12-06",
   "Michael Pearce|title:world economic prospects monthly global": "2026-11-24",
   "Mozes Jacobs|arxiv:2610.20750": "2026-11-16",
   "Mozes Jacobs|arxiv:2610.20767": "2026-11-16",
@@ -2426,6 +2430,7 @@
   "Surya Ganguli|doi:10.25740/bt786xh2640": "2026-09-23",
   "Surya Ganguli|doi:10.25740/ng325xk8986": "2026-09-23",
   "Surya Ganguli|doi:10.25740/sn292vh7429": "2026-09-23",
+  "Surya Ganguli|doi:10.25740/yk609vk4877": "2026-12-06",
   "Surya Ganguli|doi:10.5281/zenodo.21669733": "2026-08-05",
   "Surya Ganguli|doi:10.64898/2026.07.19.739385": "2026-08-05",
   "Surya Ganguli|title:a predictive theory of experimental design for inferring neural population geometry in large scale recordings": "2026-08-05",
@@ -2433,6 +2438,7 @@
   "Surya Ganguli|title:an exact information theory of generalization phase transitions in bayesian diffusion models": "2026-07-15",
   "Surya Ganguli|title:evaluating neural data tokenizers a framework for assessing learned representations of spiking activity": "2026-12-02",
   "Surya Ganguli|title:high capacity associative memory in a quantum optical spin glass": "2026-09-23",
+  "Surya Ganguli|title:information limits in neuronal codes and time lapse registration of calcium imaging datasets": "2026-12-06",
   "Surya Ganguli|title:physics of agents statistical mechanics predicts collective behavior of ai agents": "2026-08-18",
   "Surya Ganguli|title:population geometry core theory code for inferring neural population geometry from large scale recordings": "2026-08-05",
   "Surya Ganguli|title:principles of scaling in language models from pretraining to test time reasoning": "2026-09-23",
@@ -2699,7 +2705,7 @@
   "Zoubin Ghahramani|title:advancedhmc jl": "2026-07-15"
  },
  "scan_cursors": {
-  "arxiv": "Elana Simon",
-  "openalex": "Fenil Doshi"
+  "arxiv": "Ian Gertz",
+  "openalex": "Kaiming He"
  }
 }
