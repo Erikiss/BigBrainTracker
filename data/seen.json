@@ -229,6 +229,8 @@
   "Chelsea Finn|arxiv:2612.03534": "2026-12-05",
   "Chelsea Finn|doi:10.1109/lra.2026.3752306": "2026-12-05",
   "Chelsea Finn|doi:10.25740/bc593xk6743": "2026-07-15",
+  "Chelsea Finn|doi:10.25740/xz811gf4412": "2026-12-09",
+  "Chelsea Finn|title:adapting foundation models for robotic manipulation": "2026-12-09",
   "Chelsea Finn|title:aloha lightning learning fast and precise manipulation": "2026-11-18",
   "Chelsea Finn|title:chorus decentralized multi embodiment collaboration with one vla policy": "2026-07-15",
   "Chelsea Finn|title:cross controller transfer via in context behavior adaptation": "2026-10-30",
@@ -2469,6 +2471,7 @@
   "Surya Ganguli|arxiv:2608.16578": "2026-08-18",
   "Surya Ganguli|arxiv:2611.26101": "2026-11-20",
   "Surya Ganguli|arxiv:2611.38540": "2026-12-02",
+  "Surya Ganguli|arxiv:2612.10418": "2026-12-09",
   "Surya Ganguli|doi:10.1038/s41467-026-74227-1": "2026-08-05",
   "Surya Ganguli|doi:10.1126/science.aec3917": "2026-09-23",
   "Surya Ganguli|doi:10.25740/bt786xh2640": "2026-09-23",
@@ -2487,6 +2490,7 @@
   "Surya Ganguli|title:population geometry core theory code for inferring neural population geometry from large scale recordings": "2026-08-05",
   "Surya Ganguli|title:principles of scaling in language models from pretraining to test time reasoning": "2026-09-23",
   "Surya Ganguli|title:revealing pathway interactions in network computations with complete path contribution": "2026-11-20",
+  "Surya Ganguli|title:stimulus conditioned flow matching captures shared variability in population spike trains": "2026-12-09",
   "Surya Ganguli|title:structured representations of neural networks transfer learning and sequence learning": "2026-09-23",
   "Surya Ganguli|title:unified 3d scene understanding and simulation through physical world modeling": "2026-09-23",
   "Sébastien Bubeck|doi:10.1145/3831240": "2026-12-02",
@@ -2757,7 +2761,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Bruno Olshausen",
-  "openalex": "Tim Dettmers"
+  "arxiv": "Jitendra Malik",
+  "openalex": "Shane Legg"
  }
 }
