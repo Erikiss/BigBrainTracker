@@ -2,7 +2,9 @@ name: Täglicher Publikations-Check
 
 on:
   schedule:
-    - cron: "30 5 * * *"   # täglich 05:30 UTC (07:30 MESZ / 06:30 MEZ)
+    - cron: "30 5 * * *"   # bestehend: täglich 05:30 UTC (07:30 MESZ / 06:30 MEZ)
+    - cron: "0 2 * * *"    # 04:00 MESZ (02:00 UTC)
+    - cron: "0 3 * * *"    # 04:00 MEZ (03:00 UTC)
   workflow_dispatch:
     inputs:
       lookback_days:
@@ -43,7 +45,7 @@ jobs:
       - name: Stand committen (data/seen.json, LATEST.md)
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898279[bot]@users.noreply.github.com"
           git add data/seen.json LATEST.md
           if git diff --cached --quiet; then
             echo "Keine Änderungen zu committen."
