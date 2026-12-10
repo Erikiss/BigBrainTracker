@@ -1,40 +1,32 @@
-# 🧠 Neue Publikationen (7) – 2026-12-10
+# 🧠 Neue Publikationen (5) – 2026-12-10
 
-_Letzter Lauf mit Funden: 2026-12-10 17:26 UTC – erzeugt von [daily-check](.github/workflows/daily-check.yml)._
+_Letzter Lauf mit Funden: 2026-12-10 21:20 UTC – erzeugt von [daily-check](.github/workflows/daily-check.yml)._
 
-Automatische Abfrage vom **2026-12-10**: **7** neue Publikation(en), einmalig gelistet unter **7** beobachteten Person(en).
+Automatische Abfrage vom **2026-12-10**: **5** neue Publikation(en), einmalig gelistet unter **5** beobachteten Person(en).
 
 _Suchfenster nach Veröffentlichungsdatum: arXiv 14 Tage, OpenAlex 45 Tage. Bereits gemeldete Einträge werden übersprungen; reine Namenssuche kann vereinzelt Fehltreffer (Namensgleichheit) enthalten._
 
 _Gemeinsame Arbeiten erscheinen nur bei der ersten zugeordneten Person in der alphabetischen Report-Reihenfolge; das bezeichnet keine Erstautorenschaft._
 
-### Chelsea Finn _(foundation-models)_
+### Konrad Kording _(neuroscience)_
 
-- **2026-12-06** · [EXPO2: Performant Expressive Policy RL That Works Out of the Box](https://arxiv.org/abs/2612.09497) — arXiv · cs.LG
+- **2026-12-09** · [Navigating correlation, causation, and interpretation in resting-state fMRI](https://doi.org/10.1038/s41467-026-79444-2) — OpenAlex · Nature Communications
 
-### Ching Fang _(interpretability-safety, goodfire)_
+### Marcus Hutter _(theoretical-ai)_
 
-- **2026-12-01** · [Orthopedic implant-associated infections due to Mycoplasma hominis: systematic review and retrospective analysis with clinical insights](https://doi.org/10.1016/j.diagmicrobio.2026.117813) — OpenAlex · Diagnostic Microbiology and Infectious Disease
+- **2026-12-09** · [Algorithmic Optimal Transport for Time Series and Dynamical Systems: Sharp Interaction Thresholds, Predictive Kernels, and Sampling Limits](https://doi.org/10.3390/e28121358) — OpenAlex · Entropy
 
-### Emma Brunskill _(reinforcement-learning)_
+### Michael Anderson _(interpretability-safety, goodfire)_
 
-- **2026-12-07** · [Debugging Tools for Reward Misalignment](https://doi.org/10.48550/arxiv.2612.11961) — OpenAlex · arXiv
+- **2026-12-09** · [AsymmAR: Effects of Asymmetric Augmented Reality Access in Co-located Collaboration](https://arxiv.org/abs/2612.14541) — arXiv · cs.HC
 
-### Fei-Fei Li _(foundation-models, computer-vision)_
+### Terrence Sejnowski _(neuroscience)_
 
-- **2026-12-08** · [Atlas: Autoregressive View Synthesis from Reconstruction to Generation](https://arxiv.org/abs/2612.12474) — arXiv · cs.CV
+- **2026-12-09** · [Delay-compensated distributed coordination across brain areas reconciles functional specialization and brain-wide representations](https://doi.org/10.64898/2026.12.06.771751) — OpenAlex · bioRxiv (Cold Spring Harbor Laboratory)
 
-### Quoc Le _(foundation-models)_
+### Yann LeCun _(foundation-models, theoretical-ai)_
 
-- **2026-12-09** · [Gamma-irradiated Graphene Oxide/Chitosan Nanosheets as Functional Interfacial Precursors for Silver Nanoparticle-loaded Antibacterial Chitosan Films](https://doi.org/10.1380/ejssnt.2026-018) — OpenAlex · e-Journal of Surface Science and Nanotechnology
-
-### Richard Sutton _(reinforcement-learning, theoretical-ai)_
-
-- **2026-12-09** · [When the tumor is the immune cell: innate sensing, interferon programs and a proposed inversion of the checkpoint circuit in HTLV-1-associated adult T-cell leukemia/lymphoma](https://doi.org/10.3389/fcimb.2026.2032874) — OpenAlex · Frontiers in Cellular and Infection Microbiology
-
-### Sergey Levine _(foundation-models)_
-
-- **2026-12-08** · [HARP: Hindsight Reflection Autonomously Improves Robot Policies](https://arxiv.org/abs/2612.13865) — arXiv · cs.RO
+- **2026-12-08** · [EgoExoWM: Agent-Environment Factorization for World Models](https://arxiv.org/abs/2612.13857) — OpenAlex · arXiv
 
 
 > **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung wurden die Quellen arxiv, openalex nicht vollständig durchsucht. Der nächste Lauf setzt die Abfrage an der offenen Stelle fort.
