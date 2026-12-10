@@ -51,7 +51,18 @@ jobs:
             echo "Keine Änderungen zu committen."
           else
             git commit -m "chore: Publikationsstand vom $(date -u +%F)"
-            git push
+            for attempt in 1 2 3; do
+              git fetch origin "$GITHUB_REF_NAME"
+              git rebase FETCH_HEAD
+              if git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"; then
+                exit 0
+              fi
+              if [ "$attempt" -eq 3 ]; then
+                echo "Push failed after $attempt attempts."
+                exit 1
+              fi
+              echo "Push rejected; retrying with the latest branch state (attempt $((attempt + 1)))."
+            done
           fi
 
       - name: Issue mit neuen Publikationen erstellen
