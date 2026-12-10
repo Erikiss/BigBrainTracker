@@ -45,7 +45,7 @@ jobs:
       - name: Stand committen (data/seen.json, LATEST.md)
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898279[bot]@users.noreply.github.com"
+          git config user.email "418982749+github-actions[bot]@users.noreply.github.com"
           git add data/seen.json LATEST.md
           if git diff --cached --quiet; then
             echo "Keine Änderungen zu committen."
