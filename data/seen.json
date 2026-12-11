@@ -234,6 +234,7 @@
   "Chelsea Finn|arxiv:2611.38518": "2026-12-01",
   "Chelsea Finn|arxiv:2612.03534": "2026-12-05",
   "Chelsea Finn|arxiv:2612.09497": "2026-12-10",
+  "Chelsea Finn|arxiv:2612.16126": "2026-12-11",
   "Chelsea Finn|doi:10.1109/lra.2026.3752306": "2026-12-05",
   "Chelsea Finn|doi:10.25740/bc593xk6743": "2026-07-15",
   "Chelsea Finn|doi:10.25740/xz811gf4412": "2026-12-09",
@@ -251,6 +252,7 @@
   "Chelsea Finn|title:generative value classifier": "2026-10-19",
   "Chelsea Finn|title:improving robotic generalist policies via flow reversal steering": "2026-07-15",
   "Chelsea Finn|title:librarian agents training llms to curate long context workspaces that anticipate future queries": "2026-10-16",
+  "Chelsea Finn|title:live imitation robot learning in minutes": "2026-12-11",
   "Chelsea Finn|title:llm as a verifier a general purpose verification framework": "2026-07-15",
   "Chelsea Finn|title:longcontextvla scaling robot memory to hundreds of images via reasoning": "2026-12-05",
   "Chelsea Finn|title:mulligan performance guided data collection for efficient on robot learning": "2026-10-06",
@@ -677,6 +679,7 @@
   "Fei-Fei Li|doi:10.1016/j.mcat.2026.116389": "2026-10-11",
   "Fei-Fei Li|doi:10.1016/j.optlastec.2026.116466": "2026-09-29",
   "Fei-Fei Li|doi:10.1016/j.phymed.2026.158681": "2026-08-05",
+  "Fei-Fei Li|doi:10.1016/j.scienta.2026.115356": "2026-12-11",
   "Fei-Fei Li|doi:10.1017/jfm.2026.12063": "2026-11-04",
   "Fei-Fei Li|doi:10.1021/acs.cgd.6c00237": "2026-07-22",
   "Fei-Fei Li|doi:10.1021/acs.inorgchem.6c03250": "2026-09-05",
@@ -956,6 +959,7 @@
   "Fei-Fei Li|doi:10.6084/m9.figshare.34877571": "2026-11-02",
   "Fei-Fei Li|doi:10.6084/m9.figshare.35236546.v1": "2026-12-08",
   "Fei-Fei Li|doi:10.6084/m9.figshare.35249599": "2026-12-09",
+  "Fei-Fei Li|doi:10.6084/m9.figshare.35259904": "2026-12-11",
   "Fei-Fei Li|doi:10.6084/m9.figshare.c.8610184.v1": "2026-07-24",
   "Fei-Fei Li|doi:10.60893/figshare.rsi.34865373": "2026-11-18",
   "Fei-Fei Li|doi:10.60893/figshare.rsi.c.8807304": "2026-11-18",
@@ -1097,6 +1101,7 @@
   "Fei-Fei Li|title:dataset for constructing interconnected cnt networks in binder jetted ceramics via porosity engineering porosity cnt morphology and electrical conductivity": "2026-10-29",
   "Fei-Fei Li|title:datasets and code for climate warming amplifies variability of grassland production": "2026-09-16",
   "Fei-Fei Li|title:de novo gill reference transcriptome salmon quantifications and analysis code for parental and hybrid haliotis diversicolor exposed to low temperature": "2026-12-08",
+  "Fei-Fei Li|title:de novo haemocyte reference transcriptome salmon quantifications and analysis code for parental and hybrid haliotis diversicolor challenged with vibrio": "2026-12-11",
   "Fei-Fei Li|title:decatungstate based metal organic framework for photocatalytic aerobic oxidation of saturated c h bonds via hydrogen atom transfer and single electron transfer": "2026-09-05",
   "Fei-Fei Li|title:decoding autophagy immune crosstalk in diabetic kidney disease ccl2 as a central hub linking autophagic flux to macrophage polarization": "2026-10-06",
   "Fei-Fei Li|title:decoupling polarization from loss a synergistic strategy for high efficiency electrocaloric cooling": "2026-11-15",
@@ -1168,6 +1173,7 @@
   "Fei-Fei Li|title:generating popcorn like fragrant chinese cabbage via crispr cas9 mediated brabadh2 gene editing": "2026-10-17",
   "Fei-Fei Li|title:generation and phenotypic characterization of a crispr cas9 engineered cracd deficient mouse model for post myocardial infarction remodeling studies": "2026-09-10",
   "Fei-Fei Li|title:generative representation learning for scalable latent tokenization": "2026-10-15",
+  "Fei-Fei Li|title:genome wide analysis of the glutathione s transferase tau gstu gene family and its association with seed dormancy in brassica juncea": "2026-12-11",
   "Fei-Fei Li|title:geomechanical twin modeling for ultradeep fractured vuggy carbonate reservoirs a case study from china": "2026-11-02",
   "Fei-Fei Li|title:giant atomic displacement driven reconstructive molecular martensitic structural phase transition in 1d hybrid metal halide actuator": "2026-10-21",
   "Fei-Fei Li|title:glucagon receptor blockade protects spermatogenesis by enhancing pfkfb3 mediated lactate production in sertoli cells": "2026-07-17",
@@ -2662,10 +2668,12 @@
   "Tri Dao|arxiv:2610.13778": "2026-10-12",
   "Tri Dao|arxiv:2612.02036": "2026-12-02",
   "Tri Dao|arxiv:2612.03329": "2026-12-05",
+  "Tri Dao|arxiv:2612.17333": "2026-12-11",
   "Tri Dao|title:addressing the orchestration gap in generalist robots via physical agency": "2026-07-29",
   "Tri Dao|title:dig bench discovery in games": "2026-08-14",
   "Tri Dao|title:dion3 full stack orthogonal updates": "2026-08-14",
   "Tri Dao|title:fantastic ml discoveries and where to find them expert verified evaluation of agents at the frontier of ml research": "2026-12-05",
+  "Tri Dao|title:mini frontier lab can agents automate ai research and train language models from scratch": "2026-12-11",
   "Tri Dao|title:replayssm cache ssm inputs not state": "2026-10-12",
   "Tri Dao|title:sealkv accurate low bit kv compression for faster llm inference": "2026-12-02",
   "Tri Dao|title:thought level beam search for reasoning": "2026-08-11",
@@ -2815,7 +2823,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Oriol Vinyals",
-  "openalex": "Fei-Fei Li"
+  "arxiv": "Dan Hendrycks",
+  "openalex": "Tal Haklay"
  }
 }
