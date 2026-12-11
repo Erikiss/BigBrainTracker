@@ -25,12 +25,16 @@
   "Alexei Efros|arxiv:2610.06851": "2026-10-07",
   "Alexei Efros|arxiv:2610.11751": "2026-10-09",
   "Alexei Efros|arxiv:2610.14136": "2026-10-14",
+  "Alexei Efros|arxiv:2612.15482": "2026-12-11",
+  "Alexei Efros|arxiv:2612.15489": "2026-12-11",
   "Alexei Efros|title:autoregressive modeling of film with applications in video montage": "2026-07-17",
   "Alexei Efros|title:balancing frequencies and pixels in flow matching": "2026-09-03",
   "Alexei Efros|title:base models can reason by taking a cue from training data": "2026-10-07",
   "Alexei Efros|title:bottom up modeling of repeated elements via single image analysis by synthesis": "2026-09-09",
   "Alexei Efros|title:correction training for diffusion models": "2026-10-14",
   "Alexei Efros|title:dino forcing flow models do not denoise what you can predict": "2026-10-09",
+  "Alexei Efros|title:learning to reason over long horizon personal visual data": "2026-12-11",
+  "Alexei Efros|title:learning to write contextualized visual memories for personal ai agents": "2026-12-11",
   "Alexei Efros|title:mosaichunk compositing spatio temporal memory for autoregressive video generation": "2026-10-03",
   "Alexei Efros|title:the many senses of visual similarity a text prompted image perceptual metric": "2026-07-21",
   "Andrew Barto|arxiv:2609.36054": "2026-10-01",
@@ -571,6 +575,7 @@
   "Fei-Fei Li|arxiv:2611.39251": "2026-12-01",
   "Fei-Fei Li|arxiv:2612.04585": "2026-12-05",
   "Fei-Fei Li|arxiv:2612.12474": "2026-12-10",
+  "Fei-Fei Li|arxiv:2612.16850": "2026-12-11",
   "Fei-Fei Li|doi:10.1001/jamanetworkopen.2026.23051": "2026-07-16",
   "Fei-Fei Li|doi:10.1002/adfm.78015": "2026-08-28",
   "Fei-Fei Li|doi:10.1002/adfm.78873": "2026-10-09",
@@ -1274,6 +1279,7 @@
   "Fei-Fei Li|title:preparation method of simulated deep sandstone materials based on dual equivalence of principal components and mechanical properties and quantitative evaluation of simulation effectiveness": "2026-08-09",
   "Fei-Fei Li|title:pressure enhanced superconductivity in the three dimensional electride li6cah": "2026-11-18",
   "Fei-Fei Li|title:prevalence and clinical predictors of myocardial injury in patients with acute supraventricular tachycardia": "2026-10-18",
+  "Fei-Fei Li|title:probing blazar boosted dark matter with paleodetectors": "2026-12-11",
   "Fei-Fei Li|title:probing pretrained image generators for universal vision tasks": "2026-12-05",
   "Fei-Fei Li|title:psychometric properties of the preschool anxiety scale in 2 6 year old chinese autistic children": "2026-09-19",
   "Fei-Fei Li|title:publisher correction spatial isotope deep tracing deciphers inter tissue metabolic crosstalk": "2026-12-09",
@@ -2809,7 +2815,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Emmanuel Candès",
-  "openalex": "Percy Liang"
+  "arxiv": "Oriol Vinyals",
+  "openalex": "Fei-Fei Li"
  }
 }
