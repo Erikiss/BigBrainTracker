@@ -98,11 +98,13 @@
   "Antonio Torralba|doi:10.1016/j.apenergy.2026.128915": "2026-09-23",
   "Antonio Torralba|doi:10.1093/ced/llag370": "2026-09-23",
   "Antonio Torralba|doi:10.1111/jdv.70868": "2026-12-02",
+  "Antonio Torralba|doi:10.3390/s26237689": "2026-12-11",
   "Antonio Torralba|title:a comprehensive review of machine learning in proton exchange membrane fuel cells from materials to intelligent systems": "2026-09-23",
   "Antonio Torralba|title:a theory of contrastive learning with natural images": "2026-07-15",
   "Antonio Torralba|title:ambient llms data efficient supervised fine tuning via temperature matching": "2026-11-18",
   "Antonio Torralba|title:b spline policy accelerating manipulation policies via b spline action representations": "2026-07-15",
   "Antonio Torralba|title:dataset distillation via drifting": "2026-11-13",
+  "Antonio Torralba|title:edge based decision support for anticipating and mitigating mv lv transformer overloads shakti case": "2026-12-11",
   "Antonio Torralba|title:elucidating the design space of lm data attribution": "2026-10-30",
   "Antonio Torralba|title:envdreamer large scale multimodal to environment generation for embodied ai": "2026-10-07",
   "Antonio Torralba|title:latent lattice language models": "2026-11-17",
@@ -1770,6 +1772,7 @@
   "Marcus Hutter|doi:10.3390/e28101084": "2026-10-02",
   "Marcus Hutter|doi:10.3390/e28111208": "2026-11-03",
   "Marcus Hutter|doi:10.3390/e28121358": "2026-12-10",
+  "Marcus Hutter|doi:10.3390/e28121361": "2026-12-11",
   "Marcus Hutter|title:a game theory for foundation models shows new paths to rational cooperation through similarity inference": "2026-08-05",
   "Marcus Hutter|title:algorithmic optimal transport for time series and dynamical systems sharp interaction thresholds predictive kernels and sampling limits": "2026-12-10",
   "Marcus Hutter|title:bridging algorithmic information theory and machine learning part iv solomonoff gaussian hilbert spaces solomonoff gaussian processes and solomonoff gaussian fields": "2026-08-16",
@@ -1778,6 +1781,7 @@
   "Marcus Hutter|title:computable approaches to solomonoff induction a survey from universal prediction to kernels operators and category native projections": "2026-08-02",
   "Marcus Hutter|title:from agi to asi": "2026-07-15",
   "Marcus Hutter|title:from cacophony to hierarchy a principled framework for assessing ai consciousness": "2026-09-29",
+  "Marcus Hutter|title:koopman and transfer operators on kolmogorov rkhss and solomonoff gaussian hilbert spaces": "2026-12-11",
   "Marcus Hutter|title:learning stabilization entropy a control theoretic framework for quantifying training complexity": "2026-11-21",
   "Marcus Hutter|title:retrodicting chaotic systems an algorithmic information theory approach": "2026-11-03",
   "Marcus Hutter|title:time series correlations and kolmogorov complexity a hausdorff dimension perspective": "2026-07-19",
@@ -2604,7 +2608,9 @@
   "Thomas McGrath|arxiv:2610.20840": "2026-11-24",
   "Thomas McGrath|arxiv:2611.07071": "2026-11-16",
   "Thomas McGrath|arxiv:2611.26832": "2026-11-23",
+  "Thomas McGrath|doi:10.1093/ahr/rhag487": "2026-12-11",
   "Thomas McGrath|title:a phenomenology of neural geometry in vision language action models": "2026-11-24",
+  "Thomas McGrath|title:connal parr solidarity and pressure the story of the irish anti apartheid movement": "2026-12-11",
   "Thomas McGrath|title:neural geometry as a learning signal": "2026-11-23",
   "Thomas McGrath|title:shaping monitoring models through their internal representations": "2026-11-16",
   "Tim Dettmers|arxiv:2606.18237": "2026-07-15",
@@ -2823,7 +2829,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Dan Hendrycks",
-  "openalex": "Tal Haklay"
+  "arxiv": "Andrew Lee",
+  "openalex": "Illia Polosukhin"
  }
 }
