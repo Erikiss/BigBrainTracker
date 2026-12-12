@@ -392,12 +392,14 @@
   "Demis Hassabis|doi:10.64898/2026.10.01.756017": "2026-10-06",
   "Demis Hassabis|doi:10.64898/2026.11.11.765857": "2026-11-20",
   "Demis Hassabis|doi:10.64898/2026.12.02.770332": "2026-12-08",
+  "Demis Hassabis|doi:10.64898/2026.12.10.772706": "2026-12-12",
   "Demis Hassabis|title:alphagenome 2 predicts regulatory activity and variant effects across cell states": "2026-11-20",
   "Demis Hassabis|title:designing enzymes for new to nature chemistry and non natural substrates with alphaprotein novo": "2026-10-06",
   "Demis Hassabis|title:function preserving watermarking of ai generated proteins": "2026-10-01",
   "Demis Hassabis|title:gemma 4 technical report": "2026-07-15",
   "Demis Hassabis|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08",
   "Demis Hassabis|title:semiprime factorization with discrete diffusion and beam search scaling laws": "2026-11-10",
+  "Demis Hassabis|title:structure based prediction of kinase signalling across evolution": "2026-12-12",
   "Demis Hassabis|title:supplementary data 2 designed and predicted structures of all designs": "2026-10-22",
   "Doina Precup|arxiv:2606.03962": "2026-07-15",
   "Doina Precup|arxiv:2606.06464": "2026-07-15",
@@ -851,6 +853,7 @@
   "Fei-Fei Li|doi:10.3389/fpsyt.2026.1967501": "2026-11-12",
   "Fei-Fei Li|doi:10.3389/fpubh.2026.1901898": "2026-08-06",
   "Fei-Fei Li|doi:10.3389/fpubh.2026.1953335": "2026-10-31",
+  "Fei-Fei Li|doi:10.3389/fspas.2026.1991858": "2026-12-12",
   "Fei-Fei Li|doi:10.3389/ftox.2026.1904192": "2026-08-13",
   "Fei-Fei Li|doi:10.3390/aerospace13080676": "2026-07-30",
   "Fei-Fei Li|doi:10.3390/ani16142255": "2026-07-23",
@@ -1219,6 +1222,7 @@
   "Fei-Fei Li|title:interpretation of chirality imprinted on photoelectron momentum spectra by three dimensional light fields": "2026-09-17",
   "Fei-Fei Li|title:intrinsic chiralfiber lasers enabled by chiral supramolecularglasses": "2026-08-08",
   "Fei-Fei Li|title:investigation of cold flow field characteristics in strut cavity integrated afterburner": "2026-08-08",
+  "Fei-Fei Li|title:investigation of regularization constraints in regional venus gravity field recovery based on the hotine kernel": "2026-12-12",
   "Fei-Fei Li|title:iron oxidation state and asymmetric coordination control the activity stability tradeoff in fe n c oxygen reduction catalysts": "2026-12-07",
   "Fei-Fei Li|title:isatuximab subcutaneous delivery via on body injector in relapsed refractory multiple myeloma patients east asian subgroup results from the phase iii iraklia study": "2026-12-03",
   "Fei-Fei Li|title:isotope labeled methanol derived i o i alkylisoureas as versatile and practical agents for d sub 3 sub methylation sup 13 sup c methylation and sup 13 sup cd sub 3 sub methylation": "2026-07-28",
@@ -2839,7 +2843,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Zoubin Ghahramani",
-  "openalex": "Geoffrey Hinton"
+  "arxiv": "Cordelia Schmid",
+  "openalex": "Mozes Jacobs"
  }
 }
