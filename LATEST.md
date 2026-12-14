@@ -1,27 +1,26 @@
-# 🧠 Neue Publikationen (6) – 2026-12-12
+# 🧠 Neue Publikationen (5) – 2026-12-14
 
-_Letzter Lauf mit Funden: 2026-12-12 17:44 UTC – erzeugt von [daily-check](.github/workflows/daily-check.yml)._
+_Letzter Lauf mit Funden: 2026-12-14 17:02 UTC – erzeugt von [daily-check](.github/workflows/daily-check.yml)._
 
-Automatische Abfrage vom **2026-12-12**: **6** neue Publikation(en), einmalig gelistet unter **3** beobachteten Person(en).
+Automatische Abfrage vom **2026-12-14**: **5** neue Publikation(en), einmalig gelistet unter **3** beobachteten Person(en).
 
 _Suchfenster nach Veröffentlichungsdatum: arXiv 14 Tage, OpenAlex 45 Tage. Bereits gemeldete Einträge werden übersprungen; reine Namenssuche kann vereinzelt Fehltreffer (Namensgleichheit) enthalten._
 
 _Gemeinsame Arbeiten erscheinen nur bei der ersten zugeordneten Person in der alphabetischen Report-Reihenfolge; das bezeichnet keine Erstautorenschaft._
 
-### Karl Friston _(theoretical-ai, neuroscience)_
+### Cordelia Schmid _(computer-vision)_
 
-- **2026-12-11** · [High-level visual surprise withdraws top-down inhibition within higher visual cortex and increases gain in V1](https://doi.org/10.64898/2026.12.10.772830) — OpenAlex · bioRxiv (Cold Spring Harbor Laboratory)
+- **2026-12-10** · [Rethinking Exploration in Online RL with Diffusion-Based Robot Policies](https://arxiv.org/abs/2612.17766) — OpenAlex · arXiv
 
-### Michael Mahoney _(optimization-mathematics)_
+### Fei-Fei Li _(foundation-models, computer-vision)_
 
-- **2026-12-11** · [FEMA P58: NEXT-GENERATION BUILDING SEISMIC PERFORMANCE ASSESSMENT METHODOLOGY](https://doi.org/10.71846/15-wcee-1398) — OpenAlex · World Conference of Earthquake Engineering
-- **2026-12-11** · [COLLAPSE ASSESSMENT AND MITIGATION OF NONDUCTILE CONCRETE BUILDINGS: ATC-76-5/ATC-78/ATC-95](https://doi.org/10.71846/15-wcee-0566) — OpenAlex · World Conference of Earthquake Engineering
-- **2026-12-11** · [EARTHQUAKE RESISTANCE AND BLAST RESISTANCE: A STRUCTURAL COMPARISON](https://doi.org/10.71846/13-wcee-0650) — OpenAlex · World Conference of Earthquake Engineering
-- **2026-12-11** · [A SUMMARY OF FEMA 440: IMPROVEMENT OF NONLINEAR STATIC SEISMIC ANALYSIS PROCEDURES](https://doi.org/10.71846/13-wcee-0273) — OpenAlex · World Conference of Earthquake Engineering
+- **2026-12-14** · [Fluoride-Associated Neuronal Injury and Oxidative and Endoplasmic Reticulum Stress: Relationships with Nrf2/Keap1 and IRE1/TRAF2/JNK-Related Signaling and Partial Attenuation by N-Acetylcysteine](https://doi.org/10.1007/s12011-026-05399-6) — OpenAlex · Biological Trace Element Research
+- **2026-12-13** · [Management of high-risk multiple myeloma: an evidence-based clinical practice guideline](https://doi.org/10.1186/s13045-026-01879-3) — OpenAlex · Journal of Hematology & Oncology
+- **2026-12-13** · [Reinforcement Learning for intelligent image restoration: A survey on algorithms, applications, and engineering challenges](https://doi.org/10.1016/j.engappai.2026.116893) — OpenAlex · Engineering Applications of Artificial Intelligence
 
-### Robert Tibshirani _(causality-statistics)_
+### Pieter Abbeel _(foundation-models)_
 
-- **2026-11-04** · [Dynamic circulating tumor DNA & an integrated radiogenomic risk model predict outcomes in pediatric high-risk Hodgkin lymphoma: A liquid-biopsy study of COG AHOD1331](https://doi.org/10.1182/blood-2026-1022) — OpenAlex · Blood
+- **2026-12-10** · [Disentanglement from Nonlinear Task Sparsity](https://arxiv.org/abs/2612.17731) — OpenAlex · arXiv
 
 
 > **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung wurden die Quellen arxiv, openalex nicht vollständig durchsucht. Der nächste Lauf setzt die Abfrage an der offenen Stelle fort.
