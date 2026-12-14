@@ -293,6 +293,7 @@
   "Cordelia Schmid|arxiv:2612.10013": "2026-12-09",
   "Cordelia Schmid|arxiv:2612.12852": "2026-12-09",
   "Cordelia Schmid|arxiv:2612.17766": "2026-12-14",
+  "Cordelia Schmid|arxiv:2612.19034": "2026-12-14",
   "Cordelia Schmid|openalex:W7162479339": "2026-12-02",
   "Cordelia Schmid|openalex:W7220876658": "2026-11-11",
   "Cordelia Schmid|title:agents are systems not models rethinking agentic evaluation": "2026-10-02",
@@ -307,6 +308,7 @@
   "Cordelia Schmid|title:loci a locator critic with refinement loop": "2026-09-01",
   "Cordelia Schmid|title:one 4rrow every target unified 4d reconstruction and recognition": "2026-12-02",
   "Cordelia Schmid|title:panorama panoptic grounded captioning via mask proposal selection": "2026-09-17",
+  "Cordelia Schmid|title:plami efficient robot agents for long horizon manipulation": "2026-12-14",
   "Cordelia Schmid|title:rethinking exploration in online rl with diffusion based robot policies": "2026-12-14",
   "Cordelia Schmid|title:roboprogress dense reward prediction with spatio temporal reasoning": "2026-12-09",
   "Cordelia Schmid|title:soft teacher forcing": "2026-10-14",
@@ -2865,7 +2867,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Jack Merullo",
-  "openalex": "Satchel Grant"
+  "arxiv": "Yoshua Bengio",
+  "openalex": "Ilya Sutskever"
  }
 }
