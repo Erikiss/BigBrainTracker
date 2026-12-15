@@ -329,8 +329,12 @@
   "Csaba Szepesvári|arxiv:2608.02433": "2026-08-04",
   "Csaba Szepesvári|arxiv:2609.33904": "2026-09-29",
   "Csaba Szepesvári|arxiv:2610.12990": "2026-10-12",
+  "Csaba Szepesvári|arxiv:2612.21278": "2026-12-15",
+  "Csaba Szepesvári|arxiv:2612.22499": "2026-12-15",
+  "Csaba Szepesvári|title:beyond least squares uniform approximation and the hidden cost of misspecification": "2026-12-15",
   "Csaba Szepesvári|title:foundations of reinforcement learning and control connections and new perspectives": "2026-08-04",
   "Csaba Szepesvári|title:gaussian width bounds for offline to online linear bandits": "2026-10-12",
+  "Csaba Szepesvári|title:notes to self dissecting self written memory in language model planning": "2026-12-15",
   "Csaba Szepesvári|title:on the two faces of adam in separable linear classification": "2026-09-29",
   "Csaba Szepesvári|title:randomized exploration for linear bandits via absolute perturbations": "2026-07-15",
   "Curt Tigges|arxiv:2610.20767": "2026-11-16",
@@ -366,6 +370,7 @@
   "David Bau|arxiv:2611.29444": "2026-11-24",
   "David Bau|arxiv:2611.38349": "2026-12-01",
   "David Bau|arxiv:2612.00974": "2026-12-02",
+  "David Bau|arxiv:2612.21589": "2026-12-15",
   "David Bau|doi:10.1145/3803784.3809289": "2026-07-15",
   "David Bau|doi:10.1145/3805689.3812415": "2026-07-15",
   "David Bau|doi:10.57967/hf/10730": "2026-10-04",
@@ -387,6 +392,7 @@
   "David Bau|title:the persona hierarchy model understanding contextual generalization in fine tuning llms": "2026-10-08",
   "David Bau|title:the piggyback hypothesis of generalization explaining and mitigating emergent misalignment": "2026-07-15",
   "David Bau|title:using ocr heads to verbalize image semantics": "2026-09-18",
+  "David Bau|title:white box model serving at scale": "2026-12-15",
   "David Spiegelhalter|doi:10.1098/rsos.261216": "2026-11-12",
   "David Spiegelhalter|title:the benefits of providing absolute rather than relative risks evidence from a naturalistic study with the bbc": "2026-11-12",
   "Demis Hassabis|arxiv:2607.02770": "2026-07-15",
@@ -729,6 +735,7 @@
   "Fei-Fei Li|doi:10.1039/d6cc05968f": "2026-11-23",
   "Fei-Fei Li|doi:10.1039/d6np00031b": "2026-11-20",
   "Fei-Fei Li|doi:10.1039/d6sc06703d": "2026-12-11",
+  "Fei-Fei Li|doi:10.1039/d6ta07475h": "2026-12-15",
   "Fei-Fei Li|doi:10.1061/9780784486948.285": "2026-11-21",
   "Fei-Fei Li|doi:10.1063/5.0336781": "2026-10-02",
   "Fei-Fei Li|doi:10.1063/5.0349230": "2026-08-13",
@@ -1250,6 +1257,7 @@
   "Fei-Fei Li|title:masked visual actions for unified world modeling": "2026-07-22",
   "Fei-Fei Li|title:maternal genetic diversity and population structure of four mandarin fish siniperca chuatsi populations inferred from mitochondrial d loop sequences": "2026-11-11",
   "Fei-Fei Li|title:measurements of temperatures and species in co2 post shock thermochemical non equilibrium": "2026-10-02",
+  "Fei-Fei Li|title:mechanochemical regulation of oxygen defects in polyimides for enhanced piezocatalytic hydrogen peroxide production": "2026-12-15",
   "Fei-Fei Li|title:mental and behavioral disorder related mortality among us adolescents 1999 2023": "2026-07-28",
   "Fei-Fei Li|title:metabolic adaptations from late gestation to early postpartum in dairy sheep integration of plasma biochemistry and untargeted metabolomics": "2026-11-20",
   "Fei-Fei Li|title:microenvironment responsive nanomedicine enables vertical modulation of mitochondrial pathological networks in myocardial ischemia reperfusion injury": "2026-07-15",
@@ -2713,7 +2721,9 @@
   "Tri Dao|arxiv:2612.02036": "2026-12-02",
   "Tri Dao|arxiv:2612.03329": "2026-12-05",
   "Tri Dao|arxiv:2612.17333": "2026-12-11",
+  "Tri Dao|arxiv:2612.21970": "2026-12-15",
   "Tri Dao|title:addressing the orchestration gap in generalist robots via physical agency": "2026-07-29",
+  "Tri Dao|title:artrl adaptively rewriting tasks online for agentic rl": "2026-12-15",
   "Tri Dao|title:dig bench discovery in games": "2026-08-14",
   "Tri Dao|title:dion3 full stack orthogonal updates": "2026-08-14",
   "Tri Dao|title:fantastic ml discoveries and where to find them expert verified evaluation of agents at the frontier of ml research": "2026-12-05",
@@ -2867,7 +2877,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Yoshua Bengio",
-  "openalex": "Ilya Sutskever"
+  "arxiv": "Boaz Barak",
+  "openalex": "Nick Cammarata"
  }
 }
