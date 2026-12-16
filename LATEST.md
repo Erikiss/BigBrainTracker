@@ -1,6 +1,6 @@
 # 🧠 Neue Publikationen (6) – 2026-12-16
 
-_Letzter Lauf mit Funden: 2026-12-16 13:19 UTC – erzeugt von [daily-check](.github/workflows/daily-check.yml)._
+_Letzter Lauf mit Funden: 2026-12-16 13:59 UTC – erzeugt von [daily-check](.github/workflows/daily-check.yml)._
 
 Automatische Abfrage vom **2026-12-16**: **6** neue Publikation(en), einmalig gelistet unter **4** beobachteten Person(en).
 
@@ -10,21 +10,21 @@ _Gemeinsame Arbeiten erscheinen nur bei der ersten zugeordneten Person in der al
 
 ### Dan Hendrycks _(interpretability-safety)_
 
-- **2026-12-15** · [Sentience Engineering: How to Stop Worrying About AI Consciousness](https://arxiv.org/abs/2612.25026) — arXiv · cs.AI
+- **2026-12-09** · [The Accountable Agents Framework (AAF): A Blueprint for AI Agent IDs](https://doi.org/10.2139/ssrn.7802201) — OpenAlex · SSRN Electronic Journal
 
-### Jitendra Malik _(computer-vision)_
+### Ekdeep Singh Lubana _(interpretability-safety, goodfire)_
 
-- **2026-12-15** · [INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real](https://arxiv.org/abs/2612.23888) — OpenAlex · arXiv
-- **2026-12-14** · [Semi-Privileged Critics for Real-World RL](https://arxiv.org/abs/2612.23433) — OpenAlex · arXiv
+- **2026-12-13** · [From Language to Weights: Models Can Inspect And Control Their Own Learning](https://arxiv.org/abs/2612.20352) — arXiv · cs.CL
 
-### Konrad Kording _(neuroscience)_
+### Fei-Fei Li _(foundation-models, computer-vision)_
 
-- **2026-12-15** · [Reply to ‘A balanced view of the causal mapping of human brain function’](https://doi.org/10.1038/s41583-026-01118-1) — OpenAlex · Nature reviews. Neuroscience
+- **2026-12-15** · [Understanding Shallow Groundwater Hydrogeochemistry in a Typical Coastal Plain of Eastern China: Insights into Freshening Holocene Paleo-Seawater and Overprinted Anthropogenic Impacts](https://doi.org/10.3390/min16121305) — OpenAlex · Minerals
+- **2026-12-15** · [GIMWAF: a genetically informed microbiome-wide association framework identifies microbial features associated with renal cell carcinoma](https://doi.org/10.3389/fgene.2026.1873949) — OpenAlex · Frontiers in Genetics
+- **2026-12-15** · [Integrating a refined metric of HLA evolutionary divergence with allele expression for acute graft-versus-host disease risk assessment: a two-center retrospective cohort study](https://doi.org/10.1186/s12916-026-05507-2) — OpenAlex · BMC Medicine
 
-### Sanjeev Arora _(optimization-mathematics)_
+### Yoshua Bengio _(foundation-models)_
 
-- **2026-12-15** · [Longitudinal changes in serum lipids and psychological symptoms during a Raga Bhairavi- based musical intervention in Indian Central Armed Police Force personnel: a single-group](https://doi.org/10.21203/rs.3.rs-12081186/v1) — OpenAlex · Research Square
-- **2026-12-14** · [Aligning Human and Machine Skills for Continual Learning](https://arxiv.org/abs/2612.23431) — OpenAlex · arXiv
+- **2026-12-14** · [SCoRe: Defending LLM Pre-Training Against Data Poisoning With Source-Conditioned Recovery](https://arxiv.org/abs/2612.23293) — OpenAlex · arXiv
 
 
 > **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung wurden die Quellen arxiv, openalex nicht vollständig durchsucht. Der nächste Lauf setzt die Abfrage an der offenen Stelle fort.
