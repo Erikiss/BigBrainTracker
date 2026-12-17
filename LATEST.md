@@ -1,30 +1,28 @@
-# 🧠 Neue Publikationen (6) – 2026-12-16
+# 🧠 Neue Publikationen (4) – 2026-12-17
 
-_Letzter Lauf mit Funden: 2026-12-16 13:59 UTC – erzeugt von [daily-check](.github/workflows/daily-check.yml)._
+_Letzter Lauf mit Funden: 2026-12-17 08:23 UTC – erzeugt von [daily-check](.github/workflows/daily-check.yml)._
 
-Automatische Abfrage vom **2026-12-16**: **6** neue Publikation(en), einmalig gelistet unter **4** beobachteten Person(en).
+Automatische Abfrage vom **2026-12-17**: **4** neue Publikation(en), einmalig gelistet unter **4** beobachteten Person(en).
 
 _Suchfenster nach Veröffentlichungsdatum: arXiv 14 Tage, OpenAlex 45 Tage. Bereits gemeldete Einträge werden übersprungen; reine Namenssuche kann vereinzelt Fehltreffer (Namensgleichheit) enthalten._
 
 _Gemeinsame Arbeiten erscheinen nur bei der ersten zugeordneten Person in der alphabetischen Report-Reihenfolge; das bezeichnet keine Erstautorenschaft._
 
-### Dan Hendrycks _(interpretability-safety)_
+### Jitendra Malik _(computer-vision)_
 
-- **2026-12-09** · [The Accountable Agents Framework (AAF): A Blueprint for AI Agent IDs](https://doi.org/10.2139/ssrn.7802201) — OpenAlex · SSRN Electronic Journal
+- **2026-12-15** · [NavMoments: Benchmarking Open-World Navigation Reasoning in Vision-Language Models](https://arxiv.org/abs/2612.25045) — arXiv · cs.CV
 
-### Ekdeep Singh Lubana _(interpretability-safety, goodfire)_
+### Marcus Hutter _(theoretical-ai)_
 
-- **2026-12-13** · [From Language to Weights: Models Can Inspect And Control Their Own Learning](https://arxiv.org/abs/2612.20352) — arXiv · cs.CL
+- **2026-12-16** · [Search-and-Learn Faster by Rerooting Levin Tree Search](https://arxiv.org/abs/2612.27053) — arXiv · cs.AI
 
-### Fei-Fei Li _(foundation-models, computer-vision)_
+### Percy Liang _(foundation-models, llms-scaling)_
 
-- **2026-12-15** · [Understanding Shallow Groundwater Hydrogeochemistry in a Typical Coastal Plain of Eastern China: Insights into Freshening Holocene Paleo-Seawater and Overprinted Anthropogenic Impacts](https://doi.org/10.3390/min16121305) — OpenAlex · Minerals
-- **2026-12-15** · [GIMWAF: a genetically informed microbiome-wide association framework identifies microbial features associated with renal cell carcinoma](https://doi.org/10.3389/fgene.2026.1873949) — OpenAlex · Frontiers in Genetics
-- **2026-12-15** · [Integrating a refined metric of HLA evolutionary divergence with allele expression for acute graft-versus-host disease risk assessment: a two-center retrospective cohort study](https://doi.org/10.1186/s12916-026-05507-2) — OpenAlex · BMC Medicine
+- **2026-12-15** · [Zero Entropy Speculative Decoding](https://arxiv.org/abs/2612.25280) — arXiv · cs.LG
 
-### Yoshua Bengio _(foundation-models)_
+### Ryo Yamamoto _(interpretability-safety, goodfire)_
 
-- **2026-12-14** · [SCoRe: Defending LLM Pre-Training Against Data Poisoning With Source-Conditioned Recovery](https://arxiv.org/abs/2612.23293) — OpenAlex · arXiv
+- **2026-12-16** · [Controlling Feature Reliance in Radiology Foundation Models through Representation Shaping](https://arxiv.org/abs/2612.26318) — arXiv · cs.CV
 
 
 > **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung wurden die Quellen arxiv, openalex nicht vollständig durchsucht. Der nächste Lauf setzt die Abfrage an der offenen Stelle fort.
