@@ -251,6 +251,7 @@
   "Chelsea Finn|arxiv:2612.03534": "2026-12-05",
   "Chelsea Finn|arxiv:2612.09497": "2026-12-10",
   "Chelsea Finn|arxiv:2612.16126": "2026-12-11",
+  "Chelsea Finn|arxiv:2612.29411": "2026-12-18",
   "Chelsea Finn|doi:10.1109/lra.2026.3752306": "2026-12-05",
   "Chelsea Finn|doi:10.25740/bc593xk6743": "2026-07-15",
   "Chelsea Finn|doi:10.25740/xz811gf4412": "2026-12-09",
@@ -281,6 +282,7 @@
   "Chelsea Finn|title:spiral learning to search and aggregate": "2026-07-15",
   "Chelsea Finn|title:vision pretraining for efficient online reinforcement learning": "2026-12-01",
   "Chelsea Finn|title:whale a simple recipe for joint harness weight optimization": "2026-09-02",
+  "Chelsea Finn|title:what your policy cannot see robot data curation via observability estimation": "2026-12-18",
   "Ching Fang|arxiv:2611.07071": "2026-11-16",
   "Ching Fang|arxiv:2612.26318": "2026-12-17",
   "Ching Fang|doi:10.1016/j.diagmicrobio.2026.117813": "2026-12-10",
@@ -2099,11 +2101,13 @@
   "Owain Evans|arxiv:2609.10883": "2026-09-11",
   "Owain Evans|arxiv:2610.10657": "2026-10-09",
   "Owain Evans|arxiv:2611.10110": "2026-11-10",
+  "Owain Evans|arxiv:2612.29341": "2026-12-18",
   "Owain Evans|doi:10.17605/osf.io/w5932": "2026-08-20",
   "Owain Evans|title:beyond owls subliminal learning can transfer learned capabilities and backdoors": "2026-10-09",
   "Owain Evans|title:homeopathic learning diluting poisoned fine tuning data can strengthen its effect": "2026-11-10",
   "Owain Evans|title:story imprinting ai assistants absorb traits from human characters they resemble": "2026-09-11",
   "Owain Evans|title:the relationship or association between circadian genetic variants eating behaviours and bmi outcomes in adults a systematic scoping review": "2026-08-20",
+  "Owain Evans|title:to fool a judge fool yourself cot and white box monitors can miss biases learned via rl with llm judges": "2026-12-18",
   "Owain Evans|title:value leakage an llm s answers are silently shaped by its own values": "2026-07-18",
   "Owen Lewis|arxiv:2610.20750": "2026-11-19",
   "Owen Lewis|arxiv:2610.20767": "2026-11-19",
@@ -2418,6 +2422,7 @@
   "Ryo Yamamoto|doi:10.1093/neuonc/noag189.015": "2026-11-19",
   "Ryo Yamamoto|doi:10.1186/s13054-026-06459-y": "2026-11-24",
   "Ryo Yamamoto|doi:10.17605/osf.io/w2378": "2026-11-19",
+  "Ryo Yamamoto|doi:10.21203/rs.3.rs-11674859/v1": "2026-12-18",
   "Ryo Yamamoto|doi:10.5281/zenodo.25309991": "2026-12-17",
   "Ryo Yamamoto|title:absolute quantification and profiling of cellular trnas by nanopore sequencing and a deep learning classifier": "2026-11-19",
   "Ryo Yamamoto|title:alveolar hemorrhage associated with tafro syndrome flare successfully treated with high dose corticosteroids and rituximab": "2026-12-02",
@@ -2430,6 +2435,7 @@
   "Ryo Yamamoto|title:heavy snow caused by arctic air migration to subtropic sea despite warming": "2026-12-08",
   "Ryo Yamamoto|title:optimal timing of parenteral nutrition for physical recovery in critically ill patients protocol for a multicenter randomized clinical trial": "2026-12-04",
   "Ryo Yamamoto|title:reply letter to the editor interpretation of evidence based feeding protocols in critically ill adults": "2026-11-19",
+  "Ryo Yamamoto|title:surgical strategy and outcomes of the open abdomen after ruptured abdominal aortic aneurysm a post hoc analysis of the multicenter optitac study": "2026-12-18",
   "Ryo Yamamoto|title:the relationship among the centiloid scale before lecanemab administration changes of cortical volume and cognitive assessments": "2026-12-15",
   "Saining Xie|arxiv:2610.28594": "2026-10-21",
   "Saining Xie|arxiv:2611.17334": "2026-11-13",
@@ -2991,13 +2997,15 @@
   "Yoshua Bengio|title:understanding ai from the inside the state of mechanistic interpretability for ai safety": "2026-11-06",
   "Yoshua Bengio|title:what if automating ai r d triggers an intelligence explosion": "2026-09-30",
   "Yoshua Bengio|title:when ai becomes an agent": "2026-12-16",
+  "Zoubin Ghahramani|doi:10.1098/rspolrep.2026.34": "2026-12-18",
   "Zoubin Ghahramani|doi:10.5281/zenodo.21074616": "2026-07-15",
   "Zoubin Ghahramani|doi:10.64898/2026.12.02.770332": "2026-12-08",
   "Zoubin Ghahramani|title:advancedhmc jl": "2026-07-15",
+  "Zoubin Ghahramani|title:have we given up on rationality": "2026-12-18",
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Jakob Uszkoreit",
-  "openalex": "Samuel Marks"
+  "arxiv": "Eric Bigelow",
+  "openalex": "Sébastien Bubeck"
  }
 }
