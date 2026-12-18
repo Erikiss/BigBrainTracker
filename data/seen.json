@@ -2137,6 +2137,7 @@
   "Percy Liang|arxiv:2611.24927": "2026-11-19",
   "Percy Liang|arxiv:2612.02061": "2026-12-02",
   "Percy Liang|arxiv:2612.25280": "2026-12-17",
+  "Percy Liang|arxiv:2612.28402": "2026-12-18",
   "Percy Liang|doi:10.1145/3805689.3812400": "2026-07-15",
   "Percy Liang|doi:10.1201/9781003471165-2": "2026-08-30",
   "Percy Liang|doi:10.21203/rs.3.rs-9918418/v1": "2026-07-15",
@@ -2159,6 +2160,7 @@
   "Percy Liang|title:insights from law for building and evaluating ai systems": "2026-08-23",
   "Percy Liang|title:leveraging structure in data for efficient language model data mixing": "2026-12-08",
   "Percy Liang|title:mapping the ai supply chain dependencies vulnerabilities and market concentration in the ai ecosystem": "2026-11-19",
+  "Percy Liang|title:mariner measuring and modeling repetition harm for multi epoch data mixing": "2026-12-18",
   "Percy Liang|title:mobilecybench evaluating agent vulnerability discovery via executable probes": "2026-09-22",
   "Percy Liang|title:multimodal foundation models for healthcare": "2026-08-30",
   "Percy Liang|title:neurips 2025 foundation models meet embodied agents challenge systems analysis and lessons learned": "2026-11-23",
@@ -2886,6 +2888,7 @@
   "Yann LeCun|arxiv:2611.41696": "2026-12-01",
   "Yann LeCun|arxiv:2612.06391": "2026-12-07",
   "Yann LeCun|arxiv:2612.13857": "2026-12-10",
+  "Yann LeCun|arxiv:2612.27954": "2026-12-18",
   "Yann LeCun|doi:10.1002/aaai.70110": "2026-11-15",
   "Yann LeCun|doi:10.1007/978-3-032-37138-6_33": "2026-11-16",
   "Yann LeCun|doi:10.1038/s41467-026-76076-4": "2026-08-22",
@@ -2906,6 +2909,7 @@
   "Yann LeCun|title:lehami symplectic latent dynamics for world models": "2026-10-14",
   "Yann LeCun|title:levjepa efficient scalable video pretraining without the heuristics": "2026-08-28",
   "Yann LeCun|title:lpwm a case for sparse representations in world models": "2026-08-25",
+  "Yann LeCun|title:multiple shooting for gradient based planning with world models": "2026-12-18",
   "Yann LeCun|title:music jepa learning a world model of sound from action": "2026-07-27",
   "Yann LeCun|title:patch policy efficient embodied control via dense visual representations": "2026-07-21",
   "Yann LeCun|title:pde obs controlled evaluation across observation patterns": "2026-09-30",
@@ -2993,7 +2997,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Jason Wei",
-  "openalex": "Nathan Srebro"
+  "arxiv": "Jakob Uszkoreit",
+  "openalex": "Samuel Marks"
  }
 }
