@@ -27,6 +27,7 @@
   "Alexei Efros|arxiv:2610.14136": "2026-10-14",
   "Alexei Efros|arxiv:2612.15482": "2026-12-11",
   "Alexei Efros|arxiv:2612.15489": "2026-12-11",
+  "Alexei Efros|arxiv:2612.27729": "2026-12-19",
   "Alexei Efros|title:autoregressive modeling of film with applications in video montage": "2026-07-17",
   "Alexei Efros|title:balancing frequencies and pixels in flow matching": "2026-09-03",
   "Alexei Efros|title:base models can reason by taking a cue from training data": "2026-10-07",
@@ -36,6 +37,7 @@
   "Alexei Efros|title:learning to reason over long horizon personal visual data": "2026-12-11",
   "Alexei Efros|title:learning to write contextualized visual memories for personal ai agents": "2026-12-11",
   "Alexei Efros|title:mosaichunk compositing spatio temporal memory for autoregressive video generation": "2026-10-03",
+  "Alexei Efros|title:the jacobian energy deficit in generative modeling": "2026-12-19",
   "Alexei Efros|title:the many senses of visual similarity a text prompted image perceptual metric": "2026-07-21",
   "Andrew Barto|arxiv:2609.36054": "2026-10-01",
   "Andrew Barto|doi:10.2172/3374756": "2026-07-15",
@@ -2682,6 +2684,7 @@
   "Surya Ganguli|arxiv:2611.26101": "2026-11-20",
   "Surya Ganguli|arxiv:2611.38540": "2026-12-02",
   "Surya Ganguli|arxiv:2612.10418": "2026-12-09",
+  "Surya Ganguli|arxiv:2612.29433": "2026-12-19",
   "Surya Ganguli|doi:10.1038/s41467-026-74227-1": "2026-08-05",
   "Surya Ganguli|doi:10.1126/science.aec3917": "2026-09-23",
   "Surya Ganguli|doi:10.25740/bt786xh2640": "2026-09-23",
@@ -2695,6 +2698,7 @@
   "Surya Ganguli|title:an exact information theory of generalization phase transitions in bayesian diffusion models": "2026-07-15",
   "Surya Ganguli|title:evaluating neural data tokenizers a framework for assessing learned representations of spiking activity": "2026-12-02",
   "Surya Ganguli|title:high capacity associative memory in a quantum optical spin glass": "2026-09-23",
+  "Surya Ganguli|title:imaging spin glass formation one flip at a time": "2026-12-19",
   "Surya Ganguli|title:information limits in neuronal codes and time lapse registration of calcium imaging datasets": "2026-12-06",
   "Surya Ganguli|title:physics of agents statistical mechanics predicts collective behavior of ai agents": "2026-08-18",
   "Surya Ganguli|title:population geometry core theory code for inferring neural population geometry from large scale recordings": "2026-08-05",
@@ -3007,7 +3011,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Michael I. Jordan",
-  "openalex": "Fenil Doshi"
+  "arxiv": "Dron Hazra",
+  "openalex": "Satchel Grant"
  }
 }
