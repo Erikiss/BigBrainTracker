@@ -580,6 +580,7 @@
   "Eric Ho|arxiv:2612.06722": "2026-12-08",
   "Eric Ho|title:graft graph propagated transduction for training free cross domain few shot segmentation": "2026-12-08",
   "Eve Marder|doi:10.1016/j.conb.2026.103268": "2026-09-23",
+  "Eve Marder|doi:10.1021/acs.jproteome.6c00628": "2026-12-19",
   "Eve Marder|doi:10.1073/pnas.2625185123": "2026-11-05",
   "Eve Marder|doi:10.1152/jn.00196.2026": "2026-08-05",
   "Eve Marder|doi:10.13140/rg.2.2.20645.87527": "2026-09-23",
@@ -591,6 +592,7 @@
   "Eve Marder|title:compensation of the effects of temperature on a motor system in the crab i cancer borealis i": "2026-08-05",
   "Eve Marder|title:currentscape": "2026-09-23",
   "Eve Marder|title:post acute temperature perturbation causes increase of heat shock protein expression in cancer borealis": "2026-09-23",
+  "Eve Marder|title:quantitative neuropeptidomics reveals thermal acclimation induced remodeling of peptidergic signaling in the american lobster homarus americanus": "2026-12-19",
   "Eve Marder|title:robustness tuning mechanisms of acclimation driven plasticity in a central pattern generator": "2026-08-05",
   "Eve Marder|title:what dale never said multiple incarnations of dale s law from the birth of pharmacology to modeling brain circuits": "2026-08-05",
   "Fatih Dinc|arxiv:2611.07071": "2026-11-16",
@@ -1737,10 +1739,12 @@
   "Kaiming He|doi:10.1097/meg.0000000000003224": "2026-08-05",
   "Kaiming He|doi:10.1186/s12883-026-05185-w": "2026-09-23",
   "Kaiming He|doi:10.3389/fimmu.2026.1922463": "2026-09-23",
+  "Kaiming He|doi:10.3390/biomedicines14123028": "2026-12-19",
   "Kaiming He|title:development and validation of a simplified dynamic nomogram for preoperative prediction of microvascular invasion in hepatocellular carcinoma": "2026-08-05",
   "Kaiming He|title:developmental dynamics of ascorbic acid metabolism in wild jujube fruit an integrated physiological and transcriptomic analysis": "2026-11-11",
   "Kaiming He|title:multi omics and machine learning reveal lyz and isg15 as diagnostic and therapeutic targets in autoimmune mediated chronic kidney disease": "2026-09-23",
   "Kaiming He|title:the diagnostic and therapeutic potential of palmitoylation related genes in alzheimer s disease": "2026-09-23",
+  "Kaiming He|title:two hif prolyl hydroxylase inhibitors for anaemia in chinese kidney transplant recipients a retrospective cohort study": "2026-12-19",
   "Kaiming He|title:video generation models are general purpose vision learners": "2026-07-15",
   "Kaiming He|title:vista a visual harness for reasoning in an interactive world": "2026-10-02",
   "Kamesh Krishnamurthy|arxiv:2610.42112": "2026-11-16",
@@ -1767,6 +1771,7 @@
   "Karl Friston|doi:10.1201/9781003758389-11": "2026-08-02",
   "Karl Friston|doi:10.1371/journal.pone.0352036": "2026-11-12",
   "Karl Friston|doi:10.31234/osf.io/2cmgw_v2": "2026-10-21",
+  "Karl Friston|doi:10.31235/osf.io/z3xq5_v1": "2026-12-19",
   "Karl Friston|doi:10.3389/fnsys.2026.2015379": "2026-10-13",
   "Karl Friston|doi:10.3389/fpsyg.2026.1867836": "2026-10-16",
   "Karl Friston|doi:10.3389/fpsyg.2026.1901293": "2026-09-27",
@@ -1814,6 +1819,7 @@
   "Karl Friston|title:the adaptive nature of confirmation bias": "2026-07-15",
   "Karl Friston|title:the free energy principle and free markets": "2026-08-27",
   "Karl Friston|title:the phantastic organ predictive processing in the brain": "2026-09-27",
+  "Karl Friston|title:the really dark room a cult of one": "2026-12-19",
   "Karl Friston|title:the role of inference in musculoskeletal pain an en active inference masterclass for clinical reasoning communication and person centred care": "2026-10-19",
   "Karl Friston|title:the thirty years war on representations and the active inference westphalia": "2026-07-15",
   "Karl Friston|title:worry is underpinned by persistence in searching uninformative avenues": "2026-10-21",
@@ -3011,7 +3017,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Dron Hazra",
-  "openalex": "Satchel Grant"
+  "arxiv": "Judea Pearl",
+  "openalex": "Ilya Sutskever"
  }
 }
