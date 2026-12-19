@@ -673,6 +673,7 @@
   "Fei-Fei Li|doi:10.1007/s12011-026-05399-6": "2026-12-14",
   "Fei-Fei Li|doi:10.1007/s12031-026-02625-7": "2026-11-11",
   "Fei-Fei Li|doi:10.1007/s12126-026-09681-9": "2026-09-30",
+  "Fei-Fei Li|doi:10.1007/s12221-026-01654-8": "2026-12-19",
   "Fei-Fei Li|doi:10.1007/s12289-026-02063-1": "2026-07-29",
   "Fei-Fei Li|doi:10.1007/s13197-026-06827-0": "2026-08-02",
   "Fei-Fei Li|doi:10.1007/s40670-026-02859-5": "2026-08-31",
@@ -1271,6 +1272,7 @@
   "Fei-Fei Li|title:integrating ai assisted world cafe discussion into clinical reasoning training an exploratory study in medical education": "2026-08-31",
   "Fei-Fei Li|title:integrating rockfall susceptibility road forensics and trajectory simulations to quantify hazard along an alpine corridor": "2026-07-17",
   "Fei-Fei Li|title:integrative network pharmacology and transcriptomic analysis prioritizes ccr1 and c5ar1 as candidate thromboinflammatory targets shared by panax notoginseng saponins and stroke relevant drugs in ischemic stroke": "2026-11-11",
+  "Fei-Fei Li|title:interfacial modification of rcf pbat pla composites using styrene maleic anhydride copolymer as compatibilizer": "2026-12-19",
   "Fei-Fei Li|title:interfacial positioning of molecular catalysts in polymer dots enables efficient photocatalytic alcohol oxidation and h2o2 production": "2026-12-05",
   "Fei-Fei Li|title:interpretation of chirality imprinted on photoelectron momentum spectra by three dimensional light fields": "2026-09-17",
   "Fei-Fei Li|title:intrinsic chiralfiber lasers enabled by chiral supramolecularglasses": "2026-08-08",
@@ -3005,7 +3007,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Owen Lewis",
-  "openalex": "Saining Xie"
+  "arxiv": "Michael I. Jordan",
+  "openalex": "Fenil Doshi"
  }
 }
