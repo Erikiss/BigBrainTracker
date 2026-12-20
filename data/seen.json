@@ -643,6 +643,7 @@
   "Fei-Fei Li|doi:10.1002/anie.4329489": "2026-08-10",
   "Fei-Fei Li|doi:10.1002/anie.4897216": "2026-10-01",
   "Fei-Fei Li|doi:10.1002/anie.7843825": "2026-07-28",
+  "Fei-Fei Li|doi:10.1002/app.71939": "2026-12-20",
   "Fei-Fei Li|doi:10.1002/cam4.72332": "2026-10-01",
   "Fei-Fei Li|doi:10.1002/chem.71457": "2026-07-24",
   "Fei-Fei Li|doi:10.1002/cjce.70607": "2026-10-28",
@@ -979,6 +980,7 @@
   "Fei-Fei Li|doi:10.5281/zenodo.24531409": "2026-11-26",
   "Fei-Fei Li|doi:10.5281/zenodo.24535177": "2026-11-26",
   "Fei-Fei Li|doi:10.5281/zenodo.24911080": "2026-12-08",
+  "Fei-Fei Li|doi:10.5281/zenodo.25411764": "2026-12-20",
   "Fei-Fei Li|doi:10.53388/bmec2027012": "2026-07-22",
   "Fei-Fei Li|doi:10.54097/5ye2zp82": "2026-07-26",
   "Fei-Fei Li|doi:10.54097/fngpv338": "2026-10-11",
@@ -1096,6 +1098,7 @@
   "Fei-Fei Li|title:biatrial versus left atrial maze ablation during cardiac valve surgery for persistent atrial fibrillation the ablation trial": "2026-11-18",
   "Fei-Fei Li|title:bifunctional enzyme cof nanohybrids as pickering emulsifiers and biocatalysts for asymmetric synthesis of chiral amines": "2026-11-23",
   "Fei-Fei Li|title:bim constrained elastic fusion navigation framework for uav bridge inspection under intermittent gnss outage": "2026-07-23",
+  "Fei-Fei Li|title:binary carbon black silicon dioxide composite fillers for the performance improvement of starch based films": "2026-12-20",
   "Fei-Fei Li|title:bioavailability of linolenic acid in rats with combined interventions of lactobacillus rhamnosus gg and vegetable oils and their impact on gut microbiota": "2026-08-02",
   "Fei-Fei Li|title:blanking period events predict long term recurrence after substrate modification ablation for atrial fibrillation": "2026-09-05",
   "Fei-Fei Li|title:blood lead levels and associated factors among preschool children in ningbo china a cross sectional study": "2026-10-31",
@@ -1457,6 +1460,7 @@
   "Fei-Fei Li|title:transcutaneous electrical acustimulation for preventing acute radiation proctitis in cervical cancer patients via autonomic modulation a randomized sham controlled trial": "2026-12-01",
   "Fei-Fei Li|title:transport of inertial particles by compressible turbulent flows in a curved pipe": "2026-11-04",
   "Fei-Fei Li|title:treatment patterns and clinical outcomes among chinese patients with newly diagnosed multiple myeloma a multicenter retrospective study champ mm": "2026-10-01",
+  "Fei-Fei Li|title:ttsa efficient development cost optimization via asil decomposition in software defined vehicles": "2026-12-20",
   "Fei-Fei Li|title:two dimensional silver alkynyl framework based on tetraalkynylporphyrin for visible light driven photocatalysis": "2026-11-08",
   "Fei-Fei Li|title:understanding shallow groundwater hydrogeochemistry in a typical coastal plain of eastern china insights into freshening holocene paleo seawater and overprinted anthropogenic impacts": "2026-12-16",
   "Fei-Fei Li|title:unraveling the role of mcm7 in cancer a comprehensive analysis and functional validation from pan cancer to lung adenocarcinoma": "2026-11-03",
@@ -3023,7 +3027,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Boaz Barak",
-  "openalex": "Jared Kaplan"
+  "arxiv": "Atticus Geiger",
+  "openalex": "Akshaj Jain"
  }
 }
