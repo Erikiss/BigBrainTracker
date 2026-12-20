@@ -665,6 +665,7 @@
   "Fei-Fei Li|doi:10.1007/s00383-026-06593-2": "2026-09-10",
   "Fei-Fei Li|doi:10.1007/s00418-026-02518-1": "2026-07-30",
   "Fei-Fei Li|doi:10.1007/s00607-026-01710-4": "2026-08-15",
+  "Fei-Fei Li|doi:10.1007/s10571-026-01879-4": "2026-12-20",
   "Fei-Fei Li|doi:10.1007/s10904-026-04528-x": "2026-09-07",
   "Fei-Fei Li|doi:10.1007/s11064-026-04870-z": "2026-08-27",
   "Fei-Fei Li|doi:10.1007/s11481-026-10316-8": "2026-09-03",
@@ -1290,6 +1291,7 @@
   "Fei-Fei Li|title:local distortion regulation of small polaron transport a design degree of freedom for thermoelectric oxides": "2026-09-29",
   "Fei-Fei Li|title:logo local global rewards for consistent long horizon video generation": "2026-10-05",
   "Fei-Fei Li|title:long term blood pressure variability hippocampal subfield volume and cognitive decline a population based prospective scp mri scp study": "2026-08-08",
+  "Fei-Fei Li|title:longitudinal cerebrospinal fluid proteomics reveals molecular patterns associated with neurological outcomes in pediatric acute necrotizing encephalopathy": "2026-12-20",
   "Fei-Fei Li|title:longitudinal interaction between emotional regulation difficulties and psychological distress in stroke patients and their spouses during rehabilitation and nursing implications": "2026-11-12",
   "Fei-Fei Li|title:low frequency longitudinal systolic blood pressure metrics and all cause mortality a population based cohort study": "2026-12-05",
   "Fei-Fei Li|title:low pressure thermal safety characteristics of lithium ion battery energy systems under high rate discharge for electric aircraft": "2026-10-26",
@@ -2306,6 +2308,7 @@
   "Quoc Le|doi:10.58334/vrtc.jtst.vol.015.934": "2026-09-16",
   "Quoc Le|doi:10.60893/figshare.pof.33164414.v1": "2026-08-23",
   "Quoc Le|doi:10.60893/figshare.pof.c.8635973": "2026-08-23",
+  "Quoc Le|doi:10.63065/ajeb.vn.2026.249.010": "2026-12-20",
   "Quoc Le|doi:10.64898/2026.10.18.759833": "2026-10-25",
   "Quoc Le|title:a robust dual time scale method for joint estimation of state of charge and state of health in lithium ion batteries": "2026-12-05",
   "Quoc Le|title:accelerating scientific research with gemini in the real world": "2026-08-28",
@@ -2329,6 +2332,7 @@
   "Quoc Le|title:kien thuc thuc hanh cua dieu duong ve dat va cham soc kim luon tinh mach ngoai vi tai cac khoa hoi suc benh vien da nang nam 2025": "2026-11-22",
   "Quoc Le|title:leap supercharging llms for formal mathematics with agentic frameworks": "2026-07-15",
   "Quoc Le|title:metrics for the evaluation of 3d segmentation in biomolecules": "2026-11-01",
+  "Quoc Le|title:moi lien he giua phat trien tai chinh va kinh te tuan hoan bang chung tu phan tich thu muc": "2026-12-20",
   "Quoc Le|title:multi year assessment of atmospheric mercury deposition in a tropical urban megacity flux variability driving factors and washout processes": "2026-07-31",
   "Quoc Le|title:novel pet driven brain mapping for diagnosis of alzheimer s disease integrated feature extraction and ranking capabilities": "2026-09-03",
   "Quoc Le|title:on the evaluation of blind super resolution what lies behind superior results": "2026-09-08",
@@ -3017,7 +3021,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Judea Pearl",
-  "openalex": "Ilya Sutskever"
+  "arxiv": "Kaiming He",
+  "openalex": "Matt Feiszli"
  }
 }
