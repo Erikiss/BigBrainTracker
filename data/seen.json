@@ -2438,6 +2438,7 @@
   "Ryo Yamamoto|doi:10.17605/osf.io/w2378": "2026-11-19",
   "Ryo Yamamoto|doi:10.21203/rs.3.rs-11674859/v1": "2026-12-18",
   "Ryo Yamamoto|doi:10.5281/zenodo.25309991": "2026-12-17",
+  "Ryo Yamamoto|doi:10.64898/2026.12.15.774305": "2026-12-20",
   "Ryo Yamamoto|title:absolute quantification and profiling of cellular trnas by nanopore sequencing and a deep learning classifier": "2026-11-19",
   "Ryo Yamamoto|title:alveolar hemorrhage associated with tafro syndrome flare successfully treated with high dose corticosteroids and rituximab": "2026-12-02",
   "Ryo Yamamoto|title:analysis code for effects of sex and unconditioned stimulus intensity on flight behaviors induced by auditory cues during fear conditioning": "2026-12-17",
@@ -2449,6 +2450,7 @@
   "Ryo Yamamoto|title:heavy snow caused by arctic air migration to subtropic sea despite warming": "2026-12-08",
   "Ryo Yamamoto|title:optimal timing of parenteral nutrition for physical recovery in critically ill patients protocol for a multicenter randomized clinical trial": "2026-12-04",
   "Ryo Yamamoto|title:reply letter to the editor interpretation of evidence based feeding protocols in critically ill adults": "2026-11-19",
+  "Ryo Yamamoto|title:scvarsim enables nucleotide resolution simulation of single cell transcriptomes": "2026-12-20",
   "Ryo Yamamoto|title:surgical strategy and outcomes of the open abdomen after ruptured abdominal aortic aneurysm a post hoc analysis of the multicenter optitac study": "2026-12-18",
   "Ryo Yamamoto|title:the relationship among the centiloid scale before lecanemab administration changes of cortical volume and cognitive assessments": "2026-12-15",
   "Saining Xie|arxiv:2610.28594": "2026-10-21",
@@ -3021,7 +3023,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Kaiming He",
-  "openalex": "Matt Feiszli"
+  "arxiv": "Boaz Barak",
+  "openalex": "Jared Kaplan"
  }
 }
