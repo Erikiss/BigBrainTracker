@@ -1635,6 +1635,7 @@
   "Jitendra Malik|arxiv:2612.23433": "2026-12-16",
   "Jitendra Malik|arxiv:2612.23888": "2026-12-16",
   "Jitendra Malik|arxiv:2612.25045": "2026-12-17",
+  "Jitendra Malik|arxiv:2612.31204": "2026-12-21",
   "Jitendra Malik|doi:10.1177/02783649261488980": "2026-11-11",
   "Jitendra Malik|doi:10.36346/sarjps.2026.v08i05.003": "2026-12-02",
   "Jitendra Malik|doi:10.36346/sarjps.2026.v08i05.004": "2026-12-02",
@@ -1651,6 +1652,7 @@
   "Jitendra Malik|title:box behnken optimisation and physicochemical characterisation of eluxadoline loaded chitosan sodium alginate polyelectrolyte complex particles": "2026-12-02",
   "Jitendra Malik|title:carbopol 934 ethosomal gel of quercetin physicochemical properties and release and permeation across excised rat skin compared with a plain drug gel": "2026-12-04",
   "Jitendra Malik|title:card contact anchored retargeting for dexterous manipulation": "2026-10-31",
+  "Jitendra Malik|title:contact compensates for occlusion adapting pose trackers with contacts": "2026-12-21",
   "Jitendra Malik|title:counterfactual video generation enables scalable humanoid loco manipulation": "2026-09-30",
   "Jitendra Malik|title:design and synthesis of novel compounds targeting epigenetic enzymes histone deacetylases and methyltransferases": "2026-12-02",
   "Jitendra Malik|title:dex s0 a hand object interaction controller to map coarse behaviors into fine grained actions": "2026-12-02",
@@ -3037,7 +3039,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Haim Sompolinsky",
-  "openalex": "Paul Christiano"
+  "arxiv": "Linas Nasvytis",
+  "openalex": "Sanjeev Arora"
  }
 }
