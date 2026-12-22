@@ -1,41 +1,29 @@
-# 🧠 Neue Publikationen (11) – 2026-12-22
+# 🧠 Neue Publikationen (5) – 2026-12-22
 
-_Letzter Lauf mit Funden: 2026-12-22 08:42 UTC – erzeugt von [daily-check](.github/workflows/daily-check.yml)._
+_Letzter Lauf mit Funden: 2026-12-22 09:55 UTC – erzeugt von [daily-check](.github/workflows/daily-check.yml)._
 
-Automatische Abfrage vom **2026-12-22**: **11** neue Publikation(en), einmalig gelistet unter **6** beobachteten Person(en).
+Automatische Abfrage vom **2026-12-22**: **5** neue Publikation(en), einmalig gelistet unter **4** beobachteten Person(en).
 
 _Suchfenster nach Veröffentlichungsdatum: arXiv 14 Tage, OpenAlex 45 Tage. Bereits gemeldete Einträge werden übersprungen; reine Namenssuche kann vereinzelt Fehltreffer (Namensgleichheit) enthalten._
 
 _Gemeinsame Arbeiten erscheinen nur bei der ersten zugeordneten Person in der alphabetischen Report-Reihenfolge; das bezeichnet keine Erstautorenschaft._
 
-### Aidan Gomez _(foundation-models)_
+### Doina Precup _(reinforcement-learning)_
 
-- **2026-12-21** · [CCDC 2579153: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2skthp) — OpenAlex · The Cambridge Structural Database
-- **2026-12-21** · [CCDC 2579152: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2sktgn) — OpenAlex · The Cambridge Structural Database
-- **2026-12-21** · [CCDC 2579151: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2sktfm) — OpenAlex · The Cambridge Structural Database
-- **2026-12-21** · [CCDC 2489551: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkl3z) — OpenAlex · The Cambridge Structural Database
-- **2026-12-21** · [CCDC 2489542: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkktn) — OpenAlex · The Cambridge Structural Database
-
-### Chelsea Finn _(foundation-models)_
-
-- **2026-12-18** · [Scaling Embodiments for Robot Manipulation](https://arxiv.org/abs/2612.31577) — OpenAlex · arXiv
+- **2026-12-22** · [Discovering temporal structure: an overview of hierarchical reinforcement learning](https://doi.org/10.1108/ftmal-11-2025-0130) — OpenAlex · Foundations and Trends® in Machine Learning
 
 ### Fei-Fei Li _(foundation-models, computer-vision)_
 
-- **2026-12-21** · [Preparation and Properties of 3D-Printed Multi-Walled Carbon Nanotube/Self-Healing Polyurethane Composite Materials](https://doi.org/10.3390/coatings16121506) — OpenAlex · Coatings
+- **2026-12-21** · [Martel: A Persistent 3D World Generator](https://arxiv.org/abs/2612.35454) — arXiv · cs.CV
+- **2026-12-19** · [GLANCE: Gaze-Labeling ANalysis of Clinical Encounters](https://arxiv.org/abs/2612.32473) — arXiv · cs.CV
 
-### Nam Nguyen _(interpretability-safety, goodfire)_
+### Marcus Hutter _(theoretical-ai)_
 
-- **2026-12-21** · [Finite Structural Queries for Asymptotically Optimal Matroid Semi-Bandits](https://arxiv.org/abs/2612.34328) — arXiv · cs.LG
+- **2026-12-21** · [Bridging Algorithmic Information Theory and Machine Learning, Part VIII: From Ideal Algorithmic Kernels to Ridge Prediction, with an Application to Learning Dynamical Systems from Data](https://doi.org/10.13140/rg.2.2.11027.31524) — OpenAlex
 
-### Quoc Le _(foundation-models)_
+### Robert Tibshirani _(causality-statistics)_
 
-- **2026-12-18** · [α-decay widths from two-potential approaches and WKB prefactors](https://doi.org/10.1016/j.nuclphysa.2026.123571) — OpenAlex · Nuclear Physics A
-- **2026-12-16** · [Investigating sustainability factors and supply chain maturity in rural community-based tourism enterprises in Vietnam](https://doi.org/10.5719/hgeo.2026.202.3) — OpenAlex · HUMAN GEOGRAPHIES – Journal of Studies and Research in Human Geography
-
-### Richard Sutton _(reinforcement-learning, theoretical-ai)_
-
-- **2026-12-18** · [Tabular TD Descends the Absolute Bellman Error](https://arxiv.org/abs/2612.31756) — OpenAlex · arXiv
+- **2026-12-21** · [Interpretable and Sparse Surrogate Biomarker Discovery](https://arxiv.org/abs/2612.35110) — arXiv · stat.ML
 
 
 > **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung wurden die Quellen arxiv, openalex nicht vollständig durchsucht. Der nächste Lauf setzt die Abfrage an der offenen Stelle fort.
