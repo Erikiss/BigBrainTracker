@@ -2395,6 +2395,7 @@
   "Quoc Le|title:transition from m shaped to gaussian fiber alignment governed by inlet orientation in fused filament fabrication": "2026-08-23",
   "Richard Sutton|arxiv:2608.01475": "2026-08-04",
   "Richard Sutton|arxiv:2612.31756": "2026-12-22",
+  "Richard Sutton|arxiv:2612.32724": "2026-12-22",
   "Richard Sutton|doi:10.1007/s11356-026-38103-1": "2026-08-02",
   "Richard Sutton|doi:10.1016/j.amjmed.2026.05.042": "2026-07-15",
   "Richard Sutton|doi:10.1016/j.hrcr.2026.03.030": "2026-07-15",
@@ -2432,6 +2433,7 @@
   "Richard Sutton|title:mrna processing in cancer immunotherapy emerging targets resistance mechanisms and therapeutic opportunities": "2026-09-17",
   "Richard Sutton|title:plasticity of growing and elastic neural networks in online continual learning": "2026-08-04",
   "Richard Sutton|title:projected expansion of potential seawater intrusion into coastal aquifers of aotearoa new zealand to 2150": "2026-07-15",
+  "Richard Sutton|title:successor error amplification in temporal difference learning": "2026-12-22",
   "Richard Sutton|title:syncope s economic burden and the role of specialist syncope units in the nhs a cost of illness and economic modelling study": "2026-12-05",
   "Richard Sutton|title:tabular td descends the absolute bellman error": "2026-12-22",
   "Richard Sutton|title:the economic burden of syncope and specialist unit costs a uk scenario and break even analysis": "2026-12-17",
@@ -3071,7 +3073,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "David Silver",
-  "openalex": "Andrew Gelman"
+  "arxiv": "Nicholas Carlini",
+  "openalex": "Csaba Szepesvári"
  }
 }
