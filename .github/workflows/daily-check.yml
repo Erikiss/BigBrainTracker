@@ -2,15 +2,27 @@ name: Täglicher Publikations-Check
 
 on:
   schedule:
-    - cron: "30 5 * * *"   # bestehend: täglich 05:30 UTC (07:30 MESZ / 06:30 MEZ)
-    - cron: "0 2 * * *"    # 04:00 MESZ (02:00 UTC)
-    - cron: "0 3 * * *"    # 04:00 MEZ (03:00 UTC)
+    # Ortszeit inkl. Sommerzeit. Drei Läufe, weil arXiv Runner oft schon nach
+    # einem Teil der Liste drosselt; der Cursor setzt jeweils dort fort.
+    # Krumme Minuten und Abstand: GitHub verzögert Starts zur vollen Stunde,
+    # und in der concurrency-Gruppe kann nur ein Lauf warten.
+    - cron: "7 4 * * *"
+      timezone: "Europe/Berlin"
+    - cron: "37 7 * * *"
+      timezone: "Europe/Berlin"
+    - cron: "7 12 * * *"
+      timezone: "Europe/Berlin"
   workflow_dispatch:
     inputs:
       lookback_days:
         description: "Suchfenster arXiv (Tage)"
         required: false
         default: "14"
+      ignore_pause:
+        description: "Gespeicherte Wartezeiten ignorieren (z. B. nach neuem API-Schlüssel)"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -26,6 +38,10 @@ jobs:
     steps:
       - name: Repository auschecken
         uses: actions/checkout@v4
+        with:
+          # Aktueller Branch-Stand statt des Commits vom Auslösezeitpunkt: Wartende
+          # und wiederholte Läufe starten sonst mit veralteten Cursorn.
+          ref: ${{ github.ref_name }}
 
       - name: Python einrichten
         uses: actions/setup-python@v5
@@ -37,44 +53,32 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Publikationen abfragen
+        id: track
+        timeout-minutes: 90
         env:
           LOOKBACK_DAYS: ${{ inputs.lookback_days || '14' }}
+          IGNORE_PAUSE: ${{ inputs.ignore_pause }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           OPENALEX_MAILTO: ${{ secrets.OPENALEX_MAILTO }}
         run: python -m tracker
 
+      # Auch nach Fehler, Timeout oder Abbruch: Der Zustand ist nach jeder Person
+      # konsistent gespeichert. Der Job bleibt bei Fehlern trotzdem rot.
       - name: Stand committen (data/seen.json, LATEST.md)
+        id: persist
+        if: ${{ always() && steps.track.outcome != 'skipped' }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "418982749+github-actions[bot]@users.noreply.github.com"
-          git add data/seen.json LATEST.md
-          if git diff --cached --quiet; then
-            echo "Keine Änderungen zu committen."
-          else
-            git commit -m "chore: Publikationsstand vom $(date -u +%F)"
-            for attempt in 1 2 3; do
-              git fetch origin "$GITHUB_REF_NAME"
-              git rebase FETCH_HEAD
-              if git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"; then
-                exit 0
-              fi
-              if [ "$attempt" -eq 3 ]; then
-                echo "Push failed after $attempt attempts."
-                exit 1
-              fi
-              echo "Push rejected; retrying with the latest branch state (attempt $((attempt + 1)))."
-            done
-          fi
+          bash .github/scripts/commit-state.sh "chore: Publikationsstand vom $(date -u +%F)"
 
-      - name: Issue mit neuen Publikationen erstellen
-        if: ${{ hashFiles('report.md') != '' }}
+      # Erst nach erfolgreichem Push, sonst fände der nächste Lauf alles erneut.
+      - name: Issues für offene Reports erstellen
+        id: publish
+        if: ${{ !cancelled() && steps.persist.outcome == 'success' }}
         env:
           GH_TOKEN: ${{ github.token }}
+        run: python -m tracker.publish
+
+      - name: Meldestatus committen
+        if: ${{ always() && steps.publish.outcome != 'skipped' }}
         run: |
-          gh label create "publikationen" \
-            --color "1D76DB" \
-            --description "Automatische Publikations-Updates" \
-            --force || true
-          gh issue create \
-            --title "$(cat report_title.txt)" \
-            --body-file report.md \
-            --label "publikationen"
+          bash .github/scripts/commit-state.sh "chore: Meldestatus vom $(date -u +%F)"

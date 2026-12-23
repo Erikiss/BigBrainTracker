@@ -17,6 +17,7 @@ MIN_INTERVAL_SECONDS = 3.0   # arXiv bittet um max. 1 Anfrage alle 3 Sekunden
 MAX_RESULTS = 50
 HTTP_RETRIES = 5
 HTTP_BACKOFF_SECONDS = 3.0
+PAUSE_SECONDS = 30 * 60       # Wartezeit nach 403/429 ohne Retry-After
 
 _ATOM = "{http://www.w3.org/2005/Atom}"
 _ID_RE = re.compile(r"arxiv\.org/abs/(?P<id>.+?)(?:v\d+)?$")

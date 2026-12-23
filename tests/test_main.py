@@ -177,9 +177,10 @@ class MainTests(unittest.TestCase):
             with mock.patch("tracker.arxiv.fetch", side_effect=RuntimeError("HTTP 429")), \
                     mock.patch("tracker.openalex.fetch", return_value=[]):
                 exit_code = main(self._argv(tmp))
+            # Rot, aber der Fortschritt samt Zweitversuch ist gespeichert.
             self.assertEqual(exit_code, 1)
-            for path in ("report.md", "report_title.txt", "LATEST.md", "data/seen.json"):
-                self.assertFalse((tmp / path).exists(), path)
+            state = State.load(tmp / "data" / "seen.json")
+            self.assertEqual(state.retry, {"arxiv": ["Jane Doe"]})
 
     def test_rate_limit_saves_partial_results_and_resumes_source_next_run(self):
         with tempfile.TemporaryDirectory() as tmp_name:
@@ -206,7 +207,8 @@ class MainTests(unittest.TestCase):
             self.assertIn("Teilweise Abfrage", report)
             state = State.load(tmp / "data" / "seen.json")
             self.assertTrue(state.is_seen("Jane Doe", jane_publication))
-            self.assertEqual(state.scan_cursors, {"arxiv": "Jane Doe"})
+            # John wurde nicht abgefragt -> genau dort geht es weiter.
+            self.assertEqual(state.scan_cursors, {"arxiv": "John Doe"})
 
             with mock.patch(
                 "tracker.arxiv.fetch",
@@ -214,12 +216,12 @@ class MainTests(unittest.TestCase):
                     [john_publication] if person.name == "John Doe" else []
                 ),
             ) as resumed_fetch, mock.patch("tracker.openalex.fetch", return_value=[]):
-                exit_code = main(self._argv(tmp))
+                exit_code = main(self._argv(tmp) + ["--ignore-pause"])
 
             self.assertEqual(exit_code, 0)
             self.assertEqual(
                 [call.args[0].name for call in resumed_fetch.call_args_list],
-                ["Jane Doe", "John Doe"],
+                ["John Doe", "Jane Doe"],
             )
             resumed_state = State.load(tmp / "data" / "seen.json")
             self.assertTrue(resumed_state.is_seen("John Doe", john_publication))
@@ -246,7 +248,9 @@ class MainTests(unittest.TestCase):
             self.assertIn("Jane Paper", (tmp / "report.md").read_text(encoding="utf-8"))
             state = State.load(tmp / "data" / "seen.json")
             self.assertTrue(state.is_seen("Jane Doe", jane_publication))
-            self.assertEqual(state.scan_cursors, {"arxiv": "Jane Doe"})
+            # 403 kann an der Abfrage liegen: Zweitversuch statt Blockade.
+            self.assertEqual(state.retry, {"arxiv": ["John Doe"]})
+            self.assertEqual(state.scan_cursors, {})
 
 
 if __name__ == "__main__":
