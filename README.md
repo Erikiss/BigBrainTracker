@@ -3,14 +3,15 @@
 [![Täglicher Publikations-Check](https://github.com/Erikiss/BigBrainTracker/actions/workflows/daily-check.yml/badge.svg)](https://github.com/Erikiss/BigBrainTracker/actions/workflows/daily-check.yml)
 [![CI](https://github.com/Erikiss/BigBrainTracker/actions/workflows/ci.yml/badge.svg)](https://github.com/Erikiss/BigBrainTracker/actions/workflows/ci.yml)
 
-Fragt **einmal täglich** ab, ob eine der beobachteten Personen aus der
+Fragt **dreimal täglich** ab, ob eine der beobachteten Personen aus der
 BigBrains-Liste ([`researchers.yaml`](researchers.yaml), zurzeit 169 aktive
 Einträge) etwas Neues publiziert hat – und meldet Funde als **GitHub-Issue**.
 
 ## Wie es funktioniert
 
 1. Eine GitHub Action ([`daily-check.yml`](.github/workflows/daily-check.yml))
-   läuft täglich um **05:30 UTC** (07:30 MESZ / 06:30 MEZ).
+   läuft täglich um **04:07, 07:37 und 12:07 Uhr** deutscher Zeit (Sommerzeit
+   inklusive). GitHub startet geplante Läufe oft deutlich später.
 2. Für jede aktive Person werden zwei Quellen abgefragt:
    - **arXiv** (Autorensuche, Suchfenster 14 Tage) – deckt Preprints ab, wo
      fast alle Personen der Liste publizieren.
@@ -30,6 +31,10 @@ Einträge) etwas Neues publiziert hat – und meldet Funde als **GitHub-Issue**.
      „🧠 Neue Publikationen (7) – 2026-07-15“),
    - [`LATEST.md`](LATEST.md) wird mit demselben Report aktualisiert,
    - der neue Stand wird nach `data/seen.json` committet.
+
+   Reihenfolge: erst Stand samt fertigem Report committen, dann das Issue
+   erstellen, dann die Meldung als erledigt committen. Scheitert das Issue,
+   bleibt der Report in der Warteschlange und der nächste Lauf holt ihn nach.
 
 **Benachrichtigungen:** Oben rechts im Repo **Watch → Custom → Issues**
 aktivieren, dann kommt bei jedem Fund eine E-Mail bzw. Push-Benachrichtigung
@@ -111,10 +116,21 @@ python -m unittest discover -s tests                           # Tests
 
 Die Dauer eines vollen Laufs (`python -m tracker`) wächst mit der Zahl der
 Personen (arXiv: 1 Anfrage / 3 s; Namensvarianten werden gemeinsam gesucht).
-Bei einem API-Rate-Limit speichert der Lauf bereits erfolgreich gefundene
-Publikationen und setzt die betroffene Quelle beim nächsten Lauf an der ersten
-noch nicht abgefragten Person fort.
-Er schreibt `report.md`,
+
+**Teilfortschritt und Wiederaufnahme** (alles in `data/seen.json`):
+
+- Nach jeder Person werden Funde, Sichtungen und Cursor gemeinsam gespeichert.
+  Der Workflow committet sie auch, wenn der Lauf fehlschlägt oder abbricht.
+- Bei einem Rate-Limit setzt die Quelle bei genau der Person fort, deren Abruf
+  abgewiesen wurde. Andere Fehler bekommen im nächsten Lauf einen Zweitversuch,
+  danach ist die Person regulär wieder an der Reihe.
+- `Retry-After` wird je Quelle als `paused_until` gespeichert. Bis dahin fragen
+  weitere Läufe nur die andere Quelle ab. Ohne Angabe gelten 30 Minuten (arXiv)
+  bzw. 60 Minuten (OpenAlex). `--ignore-pause` hebt die Wartezeit auf.
+- Exit-Code 1 heißt: einzelne Abrufe sind fehlgeschlagen, der Rest ist gespeichert.
+  Ein Rate-Limit allein macht den Lauf nicht rot.
+
+Ein Lauf schreibt `report.md`,
 `report_title.txt` (beide git-ignoriert), `LATEST.md` und `data/seen.json`.
 
 ### Konfiguration
@@ -123,7 +139,9 @@ Er schreibt `report.md`,
 | ------------------------ | -------- | ------------------------------------------- |
 | `LOOKBACK_DAYS`          | `14`     | Suchfenster arXiv in Tagen                  |
 | `OPENALEX_LOOKBACK_DAYS` | `45`     | Suchfenster OpenAlex in Tagen               |
-| `OPENALEX_MAILTO`        | –        | E-Mail für den schnelleren „polite pool“ von OpenAlex; als Secret `OPENALEX_MAILTO` im Repo empfohlen, um Drosselung zu vermeiden |
+| `OPENALEX_API_KEY`       | –        | Kostenloser OpenAlex-Schlüssel, als Secret im Repo empfohlen: 1 $ statt 0,10 $ Tagesbudget. Ohne Schlüssel endet die Abfrage nach rund 100 Anfragen, ein voller Durchgang braucht etwa 210 |
+| `OPENALEX_MAILTO`        | –        | Kontaktadresse für OpenAlex; erhöht das Budget nicht |
+| `IGNORE_PAUSE`           | `false`  | `true` ignoriert gespeicherte Wartezeiten |
 
 ## Projektstruktur
 
@@ -135,6 +153,7 @@ tracker/                    # Python-Paket
   names.py                  #   Namensnormalisierung & -abgleich
   config.py, state.py       #   YAML-Konfiguration, seen.json-Zustand
   report.py                 #   Markdown-Report (Issue + LATEST.md)
+  publish.py                #   offene Reports als Issues erstellen
 data/seen.json              # bereits gemeldete Publikationen (vom Bot gepflegt)
 LATEST.md                   # letzter Report mit Funden
 .github/workflows/

@@ -17,6 +17,9 @@ MIN_INTERVAL_SECONDS = 1.0
 PER_PAGE = 50
 HTTP_RETRIES = 5
 HTTP_BACKOFF_SECONDS = 5.0
+PAUSE_SECONDS = 60 * 60      # Wartezeit nach 403/429 ohne Retry-After
+# Neue Konten erhalten ihr Tagesbudget in 5-Minuten-Scheiben; so lange im Lauf warten.
+MAX_RETRY_AFTER_SECONDS = 330
 
 _SELECT = "id,display_name,publication_date,doi,primary_location,authorships"
 
@@ -67,6 +70,9 @@ def fetch(person: Researcher, cutoff: dt.date) -> list[Publication]:
     """Neueste OpenAlex-Werke von ``person`` ab ``cutoff`` (einschließlich)."""
     found: dict[str, Publication] = {}
     mailto = os.environ.get("OPENALEX_MAILTO", "").strip()
+    api_key = os.environ.get("OPENALEX_API_KEY", "").strip()
+    # Als Header statt als Parameter, damit der Schlüssel in keiner URL steht.
+    headers = {"Authorization": f"Bearer {api_key}"} if api_key else None
     for filter_expression in _filters(person, cutoff):
         _throttle()
         params = {
@@ -80,8 +86,10 @@ def fetch(person: Researcher, cutoff: dt.date) -> list[Publication]:
         payload = http.get(
             API_URL,
             params=params,
+            headers=headers,
             retries=HTTP_RETRIES,
             backoff=HTTP_BACKOFF_SECONDS,
+            max_retry_after=MAX_RETRY_AFTER_SECONDS,
         ).json()
         for work in payload.get("results") or []:
             date_text = work.get("publication_date") or ""
