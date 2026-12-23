@@ -108,6 +108,7 @@
   "Antonio Torralba|arxiv:2611.23229": "2026-11-18",
   "Antonio Torralba|arxiv:2611.31870": "2026-11-25",
   "Antonio Torralba|arxiv:2612.09537": "2026-12-09",
+  "Antonio Torralba|arxiv:2612.37223": "2026-12-23",
   "Antonio Torralba|doi:10.1007/s13555-026-01994-6": "2026-12-07",
   "Antonio Torralba|doi:10.1016/j.apenergy.2026.128915": "2026-09-23",
   "Antonio Torralba|doi:10.1093/ced/llag370": "2026-09-23",
@@ -122,6 +123,7 @@
   "Antonio Torralba|title:elucidating the design space of lm data attribution": "2026-10-30",
   "Antonio Torralba|title:envdreamer large scale multimodal to environment generation for embodied ai": "2026-10-07",
   "Antonio Torralba|title:latent lattice language models": "2026-11-17",
+  "Antonio Torralba|title:measuring and improving drawing abilities in vision language models through the lens of human cognition": "2026-12-23",
   "Antonio Torralba|title:moderate to severe psoriasis in patients with malignancy a multicentre study": "2026-12-02",
   "Antonio Torralba|title:poem predicting rl outcomes from existing policies": "2026-09-25",
   "Antonio Torralba|title:recalcitrant folliculitis decalvans treated with baricitinib or upadacitinib a case series": "2026-09-23",
@@ -1746,9 +1748,11 @@
   "Jürgen Schmidhuber|arxiv:2611.10501": "2026-11-10",
   "Jürgen Schmidhuber|arxiv:2611.21056": "2026-11-17",
   "Jürgen Schmidhuber|arxiv:2612.10880": "2026-12-09",
+  "Jürgen Schmidhuber|arxiv:2612.37003": "2026-12-23",
   "Jürgen Schmidhuber|doi:10.20944/preprints202610.1532.v1": "2026-10-18",
   "Jürgen Schmidhuber|doi:10.21437/interspeech.2026-2499": "2026-11-04",
   "Jürgen Schmidhuber|doi:10.48448/af5t-jm75": "2026-11-21",
+  "Jürgen Schmidhuber|title:bias optimal neural universal search with large language models": "2026-12-23",
   "Jürgen Schmidhuber|title:coral learning amyloid fibril ligand docking with cooperative binding rewards": "2026-07-21",
   "Jürgen Schmidhuber|title:creation begins with understanding llms as strategy designers for privacy preserving tabular data synthesis": "2026-09-01",
   "Jürgen Schmidhuber|title:dig bench discovery in games": "2026-08-14",
@@ -3075,7 +3079,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Ross Wightman",
-  "openalex": "Tim Dettmers"
+  "arxiv": "Shie Mannor",
+  "openalex": "Matthew Kowal"
  }
 }
