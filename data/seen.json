@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "entries": {
   "Aaditya Prasad|arxiv:2610.32926": "2026-11-16",
   "Aaditya Prasad|title:zeno nonlinear filtering with zakai equation neural operators": "2026-11-16",
@@ -10,11 +10,23 @@
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktfm": "2026-12-22",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktgn": "2026-12-22",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2skthp": "2026-12-22",
+  "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktjq": "2026-12-23",
+  "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktkr": "2026-12-23",
+  "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktqx": "2026-12-23",
+  "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktsz": "2026-12-23",
+  "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktv1": "2026-12-23",
+  "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktx3": "2026-12-23",
   "Aidan Gomez|title:ccdc 2489542 experimental crystal structure determination": "2026-12-22",
   "Aidan Gomez|title:ccdc 2489551 experimental crystal structure determination": "2026-12-22",
   "Aidan Gomez|title:ccdc 2579151 experimental crystal structure determination": "2026-12-22",
   "Aidan Gomez|title:ccdc 2579152 experimental crystal structure determination": "2026-12-22",
   "Aidan Gomez|title:ccdc 2579153 experimental crystal structure determination": "2026-12-22",
+  "Aidan Gomez|title:ccdc 2579154 experimental crystal structure determination": "2026-12-23",
+  "Aidan Gomez|title:ccdc 2579155 experimental crystal structure determination": "2026-12-23",
+  "Aidan Gomez|title:ccdc 2579160 experimental crystal structure determination": "2026-12-23",
+  "Aidan Gomez|title:ccdc 2579162 experimental crystal structure determination": "2026-12-23",
+  "Aidan Gomez|title:ccdc 2579164 experimental crystal structure determination": "2026-12-23",
+  "Aidan Gomez|title:ccdc 2579166 experimental crystal structure determination": "2026-12-23",
   "Aidan Gomez|title:mechanistic study of a thermal and light driven single crystal to single crystal transformation of an organocerium complex": "2026-10-10",
   "Aidan Gomez|title:north small translate advanced cost effective translation cohere cat": "2026-09-16",
   "Aiden Swann|arxiv:2610.20750": "2026-11-16",
@@ -721,6 +733,7 @@
   "Fei-Fei Li|doi:10.1016/j.aqrep.2026.103963": "2026-12-07",
   "Fei-Fei Li|doi:10.1016/j.archger.2026.106438": "2026-10-02",
   "Fei-Fei Li|doi:10.1016/j.bioactmat.2026.10.026": "2026-10-25",
+  "Fei-Fei Li|doi:10.1016/j.biomaterials.2026.124865": "2026-12-23",
   "Fei-Fei Li|doi:10.1016/j.biortech.2026.135530": "2026-08-04",
   "Fei-Fei Li|doi:10.1016/j.carbpol.2026.125693": "2026-07-27",
   "Fei-Fei Li|doi:10.1016/j.cej.2026.181477": "2026-09-03",
@@ -910,6 +923,7 @@
   "Fei-Fei Li|doi:10.26093/cds/vizier/bg-fk-5w2": "2026-08-05",
   "Fei-Fei Li|doi:10.26599/cf.2026.9200091": "2026-09-23",
   "Fei-Fei Li|doi:10.26599/fshw.2026.9251296": "2026-11-03",
+  "Fei-Fei Li|doi:10.32604/cmc.2026.090860": "2026-12-23",
   "Fei-Fei Li|doi:10.33012/2026.20707": "2026-10-09",
   "Fei-Fei Li|doi:10.3389/fenrg.2026.1822035": "2026-08-05",
   "Fei-Fei Li|doi:10.3389/fgene.2026.1873949": "2026-12-16",
@@ -1103,6 +1117,7 @@
   "Fei-Fei Li|title:an energy driven adaptive reconstruction method for non cooperative satellite point clouds": "2026-07-30",
   "Fei-Fei Li|title:an explicit algorithm in the quasi static approximate pic program qpad": "2026-09-23",
   "Fei-Fei Li|title:an improved peak detection algorithm combining wavelet transform and image segmentation": "2026-11-18",
+  "Fei-Fei Li|title:an on demand ros scavenging glycoprotein biomimetic hydrogel coating enables immunomodulation and antithrombosis to promote reendothelialization of decellularized aortic valve scaffolds": "2026-12-23",
   "Fei-Fei Li|title:antichiral hinge states in a higher order photonic nodal ring semimetal": "2026-07-29",
   "Fei-Fei Li|title:application of self powered hydrogel systems in cartilage tissue engineering": "2026-07-22",
   "Fei-Fei Li|title:application of time domain airborne electromagnetic method to hydrogeological survey in longzhao town area songnen plain china": "2026-10-22",
@@ -1269,6 +1284,7 @@
   "Fei-Fei Li|title:from understanding to rendering multimodal llm guided green retrofitting of urban street views": "2026-07-19",
   "Fei-Fei Li|title:fumarate improves growth performance and fiber digestibility alongside rumen microbial and hydrogen metabolic remodeling in starch rich fed hu sheep": "2026-10-21",
   "Fei-Fei Li|title:future tibetan plateau winter warming increases the frequency of negative pna events": "2026-08-26",
+  "Fei-Fei Li|title:gakm dfnn an operating condition aware deep fuzzy learning framework for sinter quality prediction": "2026-12-23",
   "Fei-Fei Li|title:generating popcorn like fragrant chinese cabbage via crispr cas9 mediated brabadh2 gene editing": "2026-10-17",
   "Fei-Fei Li|title:generation and phenotypic characterization of a crispr cas9 engineered cracd deficient mouse model for post myocardial infarction remodeling studies": "2026-09-10",
   "Fei-Fei Li|title:generative representation learning for scalable latent tokenization": "2026-10-15",
@@ -3085,7 +3101,18 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Thomas Dooms",
-  "openalex": "Jack Rae"
- }
+  "arxiv": "Jan Leike"
+ },
+ "retry": {},
+ "paused_until": {
+  "arxiv": "2026-12-23T12:30:24Z"
+ },
+ "pending": [],
+ "reports": [
+  {
+   "id": "e602c474a9967511",
+   "title": "🧠 Neue Publikationen (8) – 2026-12-23",
+   "body": "Automatische Abfrage vom **2026-12-23**: **8** neue Publikation(en), einmalig gelistet unter **2** beobachteten Person(en).\n\n_Suchfenster nach Veröffentlichungsdatum: arXiv 14 Tage, OpenAlex 45 Tage. Bereits gemeldete Einträge werden übersprungen; reine Namenssuche kann vereinzelt Fehltreffer (Namensgleichheit) enthalten._\n\n_Gemeinsame Arbeiten erscheinen nur bei der ersten zugeordneten Person in der alphabetischen Report-Reihenfolge; das bezeichnet keine Erstautorenschaft._\n\n### Aidan Gomez _(foundation-models)_\n\n- **2026-12-22** · [CCDC 2579166: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2sktx3) — OpenAlex · The Cambridge Structural Database\n- **2026-12-22** · [CCDC 2579164: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2sktv1) — OpenAlex · The Cambridge Structural Database\n- **2026-12-22** · [CCDC 2579162: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2sktsz) — OpenAlex · The Cambridge Structural Database\n- **2026-12-22** · [CCDC 2579160: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2sktqx) — OpenAlex · The Cambridge Structural Database\n- **2026-12-22** · [CCDC 2579155: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2sktkr) — OpenAlex · The Cambridge Structural Database\n- **2026-12-22** · [CCDC 2579154: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2sktjq) — OpenAlex · The Cambridge Structural Database\n\n### Fei-Fei Li _(foundation-models, computer-vision)_\n\n- **2027-01-01** · [GAKM-DFNN: An Operating-Condition-Aware Deep Fuzzy Learning Framework for Sinter Quality Prediction](https://doi.org/10.32604/cmc.2026.090860) — OpenAlex · Computers, Materials & Continua\n- **2026-12-22** · [An on-demand ROS scavenging glycoprotein-biomimetic hydrogel coating enables immunomodulation and antithrombosis to promote reendothelialization of decellularized aortic valve scaffolds](https://doi.org/10.1016/j.biomaterials.2026.124865) — OpenAlex · Biomaterials\n\n\n> **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung nicht vollständig durchsucht: arxiv (Wartezeit bis 2026-12-23 12:30 UTC). Ein späterer Lauf setzt die Abfrage an der offenen Stelle fort.\n\n<!-- bigbraintracker-report:e602c474a9967511 -->\n"
+  }
+ ]
 }
