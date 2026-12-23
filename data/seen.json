@@ -72,6 +72,7 @@
   "Andrew Gelman|doi:10.64898/2026.08.19.745870": "2026-08-27",
   "Andrew Gelman|doi:10.64898/2026.10.06.757126": "2026-10-09",
   "Andrew Gelman|doi:10.68365/jrepstat.2026.16.r1.response": "2026-12-02",
+  "Andrew Gelman|openalex:W7112523524": "2026-12-23",
   "Andrew Gelman|title:a bayesian contamination model for serial dilution assays": "2026-07-26",
   "Andrew Gelman|title:activation of donor derived eosinophils during static storage contributes to primary graft dysfunction after": "2026-07-15",
   "Andrew Gelman|title:authors response round 1 the squealer sensification of model exploration and model misfit": "2026-12-02",
@@ -84,6 +85,7 @@
   "Andrew Gelman|title:myeloid avid mammalian target of rapamycin inhibiting nanobiologic attenuates allograft fibrosis after lung transplantation": "2026-07-15",
   "Andrew Gelman|title:oxidative stress and tissue remodeling in a rat abdominal seroma model": "2026-10-09",
   "Andrew Gelman|title:pediatric and adult cav a shared diagnosis with distinct peripheral molecular signatures": "2026-10-02",
+  "Andrew Gelman|title:polarization in political communication": "2026-12-23",
   "Andrew Gelman|title:recipient interleukin 1 production is critical for lung allograft acceptance": "2026-07-18",
   "Andrew Gelman|title:spatial transcriptomics reveals differences in bronchus associated lymphoid tissue composition in stable and rejecting human lung allografts": "2026-07-15",
   "Andrew Gelman|title:targeting vascular trpv4 activity prevents lung transplant ischemia reperfusion injury and rejection": "2026-07-15",
@@ -2029,6 +2031,7 @@
   "Michael Mahoney|arxiv:2611.33732": "2026-11-26",
   "Michael Mahoney|arxiv:2612.08454": "2026-12-08",
   "Michael Mahoney|arxiv:2612.08457": "2026-12-08",
+  "Michael Mahoney|arxiv:2612.35772": "2026-12-23",
   "Michael Mahoney|doi:10.1021/jacs.6c07313": "2026-07-26",
   "Michael Mahoney|doi:10.1021/jacs.6c11602": "2026-09-01",
   "Michael Mahoney|doi:10.1063/5.0333466": "2026-07-15",
@@ -2047,6 +2050,7 @@
   "Michael Mahoney|doi:10.71846/15-wcee-0566": "2026-12-12",
   "Michael Mahoney|doi:10.71846/15-wcee-1398": "2026-12-12",
   "Michael Mahoney|openalex:W7212464860": "2026-09-16",
+  "Michael Mahoney|title:2dsd two dimensional speculative decoding for looped language models": "2026-12-23",
   "Michael Mahoney|title:3d structure based deep learning approach to predict the regioselectivity of olefin hydroformylations": "2026-09-01",
   "Michael Mahoney|title:a new angle on matrix vector complexity": "2026-11-25",
   "Michael Mahoney|title:a summary of fema 440 improvement of nonlinear static seismic analysis procedures": "2026-12-12",
@@ -2453,6 +2457,7 @@
   "Robert Tibshirani|doi:10.1073/pnas.2603602123": "2026-08-05",
   "Robert Tibshirani|doi:10.1161/circ.154.suppl_1.18057": "2026-11-08",
   "Robert Tibshirani|doi:10.1182/blood-2026-1022": "2026-12-12",
+  "Robert Tibshirani|doi:10.1200/op-26-00684": "2026-12-23",
   "Robert Tibshirani|doi:10.1371/journal.pgen.1012314": "2026-09-24",
   "Robert Tibshirani|doi:10.25740/pg053mp5467": "2026-12-08",
   "Robert Tibshirani|doi:10.32614/cran.package.ptlasso": "2026-10-29",
@@ -2464,6 +2469,7 @@
   "Robert Tibshirani|title:another look at predicting molecular breast cancer subtypes from the metabric data": "2026-07-27",
   "Robert Tibshirani|title:armd predict multi site machine learning to predict antibiotic resistance before culture results": "2026-10-29",
   "Robert Tibshirani|title:cell cycle sensing shapes human t cell fate and exhaustion programs": "2026-07-15",
+  "Robert Tibshirani|title:cell of origin determines benefit from frontline polatuzumab in diffuse large b cell lymphoma": "2026-12-23",
   "Robert Tibshirani|title:cugen a gpu accelerated framework for large scale genomics": "2026-07-19",
   "Robert Tibshirani|title:deep single cell immune and signaling profiles predict therapy response in chronic myeloid leukemia within hours": "2026-12-02",
   "Robert Tibshirani|title:dynamic circulating tumor dna an integrated radiogenomic risk model predict outcomes in pediatric high risk hodgkin lymphoma a liquid biopsy study of cog ahod1331": "2026-12-12",
@@ -3079,7 +3085,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Shie Mannor",
-  "openalex": "Matthew Kowal"
+  "arxiv": "Thomas Dooms",
+  "openalex": "Jack Rae"
  }
 }
