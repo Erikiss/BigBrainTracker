@@ -2806,6 +2806,7 @@
   "Thomas Fel|arxiv:2612.06811": "2026-12-08",
   "Thomas Fel|arxiv:2612.20352": "2026-12-16",
   "Thomas Fel|arxiv:2612.26318": "2026-12-17",
+  "Thomas Fel|arxiv:2612.36231": "2026-12-23",
   "Thomas Fel|title:a phenomenology of neural geometry in vision language action models": "2026-11-18",
   "Thomas Fel|title:causal analysis of robot foundation models enables efficiency gains": "2026-11-18",
   "Thomas Fel|title:controlling feature reliance in radiology foundation models through representation shaping": "2026-12-17",
@@ -2816,6 +2817,7 @@
   "Thomas Fel|title:multi dimensional featurizers yield fine grained steering and data shaping in robot foundation models": "2026-11-18",
   "Thomas Fel|title:neural geometry as a learning signal": "2026-11-23",
   "Thomas Fel|title:on the dissociation of order and identity in number manifold representations": "2026-12-01",
+  "Thomas Fel|title:on the geometry of hierarchy an empirical study in vision and language transformers": "2026-12-23",
   "Thomas Fel|title:shaping monitoring models through their internal representations": "2026-11-16",
   "Thomas Icard|arxiv:2610.20750": "2026-11-24",
   "Thomas Icard|arxiv:2610.20840": "2026-11-24",
@@ -3073,7 +3075,7 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Michael Anderson",
-  "openalex": "Donald Rubin"
+  "arxiv": "Ross Wightman",
+  "openalex": "Tim Dettmers"
  }
 }
