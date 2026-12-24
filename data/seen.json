@@ -3126,11 +3126,5 @@
   "arxiv": "2026-12-24T18:13:03Z"
  },
  "pending": [],
- "reports": [
-  {
-   "id": "430b3823eff4c20b",
-   "title": "🧠 Neue Publikationen (1) – 2026-12-24",
-   "body": "Automatische Abfrage vom **2026-12-24**: **1** neue Publikation(en), einmalig gelistet unter **1** beobachteten Person(en).\n\n_Suchfenster nach Veröffentlichungsdatum: arXiv 14 Tage, OpenAlex 45 Tage. Bereits gemeldete Einträge werden übersprungen; reine Namenssuche kann vereinzelt Fehltreffer (Namensgleichheit) enthalten._\n\n_Gemeinsame Arbeiten erscheinen nur bei der ersten zugeordneten Person in der alphabetischen Report-Reihenfolge; das bezeichnet keine Erstautorenschaft._\n\n### Pieter Abbeel _(foundation-models)_\n\n- **2026-12-23** · [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](https://arxiv.org/abs/2612.39768) — arXiv · cs.RO\n\n\n> **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung nicht vollständig durchsucht: arxiv (Wartezeit bis 2026-12-24 18:13 UTC). Ein späterer Lauf setzt die Abfrage an der offenen Stelle fort.\n\n<!-- bigbraintracker-report:430b3823eff4c20b -->\n"
-  }
- ]
+ "reports": []
 }
