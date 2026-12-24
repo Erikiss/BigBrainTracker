@@ -6,25 +6,33 @@
   "Aidan Gomez|arxiv:2609.13916": "2026-09-16",
   "Aidan Gomez|doi:10.1021/jacs.6c14543": "2026-10-10",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkktn": "2026-12-22",
+  "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkkxr": "2026-12-24",
+  "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkkys": "2026-12-24",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkl3z": "2026-12-22",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktfm": "2026-12-22",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktgn": "2026-12-22",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2skthp": "2026-12-22",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktjq": "2026-12-23",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktkr": "2026-12-23",
+  "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktls": "2026-12-24",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktqx": "2026-12-23",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktsz": "2026-12-23",
+  "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktt0": "2026-12-24",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktv1": "2026-12-23",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktx3": "2026-12-23",
   "Aidan Gomez|title:ccdc 2489542 experimental crystal structure determination": "2026-12-22",
+  "Aidan Gomez|title:ccdc 2489545 experimental crystal structure determination": "2026-12-24",
+  "Aidan Gomez|title:ccdc 2489546 experimental crystal structure determination": "2026-12-24",
   "Aidan Gomez|title:ccdc 2489551 experimental crystal structure determination": "2026-12-22",
   "Aidan Gomez|title:ccdc 2579151 experimental crystal structure determination": "2026-12-22",
   "Aidan Gomez|title:ccdc 2579152 experimental crystal structure determination": "2026-12-22",
   "Aidan Gomez|title:ccdc 2579153 experimental crystal structure determination": "2026-12-22",
   "Aidan Gomez|title:ccdc 2579154 experimental crystal structure determination": "2026-12-23",
   "Aidan Gomez|title:ccdc 2579155 experimental crystal structure determination": "2026-12-23",
+  "Aidan Gomez|title:ccdc 2579156 experimental crystal structure determination": "2026-12-24",
   "Aidan Gomez|title:ccdc 2579160 experimental crystal structure determination": "2026-12-23",
   "Aidan Gomez|title:ccdc 2579162 experimental crystal structure determination": "2026-12-23",
+  "Aidan Gomez|title:ccdc 2579163 experimental crystal structure determination": "2026-12-24",
   "Aidan Gomez|title:ccdc 2579164 experimental crystal structure determination": "2026-12-23",
   "Aidan Gomez|title:ccdc 2579166 experimental crystal structure determination": "2026-12-23",
   "Aidan Gomez|title:mechanistic study of a thermal and light driven single crystal to single crystal transformation of an organocerium complex": "2026-10-10",
@@ -763,6 +771,7 @@
   "Fei-Fei Li|doi:10.1016/j.jclepro.2026.149195": "2026-08-15",
   "Fei-Fei Li|doi:10.1016/j.jff.2026.107538": "2026-10-13",
   "Fei-Fei Li|doi:10.1016/j.jmrt.2026.10.259": "2026-11-01",
+  "Fei-Fei Li|doi:10.1016/j.jmrt.2026.12.211": "2026-12-24",
   "Fei-Fei Li|doi:10.1016/j.jnoncrysol.2026.124353": "2026-09-08",
   "Fei-Fei Li|doi:10.1016/j.jpowsour.2026.241168": "2026-08-07",
   "Fei-Fei Li|doi:10.1016/j.jrurstud.2026.104461": "2026-10-13",
@@ -1299,6 +1308,7 @@
   "Fei-Fei Li|title:gridded dataset of grassland aboveground biomass across china 2001 2024": "2026-08-31",
   "Fei-Fei Li|title:gua sha scraping therapy for spasticity after stroke systematic review and meta analysis of rcts with integrated preclinical mechanistic synthesis": "2026-10-10",
   "Fei-Fei Li|title:hega hybrid embedding generative approach for schema free unsupervised knowledge graph construction": "2026-11-25",
+  "Fei-Fei Li|title:heterogeneous cf uhtc composites with superior ablation resistance under high dynamic pressure at temperatures exceeding 3100 k": "2026-12-24",
   "Fei-Fei Li|title:high pressure chemiluminescence diagnostics in an axisymmetric constant volume combustion bomb with synchronized axial ignition": "2026-08-30",
   "Fei-Fei Li|title:high resolution mapping of healthcare pathways in autism": "2026-11-01",
   "Fei-Fei Li|title:histone lactylation h3k18la driven hmga1 transcription activation mediated feedback loop promoted glioblastoma progression": "2026-11-16",
@@ -1562,6 +1572,8 @@
   "Francis Bach|title:the cross entropy gap scaling laws for sign descent and gradient descent": "2026-12-02",
   "Francis Bach|title:weighted adjoint matching finetuning flow matching models with time dependent control cost": "2026-10-17",
   "François Chollet|doi:10.1001/jamasurg.2026.1796": "2026-07-15",
+  "François Chollet|doi:10.1161/strokeaha.126.057499": "2026-12-24",
+  "François Chollet|title:determination of brain tissue fate and lesion reversibility using quantitative diffusion and perfusion imaging": "2026-12-24",
   "François Chollet|title:surgeon social jet lag and patient risk of major adverse events": "2026-07-15",
   "Geoffrey Hinton|arxiv:2609.36054": "2026-09-30",
   "Geoffrey Hinton|doi:10.34740/kaggle/dsv/13772592": "2026-10-13",
@@ -2374,8 +2386,10 @@
   "Quoc Le|doi:10.60893/figshare.pof.c.8635973": "2026-08-23",
   "Quoc Le|doi:10.63065/ajeb.vn.2026.249.010": "2026-12-20",
   "Quoc Le|doi:10.64898/2026.10.18.759833": "2026-10-25",
+  "Quoc Le|doi:10.84213/c9rrmb": "2026-12-24",
   "Quoc Le|title:a robust dual time scale method for joint estimation of state of charge and state of health in lithium ion batteries": "2026-12-05",
   "Quoc Le|title:accelerating scientific research with gemini in the real world": "2026-08-28",
+  "Quoc Le|title:advances in culture tourism and hospitality research volume 2": "2026-12-24",
   "Quoc Le|title:als1 and hwp1 virulence genes of candida albicans frequencies and association with clinical characteristics in head and neck cancer patients": "2026-12-01",
   "Quoc Le|title:anti mda5 associated rapidly progressive interstitial lung disease in clinically amyopathic dermatomyositis with secondary invasive pulmonary aspergillus flavus infection after aggressive immunosuppressive therapy a case report": "2026-09-05",
   "Quoc Le|title:atomic layer materials for energy storage systems": "2026-10-05",
@@ -2860,11 +2874,13 @@
   "Thomas McGrath|arxiv:2611.26832": "2026-11-23",
   "Thomas McGrath|arxiv:2612.20352": "2026-12-16",
   "Thomas McGrath|arxiv:2612.26318": "2026-12-17",
+  "Thomas McGrath|doi:10.1016/j.envres.2026.126498": "2026-12-24",
   "Thomas McGrath|doi:10.1093/ahr/rhag487": "2026-12-11",
   "Thomas McGrath|title:a phenomenology of neural geometry in vision language action models": "2026-11-24",
   "Thomas McGrath|title:connal parr solidarity and pressure the story of the irish anti apartheid movement": "2026-12-11",
   "Thomas McGrath|title:controlling feature reliance in radiology foundation models through representation shaping": "2026-12-17",
   "Thomas McGrath|title:from language to weights models can inspect and control their own learning": "2026-12-16",
+  "Thomas McGrath|title:impact of biodegradable agricultural mulching film leachates on thyroid function and neurodevelopment in zebrafish larvae": "2026-12-24",
   "Thomas McGrath|title:neural geometry as a learning signal": "2026-11-23",
   "Thomas McGrath|title:shaping monitoring models through their internal representations": "2026-11-16",
   "Tim Dettmers|arxiv:2606.18237": "2026-07-15",
@@ -3101,12 +3117,18 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Jan Leike"
+  "arxiv": "Terrence Sejnowski"
  },
  "retry": {},
  "paused_until": {
-  "arxiv": "2026-12-23T12:30:24Z"
+  "arxiv": "2026-12-24T10:47:14Z"
  },
  "pending": [],
- "reports": []
+ "reports": [
+  {
+   "id": "fe357207652431a4",
+   "title": "🧠 Neue Publikationen (8) – 2026-12-24",
+   "body": "Automatische Abfrage vom **2026-12-24**: **8** neue Publikation(en), einmalig gelistet unter **5** beobachteten Person(en).\n\n_Suchfenster nach Veröffentlichungsdatum: arXiv 14 Tage, OpenAlex 45 Tage. Bereits gemeldete Einträge werden übersprungen; reine Namenssuche kann vereinzelt Fehltreffer (Namensgleichheit) enthalten._\n\n_Gemeinsame Arbeiten erscheinen nur bei der ersten zugeordneten Person in der alphabetischen Report-Reihenfolge; das bezeichnet keine Erstautorenschaft._\n\n### Aidan Gomez _(foundation-models)_\n\n- **2026-12-24** · [CCDC 2579163: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2sktt0) — OpenAlex · The Cambridge Structural Database\n- **2026-12-23** · [CCDC 2579156: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2sktls) — OpenAlex · The Cambridge Structural Database\n- **2026-12-23** · [CCDC 2489546: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkkys) — OpenAlex · The Cambridge Structural Database\n- **2026-12-23** · [CCDC 2489545: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkkxr) — OpenAlex · The Cambridge Structural Database\n\n### Fei-Fei Li _(foundation-models, computer-vision)_\n\n- **2026-12-23** · [Heterogeneous Cf/UHTC composites with superior ablation resistance under high dynamic pressure at temperatures exceeding 3100 K](https://doi.org/10.1016/j.jmrt.2026.12.211) — OpenAlex · Journal of Materials Research and Technology\n\n### François Chollet _(theoretical-ai)_\n\n- **2026-12-23** · [Determination of Brain Tissue Fate and Lesion Reversibility Using Quantitative Diffusion and Perfusion Imaging](https://doi.org/10.1161/strokeaha.126.057499) — OpenAlex · Stroke\n\n### Quoc Le _(foundation-models)_\n\n- **2026-12-30** · [Advances in Culture, Tourism, and Hospitality Research: Volume 2](https://doi.org/10.84213/c9rrmb) — OpenAlex\n\n### Thomas McGrath _(interpretability-safety, goodfire)_\n\n- **2026-12-22** · [Impact of Biodegradable Agricultural Mulching Film Leachates on Thyroid Function and Neurodevelopment in Zebrafish Larvae.](https://doi.org/10.1016/j.envres.2026.126498) — OpenAlex · PubMed\n\n\n> **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung nicht vollständig durchsucht: arxiv (Wartezeit bis 2026-12-24 10:47 UTC). Ein späterer Lauf setzt die Abfrage an der offenen Stelle fort.\n\n<!-- bigbraintracker-report:fe357207652431a4 -->\n"
+  }
+ ]
 }
