@@ -2305,6 +2305,7 @@
   "Pieter Abbeel|arxiv:2612.10550": "2026-12-08",
   "Pieter Abbeel|arxiv:2612.17731": "2026-12-14",
   "Pieter Abbeel|arxiv:2612.23433": "2026-12-16",
+  "Pieter Abbeel|arxiv:2612.39768": "2026-12-24",
   "Pieter Abbeel|doi:10.1073/pnas.2612366123": "2026-11-06",
   "Pieter Abbeel|doi:10.1177/02783649261488980": "2026-09-30",
   "Pieter Abbeel|doi:10.21203/rs.3.rs-8450746/v1": "2026-07-15",
@@ -2327,6 +2328,7 @@
   "Pieter Abbeel|title:intrinsically motivated humans and agents in open world exploration": "2026-11-06",
   "Pieter Abbeel|title:ladderman learning humanoid perceptive ladder climbing": "2026-07-15",
   "Pieter Abbeel|title:mana dexterous manipulation of articulated tools": "2026-07-15",
+  "Pieter Abbeel|title:mimicnow full coverage large scale motion tracking in minutes via world model curricula": "2026-12-24",
   "Pieter Abbeel|title:qf3 fast flow rl with filtered q gradients": "2026-10-07",
   "Pieter Abbeel|title:reconstruct practice go real guided self improvement for embodied agents": "2026-10-02",
   "Pieter Abbeel|title:sarm2 multi task stage aware reward modeling for self improving robotic manipulation": "2026-07-15",
@@ -3117,12 +3119,18 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Dario Amodei"
+  "arxiv": "Doina Precup"
  },
  "retry": {},
  "paused_until": {
-  "arxiv": "2026-12-24T14:53:14Z"
+  "arxiv": "2026-12-24T18:13:03Z"
  },
  "pending": [],
- "reports": []
+ "reports": [
+  {
+   "id": "430b3823eff4c20b",
+   "title": "🧠 Neue Publikationen (1) – 2026-12-24",
+   "body": "Automatische Abfrage vom **2026-12-24**: **1** neue Publikation(en), einmalig gelistet unter **1** beobachteten Person(en).\n\n_Suchfenster nach Veröffentlichungsdatum: arXiv 14 Tage, OpenAlex 45 Tage. Bereits gemeldete Einträge werden übersprungen; reine Namenssuche kann vereinzelt Fehltreffer (Namensgleichheit) enthalten._\n\n_Gemeinsame Arbeiten erscheinen nur bei der ersten zugeordneten Person in der alphabetischen Report-Reihenfolge; das bezeichnet keine Erstautorenschaft._\n\n### Pieter Abbeel _(foundation-models)_\n\n- **2026-12-23** · [MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula](https://arxiv.org/abs/2612.39768) — arXiv · cs.RO\n\n\n> **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung nicht vollständig durchsucht: arxiv (Wartezeit bis 2026-12-24 18:13 UTC). Ein späterer Lauf setzt die Abfrage an der offenen Stelle fort.\n\n<!-- bigbraintracker-report:430b3823eff4c20b -->\n"
+  }
+ ]
 }
