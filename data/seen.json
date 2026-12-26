@@ -8,6 +8,7 @@
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkktn": "2026-12-22",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkkxr": "2026-12-24",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkkys": "2026-12-24",
+  "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkl1x": "2026-12-26",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkl3z": "2026-12-22",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pklhc": "2026-12-25",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktfm": "2026-12-22",
@@ -24,6 +25,7 @@
   "Aidan Gomez|title:ccdc 2489542 experimental crystal structure determination": "2026-12-22",
   "Aidan Gomez|title:ccdc 2489545 experimental crystal structure determination": "2026-12-24",
   "Aidan Gomez|title:ccdc 2489546 experimental crystal structure determination": "2026-12-24",
+  "Aidan Gomez|title:ccdc 2489549 experimental crystal structure determination": "2026-12-26",
   "Aidan Gomez|title:ccdc 2489551 experimental crystal structure determination": "2026-12-22",
   "Aidan Gomez|title:ccdc 2489563 experimental crystal structure determination": "2026-12-25",
   "Aidan Gomez|title:ccdc 2579151 experimental crystal structure determination": "2026-12-22",
@@ -2376,6 +2378,7 @@
   "Quoc Le|doi:10.1380/ejssnt.2026-018": "2026-12-10",
   "Quoc Le|doi:10.14445/23488379/ijeee-v13i11p106": "2026-12-07",
   "Quoc Le|doi:10.17129/botsci.3906": "2026-09-30",
+  "Quoc Le|doi:10.17632/nt5xd797cn": "2026-12-26",
   "Quoc Le|doi:10.2174/0118715303390623251206133856": "2026-09-16",
   "Quoc Le|doi:10.37569/dalatuniversity.16.3.1724(2026)": "2026-09-30",
   "Quoc Le|doi:10.4018/979-8-2600-1488-2.ch011": "2026-10-09",
@@ -2383,6 +2386,7 @@
   "Quoc Le|doi:10.5281/zenodo.23235445": "2026-10-09",
   "Quoc Le|doi:10.5281/zenodo.25047621": "2026-12-11",
   "Quoc Le|doi:10.54436/jns.2026.06.1277": "2026-11-22",
+  "Quoc Le|doi:10.55766/sujst13687": "2026-12-26",
   "Quoc Le|doi:10.56535/jmpm.v51i11.2406": "2026-12-01",
   "Quoc Le|doi:10.5719/hgeo.2026.202.3": "2026-12-22",
   "Quoc Le|doi:10.58334/vrtc.jtst.vol.015.934": "2026-09-16",
@@ -2423,8 +2427,10 @@
   "Quoc Le|title:optimization of cycle based max pressure control in mixed traffic based on continuous area occupancy": "2026-11-04",
   "Quoc Le|title:otgr audit goi tai lap kiem toan kha nang truy vet du lieu giam sat van hanh cua bon bo du lieu ids": "2026-12-11",
   "Quoc Le|title:pairwise overlapping state lifted lqi control for a four area interconnected load frequency control system": "2026-12-07",
+  "Quoc Le|title:physicochemical and antioxidant properties of longan coconut and tithonia honey": "2026-12-26",
   "Quoc Le|title:physmirror physics aware mirror object generation": "2026-07-15",
   "Quoc Le|title:phytochemical profiling antioxidant glucosidase inhibitory and anti inflammatory activities of grangea maderaspatana essential oil experimental and molecular docking studies": "2026-09-30",
+  "Quoc Le|title:plastome its ribotypes and phylogenetic matrices of wild grape c08 ampelocissus sp from con dao vietnam": "2026-12-26",
   "Quoc Le|title:pseudomembranous invasive tracheobronchial aspergillosis in an apparently immunocompetent patient with necrotizing pneumonia a case report and brief review of the literature": "2026-11-20",
   "Quoc Le|title:residencyrl reinforcement learning in simulated clinical environments": "2026-08-10",
   "Quoc Le|title:size resolved atmospheric elements in southern vietnam source characteristics urban industrial contrasts respiratory deposition and multi pathway health risk assessment": "2026-08-28",
@@ -3121,12 +3127,18 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Jürgen Schmidhuber"
+  "arxiv": "David Spiegelhalter"
  },
  "retry": {},
  "paused_until": {
-  "arxiv": "2026-12-25T18:16:34Z"
+  "arxiv": "2026-12-26T09:24:07Z"
  },
  "pending": [],
- "reports": []
+ "reports": [
+  {
+   "id": "6999ff9e790f3e36",
+   "title": "🧠 Neue Publikationen (3) – 2026-12-26",
+   "body": "Automatische Abfrage vom **2026-12-26**: **3** neue Publikation(en), einmalig gelistet unter **2** beobachteten Person(en).\n\n_Suchfenster nach Veröffentlichungsdatum: arXiv 14 Tage, OpenAlex 45 Tage. Bereits gemeldete Einträge werden übersprungen; reine Namenssuche kann vereinzelt Fehltreffer (Namensgleichheit) enthalten._\n\n_Gemeinsame Arbeiten erscheinen nur bei der ersten zugeordneten Person in der alphabetischen Report-Reihenfolge; das bezeichnet keine Erstautorenschaft._\n\n### Aidan Gomez _(foundation-models)_\n\n- **2026-12-25** · [CCDC 2489549: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkl1x) — OpenAlex · The Cambridge Structural Database\n\n### Quoc Le _(foundation-models)_\n\n- **2026-12-25** · [PHYSICOCHEMICAL AND ANTIOXIDANT PROPERTIES OF LONGAN, COCONUT AND TITHONIA HONEY](https://doi.org/10.55766/sujst13687) — OpenAlex · Suranaree Journal of Science and Technology\n- **2026-12-25** · [Plastome, ITS ribotypes and phylogenetic matrices of wild grape C08 (Ampelocissus sp.) from Con Dao, Vietnam](https://doi.org/10.17632/nt5xd797cn) — OpenAlex · Mendeley Data\n\n\n> **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung nicht vollständig durchsucht: arxiv (Wartezeit bis 2026-12-26 09:24 UTC). Ein späterer Lauf setzt die Abfrage an der offenen Stelle fort.\n\n<!-- bigbraintracker-report:6999ff9e790f3e36 -->\n"
+  }
+ ]
 }
