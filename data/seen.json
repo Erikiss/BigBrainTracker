@@ -3134,11 +3134,5 @@
   "arxiv": "2026-12-26T09:24:07Z"
  },
  "pending": [],
- "reports": [
-  {
-   "id": "6999ff9e790f3e36",
-   "title": "🧠 Neue Publikationen (3) – 2026-12-26",
-   "body": "Automatische Abfrage vom **2026-12-26**: **3** neue Publikation(en), einmalig gelistet unter **2** beobachteten Person(en).\n\n_Suchfenster nach Veröffentlichungsdatum: arXiv 14 Tage, OpenAlex 45 Tage. Bereits gemeldete Einträge werden übersprungen; reine Namenssuche kann vereinzelt Fehltreffer (Namensgleichheit) enthalten._\n\n_Gemeinsame Arbeiten erscheinen nur bei der ersten zugeordneten Person in der alphabetischen Report-Reihenfolge; das bezeichnet keine Erstautorenschaft._\n\n### Aidan Gomez _(foundation-models)_\n\n- **2026-12-25** · [CCDC 2489549: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkl1x) — OpenAlex · The Cambridge Structural Database\n\n### Quoc Le _(foundation-models)_\n\n- **2026-12-25** · [PHYSICOCHEMICAL AND ANTIOXIDANT PROPERTIES OF LONGAN, COCONUT AND TITHONIA HONEY](https://doi.org/10.55766/sujst13687) — OpenAlex · Suranaree Journal of Science and Technology\n- **2026-12-25** · [Plastome, ITS ribotypes and phylogenetic matrices of wild grape C08 (Ampelocissus sp.) from Con Dao, Vietnam](https://doi.org/10.17632/nt5xd797cn) — OpenAlex · Mendeley Data\n\n\n> **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung nicht vollständig durchsucht: arxiv (Wartezeit bis 2026-12-26 09:24 UTC). Ein späterer Lauf setzt die Abfrage an der offenen Stelle fort.\n\n<!-- bigbraintracker-report:6999ff9e790f3e36 -->\n"
-  }
- ]
+ "reports": []
 }
