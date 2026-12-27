@@ -3137,11 +3137,5 @@
   "arxiv": "2026-12-27T10:42:17Z"
  },
  "pending": [],
- "reports": [
-  {
-   "id": "4ead6133c7cfd77d",
-   "title": "🧠 Neue Publikationen (2) – 2026-12-27",
-   "body": "Automatische Abfrage vom **2026-12-27**: **2** neue Publikation(en), einmalig gelistet unter **2** beobachteten Person(en).\n\n_Suchfenster nach Veröffentlichungsdatum: arXiv 14 Tage, OpenAlex 45 Tage. Bereits gemeldete Einträge werden übersprungen; reine Namenssuche kann vereinzelt Fehltreffer (Namensgleichheit) enthalten._\n\n_Gemeinsame Arbeiten erscheinen nur bei der ersten zugeordneten Person in der alphabetischen Report-Reihenfolge; das bezeichnet keine Erstautorenschaft._\n\n### Aidan Gomez _(foundation-models)_\n\n- **2026-12-26** · [CCDC 2489544: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkkwq) — OpenAlex · The Cambridge Structural Database\n\n### Ryo Yamamoto _(interpretability-safety, goodfire)_\n\n- **2026-12-01** · [児童が物語文の主題を表す一文を検討する個人とグループのプロセスの比較](https://doi.org/10.14945/0002002589) — OpenAlex · Institutional Repositories DataBase (IRDB)\n\n\n> **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung nicht vollständig durchsucht: arxiv (Wartezeit bis 2026-12-27 10:42 UTC). Ein späterer Lauf setzt die Abfrage an der offenen Stelle fort.\n\n<!-- bigbraintracker-report:4ead6133c7cfd77d -->\n"
-  }
- ]
+ "reports": []
 }
