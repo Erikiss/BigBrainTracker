@@ -12,6 +12,7 @@
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkkzt": "2026-12-28",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkl1x": "2026-12-26",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkl3z": "2026-12-22",
+  "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkl51": "2026-12-29",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pklhc": "2026-12-25",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktfm": "2026-12-22",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktgn": "2026-12-22",
@@ -19,6 +20,7 @@
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktjq": "2026-12-23",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktkr": "2026-12-23",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktls": "2026-12-24",
+  "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktnv": "2026-12-29",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktqx": "2026-12-23",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktsz": "2026-12-23",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktt0": "2026-12-24",
@@ -31,6 +33,7 @@
   "Aidan Gomez|title:ccdc 2489547 experimental crystal structure determination": "2026-12-28",
   "Aidan Gomez|title:ccdc 2489549 experimental crystal structure determination": "2026-12-26",
   "Aidan Gomez|title:ccdc 2489551 experimental crystal structure determination": "2026-12-22",
+  "Aidan Gomez|title:ccdc 2489553 experimental crystal structure determination": "2026-12-29",
   "Aidan Gomez|title:ccdc 2489563 experimental crystal structure determination": "2026-12-25",
   "Aidan Gomez|title:ccdc 2579151 experimental crystal structure determination": "2026-12-22",
   "Aidan Gomez|title:ccdc 2579152 experimental crystal structure determination": "2026-12-22",
@@ -38,6 +41,7 @@
   "Aidan Gomez|title:ccdc 2579154 experimental crystal structure determination": "2026-12-23",
   "Aidan Gomez|title:ccdc 2579155 experimental crystal structure determination": "2026-12-23",
   "Aidan Gomez|title:ccdc 2579156 experimental crystal structure determination": "2026-12-24",
+  "Aidan Gomez|title:ccdc 2579158 experimental crystal structure determination": "2026-12-29",
   "Aidan Gomez|title:ccdc 2579160 experimental crystal structure determination": "2026-12-23",
   "Aidan Gomez|title:ccdc 2579162 experimental crystal structure determination": "2026-12-23",
   "Aidan Gomez|title:ccdc 2579163 experimental crystal structure determination": "2026-12-24",
@@ -364,6 +368,7 @@
   "Cordelia Schmid|arxiv:2612.12852": "2026-12-09",
   "Cordelia Schmid|arxiv:2612.17766": "2026-12-14",
   "Cordelia Schmid|arxiv:2612.19034": "2026-12-14",
+  "Cordelia Schmid|arxiv:2612.42257": "2026-12-29",
   "Cordelia Schmid|openalex:W7162479339": "2026-12-02",
   "Cordelia Schmid|openalex:W7220876658": "2026-11-11",
   "Cordelia Schmid|title:agents are systems not models rethinking agentic evaluation": "2026-10-02",
@@ -381,6 +386,7 @@
   "Cordelia Schmid|title:plami efficient robot agents for long horizon manipulation": "2026-12-14",
   "Cordelia Schmid|title:rethinking exploration in online rl with diffusion based robot policies": "2026-12-14",
   "Cordelia Schmid|title:roboprogress dense reward prediction with spatio temporal reasoning": "2026-12-09",
+  "Cordelia Schmid|title:slalom streaming localization and long term object mapping from video": "2026-12-29",
   "Cordelia Schmid|title:soft teacher forcing": "2026-10-14",
   "Cordelia Schmid|title:spatially aware world action model via geometric latent diffusion": "2026-09-03",
   "Cordelia Schmid|title:unbiased first order randomized smoothing for differentiable simulators": "2026-12-02",
@@ -1558,6 +1564,7 @@
   "Francis Bach|arxiv:2610.29864": "2026-10-23",
   "Francis Bach|arxiv:2612.02334": "2026-12-02",
   "Francis Bach|arxiv:2612.04473": "2026-12-05",
+  "Francis Bach|arxiv:2612.42330": "2026-12-29",
   "Francis Bach|doi:10.1186/s13040-026-00606-5": "2026-09-19",
   "Francis Bach|doi:10.5281/zenodo.23435597": "2026-10-21",
   "Francis Bach|doi:10.6084/m9.figshare.32827087.v1": "2026-07-15",
@@ -1578,6 +1585,7 @@
   "Francis Bach|title:silent alignment in two layer linear networks a high dimensional perspective": "2026-10-23",
   "Francis Bach|title:simulation data for silent alignment in two layer linear networks a high dimensional perspective": "2026-10-21",
   "Francis Bach|title:the cross entropy gap scaling laws for sign descent and gradient descent": "2026-12-02",
+  "Francis Bach|title:the do no harm contract towards modular updating in machine learning pipelines": "2026-12-29",
   "Francis Bach|title:weighted adjoint matching finetuning flow matching models with time dependent control cost": "2026-10-17",
   "François Chollet|doi:10.1001/jamasurg.2026.1796": "2026-07-15",
   "François Chollet|doi:10.1161/strokeaha.126.057499": "2026-12-24",
@@ -2014,6 +2022,7 @@
   "Michael I. Jordan|arxiv:2610.06432": "2026-10-06",
   "Michael I. Jordan|arxiv:2610.18336": "2026-10-14",
   "Michael I. Jordan|arxiv:2612.04473": "2026-12-04",
+  "Michael I. Jordan|arxiv:2612.42330": "2026-12-29",
   "Michael I. Jordan|doi:10.1007/s11432-026-5134-4": "2026-10-08",
   "Michael I. Jordan|doi:10.1080/01621459.2026.2724031": "2026-08-28",
   "Michael I. Jordan|doi:10.1186/s13059-026-04302-9": "2026-10-29",
@@ -2034,6 +2043,7 @@
   "Michael I. Jordan|title:robust single cell analysis through subsampling reveals hidden naive t cell states in aging": "2026-12-02",
   "Michael I. Jordan|title:strategic feature selection": "2026-07-15",
   "Michael I. Jordan|title:strategic multi agent resource allocation via statistical contracts": "2026-10-14",
+  "Michael I. Jordan|title:the do no harm contract towards modular updating in machine learning pipelines": "2026-12-29",
   "Michael I. Jordan|title:towards accurate model selection in deep unsupervised domain adaptation": "2026-07-15",
   "Michael I. Jordan|title:towards optimal estimators for randomized control trials": "2026-07-29",
   "Michael I. Jordan|title:valid stopping in adaptive generator verifier loops": "2026-10-06",
@@ -2372,6 +2382,7 @@
   "Quoc Le|doi:10.1016/j.ijoes.2026.101583": "2026-12-05",
   "Quoc Le|doi:10.1016/j.nuclphysa.2026.123571": "2026-12-22",
   "Quoc Le|doi:10.1097/md.0000000000050995": "2026-10-10",
+  "Quoc Le|doi:10.1097/md.0000000000051745": "2026-12-29",
   "Quoc Le|doi:10.1108/atsip-05-2026-0037": "2026-09-03",
   "Quoc Le|doi:10.1108/tr-10-2025-1273": "2026-07-22",
   "Quoc Le|doi:10.1183/23120541.00288-2026": "2026-09-03",
@@ -2442,6 +2453,7 @@
   "Quoc Le|title:supplementary material": "2026-08-23",
   "Quoc Le|title:survey of antibiotic resistance of acinetobacter baumannii and pseudomonas aeruginosa at ninh thuan province general hospital in vietnam in 2023": "2026-09-16",
   "Quoc Le|title:the epistemic leader": "2026-10-09",
+  "Quoc Le|title:the hemoglobin albumin lymphocyte platelet halp score as a predictor of 12 month hospitalization in hemodialysis patients": "2026-12-29",
   "Quoc Le|title:the metaverse effect can virtual tourism experiences drive actual visits": "2026-07-22",
   "Quoc Le|title:toward precision nanomedicine via artificial intelligence guided design and prediction": "2026-11-22",
   "Quoc Le|title:transition from m shaped to gaussian fiber alignment governed by inlet orientation in fused filament fabrication": "2026-08-23",
@@ -2508,6 +2520,7 @@
   "Robert Tibshirani|doi:10.5281/zenodo.24701784": "2026-12-04",
   "Robert Tibshirani|doi:10.64898/2026.06.11.731737": "2026-07-15",
   "Robert Tibshirani|doi:10.64898/2026.07.15.26358178": "2026-07-19",
+  "Robert Tibshirani|doi:10.7326/annals-26-01115": "2026-12-29",
   "Robert Tibshirani|title:abstract 18057 multi omic integration improves prediction of cardiorespiratory fitness": "2026-11-08",
   "Robert Tibshirani|title:adapting the masspec pen for noninvasive detection of oral cavity squamous cell carcinoma": "2026-08-05",
   "Robert Tibshirani|title:another look at predicting molecular breast cancer subtypes from the metabric data": "2026-07-27",
@@ -2517,6 +2530,7 @@
   "Robert Tibshirani|title:cugen a gpu accelerated framework for large scale genomics": "2026-07-19",
   "Robert Tibshirani|title:deep single cell immune and signaling profiles predict therapy response in chronic myeloid leukemia within hours": "2026-12-02",
   "Robert Tibshirani|title:dynamic circulating tumor dna an integrated radiogenomic risk model predict outcomes in pediatric high risk hodgkin lymphoma a liquid biopsy study of cog ahod1331": "2026-12-12",
+  "Robert Tibshirani|title:evaluation of adjuvant chemotherapy in early stage node negative non small cell lung cancer a quasi experimental study": "2026-12-29",
   "Robert Tibshirani|title:interpretable and sparse surrogate biomarker discovery": "2026-12-22",
   "Robert Tibshirani|title:mmbu a massive multi modal biomedical understanding benchmark to probe the perception capabilities of vision language models": "2026-07-15",
   "Robert Tibshirani|title:ptlasso pretraining the lasso": "2026-10-29",
@@ -3132,12 +3146,18 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Thomas Fel"
+  "arxiv": "Doina Precup"
  },
  "retry": {},
  "paused_until": {
-  "arxiv": "2026-12-28T22:02:42Z"
+  "arxiv": "2026-12-29T11:25:00Z"
  },
  "pending": [],
- "reports": []
+ "reports": [
+  {
+   "id": "28e9efef182ed3d8",
+   "title": "🧠 Neue Publikationen (6) – 2026-12-29",
+   "body": "Automatische Abfrage vom **2026-12-29**: **6** neue Publikation(en), einmalig gelistet unter **5** beobachteten Person(en).\n\n_Suchfenster nach Veröffentlichungsdatum: arXiv 14 Tage, OpenAlex 45 Tage. Bereits gemeldete Einträge werden übersprungen; reine Namenssuche kann vereinzelt Fehltreffer (Namensgleichheit) enthalten._\n\n_Gemeinsame Arbeiten erscheinen nur bei der ersten zugeordneten Person in der alphabetischen Report-Reihenfolge; das bezeichnet keine Erstautorenschaft._\n\n### Aidan Gomez _(foundation-models)_\n\n- **2026-12-28** · [CCDC 2579158: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2sktnv) — OpenAlex · The Cambridge Structural Database\n- **2026-12-28** · [CCDC 2489553: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkl51) — OpenAlex · The Cambridge Structural Database\n\n### Cordelia Schmid _(computer-vision)_\n\n- **2026-12-25** · [SLALOM: Streaming Localization And Long-term Object Mapping from Video](https://arxiv.org/abs/2612.42257) — arXiv · cs.CV\n\n### Francis Bach _(optimization-mathematics)_\n\n- **2026-12-25** · [The Do-No-Harm Contract: Towards Modular Updating in Machine Learning Pipelines](https://arxiv.org/abs/2612.42330) — arXiv · cs.LG\n\n### Quoc Le _(foundation-models)_\n\n- **2026-12-28** · [The hemoglobin–albumin–lymphocyte–platelet (HALP) score as a predictor of 12-month hospitalization in hemodialysis patients](https://doi.org/10.1097/md.0000000000051745) — OpenAlex · Medicine\n\n### Robert Tibshirani _(causality-statistics)_\n\n- **2026-12-29** · [Evaluation of Adjuvant Chemotherapy in Early-Stage Node-Negative Non–Small Cell Lung Cancer: A Quasi-experimental Study](https://doi.org/10.7326/annals-26-01115) — OpenAlex · Annals of Internal Medicine\n\n\n> **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung nicht vollständig durchsucht: arxiv (Wartezeit bis 2026-12-29 11:25 UTC). Ein späterer Lauf setzt die Abfrage an der offenen Stelle fort.\n\n<!-- bigbraintracker-report:28e9efef182ed3d8 -->\n"
+  }
+ ]
 }
