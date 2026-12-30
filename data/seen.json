@@ -3167,11 +3167,5 @@
   "arxiv": "2026-12-30T11:11:13Z"
  },
  "pending": [],
- "reports": [
-  {
-   "id": "f280799206124e46",
-   "title": "🧠 Neue Publikationen (7) – 2026-12-30",
-   "body": "Automatische Abfrage vom **2026-12-30**: **7** neue Publikation(en), einmalig gelistet unter **4** beobachteten Person(en).\n\n_Suchfenster nach Veröffentlichungsdatum: arXiv 14 Tage, OpenAlex 45 Tage. Bereits gemeldete Einträge werden übersprungen; reine Namenssuche kann vereinzelt Fehltreffer (Namensgleichheit) enthalten._\n\n_Gemeinsame Arbeiten erscheinen nur bei der ersten zugeordneten Person in der alphabetischen Report-Reihenfolge; das bezeichnet keine Erstautorenschaft._\n\n### Aidan Gomez _(foundation-models)_\n\n- **2026-12-29** · [CCDC 2489554: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkl62) — OpenAlex · The Cambridge Structural Database\n- **2026-12-29** · [CCDC 2489550: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkl2y) — OpenAlex · The Cambridge Structural Database\n- **2026-12-29** · [CCDC 2489543: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkkvp) — OpenAlex · The Cambridge Structural Database\n- **2026-12-29** · [CCDC 2489541: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkksm) — OpenAlex · The Cambridge Structural Database\n\n### Fatih Dinc _(interpretability-safety, goodfire)_\n\n- **2026-12-29** · [Spor Yöneticiliği ve Kamu Yönetimi Bölümü Öğrencilerinin İletişim Becerilerinin Bazı Değişkenlere Göre İncelenmesi](https://doi.org/10.55142/jogser.2101389) — OpenAlex · Journal of Global Sport and Education Research\n\n### Fei-Fei Li _(foundation-models, computer-vision)_\n\n- **2026-12-29** · [Dose–Response Metabolomics Reveals Sensitive Molecular Perturbations of Gestational 6:2 Cl-PFESA Exposure: Evidence from Rats and Human Populations](https://doi.org/10.1021/acs.est.6c11804) — OpenAlex · Environmental Science & Technology\n\n### Jürgen Schmidhuber _(foundation-models, theoretical-ai)_\n\n- **2026-12-29** · [The Canonical Subspace Hypothesis: A Persistent Low-Rank Geometry for LLM Generation](https://arxiv.org/abs/2612.46713) — arXiv · cs.AI\n\n\n> **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung nicht vollständig durchsucht: arxiv (Wartezeit bis 2026-12-30 11:11 UTC). Ein späterer Lauf setzt die Abfrage an der offenen Stelle fort.\n\n<!-- bigbraintracker-report:f280799206124e46 -->\n"
-  }
- ]
+ "reports": []
 }
