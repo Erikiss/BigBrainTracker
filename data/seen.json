@@ -15,6 +15,7 @@
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkl1x": "2026-12-26",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkl2y": "2026-12-30",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkl3z": "2026-12-22",
+  "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkl40": "2026-12-31",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkl51": "2026-12-29",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkl62": "2026-12-30",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pklhc": "2026-12-25",
@@ -24,6 +25,7 @@
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktjq": "2026-12-23",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktkr": "2026-12-23",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktls": "2026-12-24",
+  "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktmt": "2026-12-31",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktnv": "2026-12-29",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktqx": "2026-12-23",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktsz": "2026-12-23",
@@ -40,6 +42,7 @@
   "Aidan Gomez|title:ccdc 2489549 experimental crystal structure determination": "2026-12-26",
   "Aidan Gomez|title:ccdc 2489550 experimental crystal structure determination": "2026-12-30",
   "Aidan Gomez|title:ccdc 2489551 experimental crystal structure determination": "2026-12-22",
+  "Aidan Gomez|title:ccdc 2489552 experimental crystal structure determination": "2026-12-31",
   "Aidan Gomez|title:ccdc 2489553 experimental crystal structure determination": "2026-12-29",
   "Aidan Gomez|title:ccdc 2489554 experimental crystal structure determination": "2026-12-30",
   "Aidan Gomez|title:ccdc 2489563 experimental crystal structure determination": "2026-12-25",
@@ -49,6 +52,7 @@
   "Aidan Gomez|title:ccdc 2579154 experimental crystal structure determination": "2026-12-23",
   "Aidan Gomez|title:ccdc 2579155 experimental crystal structure determination": "2026-12-23",
   "Aidan Gomez|title:ccdc 2579156 experimental crystal structure determination": "2026-12-24",
+  "Aidan Gomez|title:ccdc 2579157 experimental crystal structure determination": "2026-12-31",
   "Aidan Gomez|title:ccdc 2579158 experimental crystal structure determination": "2026-12-29",
   "Aidan Gomez|title:ccdc 2579160 experimental crystal structure determination": "2026-12-23",
   "Aidan Gomez|title:ccdc 2579162 experimental crystal structure determination": "2026-12-23",
@@ -65,6 +69,8 @@
   "Aiden Swann|title:multi dimensional featurizers yield fine grained steering and data shaping in robot foundation models": "2026-11-16",
   "Albert Gu|arxiv:2607.25357": "2026-07-29",
   "Albert Gu|arxiv:2612.06276": "2026-12-05",
+  "Albert Gu|arxiv:2612.49109": "2026-12-31",
+  "Albert Gu|title:learning when to forget at long contexts": "2026-12-31",
   "Albert Gu|title:not every token deserves softmax": "2026-12-05",
   "Albert Gu|title:raven high recall sequence modeling with sparse memory routing": "2026-07-29",
   "Alexei Efros|arxiv:2607.14645": "2026-07-17",
@@ -311,6 +317,8 @@
   "Chelsea Finn|arxiv:2612.16126": "2026-12-11",
   "Chelsea Finn|arxiv:2612.29411": "2026-12-18",
   "Chelsea Finn|arxiv:2612.31577": "2026-12-22",
+  "Chelsea Finn|arxiv:2612.48606": "2026-12-31",
+  "Chelsea Finn|arxiv:2612.49083": "2026-12-31",
   "Chelsea Finn|doi:10.1109/lra.2026.3752306": "2026-12-05",
   "Chelsea Finn|doi:10.25740/bc593xk6743": "2026-07-15",
   "Chelsea Finn|doi:10.25740/xz811gf4412": "2026-12-09",
@@ -331,6 +339,8 @@
   "Chelsea Finn|title:live imitation robot learning in minutes": "2026-12-11",
   "Chelsea Finn|title:llm as a verifier a general purpose verification framework": "2026-07-15",
   "Chelsea Finn|title:longcontextvla scaling robot memory to hundreds of images via reasoning": "2026-12-05",
+  "Chelsea Finn|title:memi reverse engineering what robots should remember": "2026-12-31",
+  "Chelsea Finn|title:meta rubrics learning to discover rubrics at deployment for efficient task adaptation": "2026-12-31",
   "Chelsea Finn|title:mulligan performance guided data collection for efficient on robot learning": "2026-10-06",
   "Chelsea Finn|title:pre training visual dexterity in simulation": "2026-08-20",
   "Chelsea Finn|title:q learning with world models": "2026-08-20",
@@ -1808,6 +1818,7 @@
   "Jürgen Schmidhuber|arxiv:2612.10880": "2026-12-09",
   "Jürgen Schmidhuber|arxiv:2612.37003": "2026-12-23",
   "Jürgen Schmidhuber|arxiv:2612.46713": "2026-12-30",
+  "Jürgen Schmidhuber|arxiv:2612.47265": "2026-12-31",
   "Jürgen Schmidhuber|doi:10.20944/preprints202610.1532.v1": "2026-10-18",
   "Jürgen Schmidhuber|doi:10.21437/interspeech.2026-2499": "2026-11-04",
   "Jürgen Schmidhuber|doi:10.48448/af5t-jm75": "2026-11-21",
@@ -1822,6 +1833,7 @@
   "Jürgen Schmidhuber|title:how much can we trust llm search agents measuring endorsement vulnerability to web content manipulation": "2026-07-15",
   "Jürgen Schmidhuber|title:hybrid advantage estimation with unified critic for vlm agentic reinforcement learning": "2026-07-29",
   "Jürgen Schmidhuber|title:jevgpt thinking fast and slow in autonomous research": "2026-10-14",
+  "Jürgen Schmidhuber|title:looped rsi when the consolidated whole is greater than the sum of its parts": "2026-12-31",
   "Jürgen Schmidhuber|title:oasis online anchor calibrated self improvement system": "2026-11-21",
   "Jürgen Schmidhuber|title:pathos evaluating emotional narration in llm generated long form news": "2026-12-09",
   "Jürgen Schmidhuber|title:predictive semantic safety from visual physical reasoning to safety critical control": "2026-09-29",
@@ -1960,6 +1972,7 @@
   "Marcus Hutter|arxiv:2609.34458": "2026-09-29",
   "Marcus Hutter|arxiv:2609.35618": "2026-09-29",
   "Marcus Hutter|arxiv:2612.27053": "2026-12-17",
+  "Marcus Hutter|arxiv:2612.47696": "2026-12-31",
   "Marcus Hutter|doi:10.1016/j.physd.2026.135371": "2026-08-16",
   "Marcus Hutter|doi:10.1016/j.physd.2026.135504": "2026-11-21",
   "Marcus Hutter|doi:10.1016/j.physd.2026.135539": "2026-12-15",
@@ -1988,6 +2001,7 @@
   "Marcus Hutter|title:game theory foundation models": "2026-12-15",
   "Marcus Hutter|title:koopman and transfer operators on kolmogorov rkhss and solomonoff gaussian hilbert spaces": "2026-12-11",
   "Marcus Hutter|title:learning stabilization entropy a control theoretic framework for quantifying training complexity": "2026-11-21",
+  "Marcus Hutter|title:pre generation readout of retrieved answer content in decoder only language models": "2026-12-31",
   "Marcus Hutter|title:retrodicting chaotic systems an algorithmic information theory approach": "2026-11-03",
   "Marcus Hutter|title:search and learn faster by rerooting levin tree search": "2026-12-17",
   "Marcus Hutter|title:time series correlations and kolmogorov complexity a hausdorff dimension perspective": "2026-07-19",
@@ -2856,7 +2870,9 @@
   "Tal Haklay|arxiv:2611.07071": "2026-11-17",
   "Tal Haklay|arxiv:2611.23112": "2026-11-18",
   "Tal Haklay|arxiv:2611.26832": "2026-11-23",
+  "Tal Haklay|arxiv:2612.48158": "2026-12-31",
   "Tal Haklay|title:causal analysis of robot foundation models enables efficiency gains": "2026-11-24",
+  "Tal Haklay|title:detecting and mitigating confabulation in long form biomedical summaries": "2026-12-31",
   "Tal Haklay|title:large scale neuron community discovery reveals neuron sparse behaviors in language models": "2026-11-18",
   "Tal Haklay|title:neural geometry as a learning signal": "2026-11-23",
   "Tal Haklay|title:shaping monitoring models through their internal representations": "2026-11-17",
@@ -3160,12 +3176,18 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Jason Wei"
+  "arxiv": "David Bau"
  },
  "retry": {},
  "paused_until": {
-  "arxiv": "2026-12-30T18:57:24Z"
+  "arxiv": "2026-12-31T11:14:03Z"
  },
  "pending": [],
- "reports": []
+ "reports": [
+  {
+   "id": "a0d872c51365f192",
+   "title": "🧠 Neue Publikationen (8) – 2026-12-31",
+   "body": "Automatische Abfrage vom **2026-12-31**: **8** neue Publikation(en), einmalig gelistet unter **6** beobachteten Person(en).\n\n_Suchfenster nach Veröffentlichungsdatum: arXiv 14 Tage, OpenAlex 45 Tage. Bereits gemeldete Einträge werden übersprungen; reine Namenssuche kann vereinzelt Fehltreffer (Namensgleichheit) enthalten._\n\n_Gemeinsame Arbeiten erscheinen nur bei der ersten zugeordneten Person in der alphabetischen Report-Reihenfolge; das bezeichnet keine Erstautorenschaft._\n\n### Aidan Gomez _(foundation-models)_\n\n- **2026-12-30** · [CCDC 2579157: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2sktmt) — OpenAlex · The Cambridge Structural Database\n- **2026-12-30** · [CCDC 2489552: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkl40) — OpenAlex · The Cambridge Structural Database\n\n### Albert Gu _(foundation-models)_\n\n- **2026-12-30** · [Learning When to Forget at Long Contexts](https://arxiv.org/abs/2612.49109) — arXiv · cs.LG\n\n### Chelsea Finn _(foundation-models)_\n\n- **2026-12-30** · [Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation](https://arxiv.org/abs/2612.49083) — arXiv · cs.LG\n- **2026-12-30** · [MEMI: Reverse-Engineering What Robots Should Remember](https://arxiv.org/abs/2612.48606) — arXiv · cs.RO\n\n### Jürgen Schmidhuber _(foundation-models, theoretical-ai)_\n\n- **2026-12-29** · [Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts](https://arxiv.org/abs/2612.47265) — arXiv · cs.AI\n\n### Marcus Hutter _(theoretical-ai)_\n\n- **2026-12-30** · [Pre-generation Readout of Retrieved Answer Content in Decoder-Only Language Models](https://arxiv.org/abs/2612.47696) — OpenAlex · arXiv\n\n### Tal Haklay _(interpretability-safety, goodfire)_\n\n- **2026-12-30** · [Detecting and Mitigating Confabulation in Long-Form Biomedical Summaries](https://arxiv.org/abs/2612.48158) — OpenAlex · arXiv\n\n\n> **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung nicht vollständig durchsucht: arxiv (Wartezeit bis 2026-12-31 11:14 UTC). Ein späterer Lauf setzt die Abfrage an der offenen Stelle fort.\n\n<!-- bigbraintracker-report:a0d872c51365f192 -->\n"
+  }
+ ]
 }

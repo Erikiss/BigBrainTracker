@@ -1,8 +1,8 @@
-# 🧠 Neue Publikationen (7) – 2026-12-30
+# 🧠 Neue Publikationen (8) – 2026-12-31
 
-_Letzter Lauf mit Funden: 2026-12-30 10:44 UTC – erzeugt von [daily-check](.github/workflows/daily-check.yml)._
+_Letzter Lauf mit Funden: 2026-12-31 10:47 UTC – erzeugt von [daily-check](.github/workflows/daily-check.yml)._
 
-Automatische Abfrage vom **2026-12-30**: **7** neue Publikation(en), einmalig gelistet unter **4** beobachteten Person(en).
+Automatische Abfrage vom **2026-12-31**: **8** neue Publikation(en), einmalig gelistet unter **6** beobachteten Person(en).
 
 _Suchfenster nach Veröffentlichungsdatum: arXiv 14 Tage, OpenAlex 45 Tage. Bereits gemeldete Einträge werden übersprungen; reine Namenssuche kann vereinzelt Fehltreffer (Namensgleichheit) enthalten._
 
@@ -10,22 +10,29 @@ _Gemeinsame Arbeiten erscheinen nur bei der ersten zugeordneten Person in der al
 
 ### Aidan Gomez _(foundation-models)_
 
-- **2026-12-29** · [CCDC 2489554: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkl62) — OpenAlex · The Cambridge Structural Database
-- **2026-12-29** · [CCDC 2489550: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkl2y) — OpenAlex · The Cambridge Structural Database
-- **2026-12-29** · [CCDC 2489543: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkkvp) — OpenAlex · The Cambridge Structural Database
-- **2026-12-29** · [CCDC 2489541: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkksm) — OpenAlex · The Cambridge Structural Database
+- **2026-12-30** · [CCDC 2579157: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2sktmt) — OpenAlex · The Cambridge Structural Database
+- **2026-12-30** · [CCDC 2489552: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkl40) — OpenAlex · The Cambridge Structural Database
 
-### Fatih Dinc _(interpretability-safety, goodfire)_
+### Albert Gu _(foundation-models)_
 
-- **2026-12-29** · [Spor Yöneticiliği ve Kamu Yönetimi Bölümü Öğrencilerinin İletişim Becerilerinin Bazı Değişkenlere Göre İncelenmesi](https://doi.org/10.55142/jogser.2101389) — OpenAlex · Journal of Global Sport and Education Research
+- **2026-12-30** · [Learning When to Forget at Long Contexts](https://arxiv.org/abs/2612.49109) — arXiv · cs.LG
 
-### Fei-Fei Li _(foundation-models, computer-vision)_
+### Chelsea Finn _(foundation-models)_
 
-- **2026-12-29** · [Dose–Response Metabolomics Reveals Sensitive Molecular Perturbations of Gestational 6:2 Cl-PFESA Exposure: Evidence from Rats and Human Populations](https://doi.org/10.1021/acs.est.6c11804) — OpenAlex · Environmental Science & Technology
+- **2026-12-30** · [Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation](https://arxiv.org/abs/2612.49083) — arXiv · cs.LG
+- **2026-12-30** · [MEMI: Reverse-Engineering What Robots Should Remember](https://arxiv.org/abs/2612.48606) — arXiv · cs.RO
 
 ### Jürgen Schmidhuber _(foundation-models, theoretical-ai)_
 
-- **2026-12-29** · [The Canonical Subspace Hypothesis: A Persistent Low-Rank Geometry for LLM Generation](https://arxiv.org/abs/2612.46713) — arXiv · cs.AI
+- **2026-12-29** · [Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts](https://arxiv.org/abs/2612.47265) — arXiv · cs.AI
+
+### Marcus Hutter _(theoretical-ai)_
+
+- **2026-12-30** · [Pre-generation Readout of Retrieved Answer Content in Decoder-Only Language Models](https://arxiv.org/abs/2612.47696) — OpenAlex · arXiv
+
+### Tal Haklay _(interpretability-safety, goodfire)_
+
+- **2026-12-30** · [Detecting and Mitigating Confabulation in Long-Form Biomedical Summaries](https://arxiv.org/abs/2612.48158) — OpenAlex · arXiv
 
 
-> **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung nicht vollständig durchsucht: arxiv (Wartezeit bis 2026-12-30 11:11 UTC). Ein späterer Lauf setzt die Abfrage an der offenen Stelle fort.
+> **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung nicht vollständig durchsucht: arxiv (Wartezeit bis 2026-12-31 11:14 UTC). Ein späterer Lauf setzt die Abfrage an der offenen Stelle fort.
