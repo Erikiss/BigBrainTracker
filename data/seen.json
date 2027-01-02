@@ -20,6 +20,8 @@
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkl51": "2026-12-29",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkl62": "2026-12-30",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pklhc": "2026-12-25",
+  "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pklkf": "2027-01-02",
+  "Aidan Gomez|doi:10.5517/ccdc.csd.cc2pkllg": "2027-01-02",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktfm": "2026-12-22",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2sktgn": "2026-12-22",
   "Aidan Gomez|doi:10.5517/ccdc.csd.cc2skthp": "2026-12-22",
@@ -48,6 +50,8 @@
   "Aidan Gomez|title:ccdc 2489553 experimental crystal structure determination": "2026-12-29",
   "Aidan Gomez|title:ccdc 2489554 experimental crystal structure determination": "2026-12-30",
   "Aidan Gomez|title:ccdc 2489563 experimental crystal structure determination": "2026-12-25",
+  "Aidan Gomez|title:ccdc 2489565 experimental crystal structure determination": "2027-01-02",
+  "Aidan Gomez|title:ccdc 2489566 experimental crystal structure determination": "2027-01-02",
   "Aidan Gomez|title:ccdc 2579151 experimental crystal structure determination": "2026-12-22",
   "Aidan Gomez|title:ccdc 2579152 experimental crystal structure determination": "2026-12-22",
   "Aidan Gomez|title:ccdc 2579153 experimental crystal structure determination": "2026-12-22",
@@ -1797,11 +1801,13 @@
   "John Duchi|arxiv:2612.10912": "2026-12-08",
   "John Duchi|doi:10.1080/01621459.2026.2744433": "2026-10-10",
   "John Duchi|doi:10.1214/26-aoas2215": "2026-09-30",
+  "John Duchi|doi:10.17605/osf.io/4wr2q": "2027-01-02",
   "John Duchi|doi:10.25740/cg760qp0368": "2026-09-10",
   "John Duchi|doi:10.25740/tj546hm6215": "2026-07-15",
   "John Duchi|doi:10.25740/ys987nd5770": "2026-09-10",
   "John Duchi|doi:10.5281/zenodo.23908899": "2026-11-04",
   "John Duchi|title:analysis code for what s old is new improved learning from small group tutorials": "2026-11-04",
+  "John Duchi|title:evaluation of tutorials in post secondary education": "2027-01-02",
   "John Duchi|title:finding a stationary point of a stochastic convex problem": "2026-07-15",
   "John Duchi|title:finite sample nonparametric mean tests leave one out duality and asymptotic optimality": "2026-09-07",
   "John Duchi|title:high dimensional asymptotics of empirical risk minimization beyond convexity gaussianity and single index structure": "2026-07-15",
@@ -2296,6 +2302,7 @@
   "Percy Liang|arxiv:2612.28402": "2026-12-18",
   "Percy Liang|doi:10.1145/3805689.3812400": "2026-07-15",
   "Percy Liang|doi:10.1201/9781003471165-2": "2026-08-30",
+  "Percy Liang|doi:10.17605/osf.io/4wr2q": "2027-01-02",
   "Percy Liang|doi:10.21203/rs.3.rs-9918418/v1": "2026-07-15",
   "Percy Liang|doi:10.25740/dn179pk0699": "2026-08-23",
   "Percy Liang|doi:10.25740/xm615xz3784": "2026-12-08",
@@ -2308,6 +2315,7 @@
   "Percy Liang|title:decodingtrust agent platform dtap a controllable and interactive red teaming platform for ai agents": "2026-07-15",
   "Percy Liang|title:delusioneval measuring delusion linked behaviors in ai chatbots": "2026-08-06",
   "Percy Liang|title:economic evaluations of language models": "2026-07-26",
+  "Percy Liang|title:evaluation of tutorials in post secondary education": "2027-01-02",
   "Percy Liang|title:extractable memorization from first principles": "2026-07-15",
   "Percy Liang|title:fantastic pretraining optimizers and where to find them ii hyperball optimization": "2026-07-15",
   "Percy Liang|title:flare ai flaw reporting for ai": "2026-07-15",
@@ -3204,12 +3212,18 @@
   "Zoubin Ghahramani|title:predicting transcriptional responses to diverse perturbations with cellgemma": "2026-12-08"
  },
  "scan_cursors": {
-  "arxiv": "Alec Radford"
+  "arxiv": "Ryo Yamamoto"
  },
  "retry": {},
  "paused_until": {
-  "arxiv": "2027-01-01T19:27:58Z"
+  "arxiv": "2027-01-02T10:49:04Z"
  },
  "pending": [],
- "reports": []
+ "reports": [
+  {
+   "id": "5d0246a221743b21",
+   "title": "🧠 Neue Publikationen (3) – 2027-01-02",
+   "body": "Automatische Abfrage vom **2027-01-02**: **3** neue Publikation(en), einmalig gelistet unter **2** beobachteten Person(en).\n\n_Suchfenster nach Veröffentlichungsdatum: arXiv 14 Tage, OpenAlex 45 Tage. Bereits gemeldete Einträge werden übersprungen; reine Namenssuche kann vereinzelt Fehltreffer (Namensgleichheit) enthalten._\n\n_Gemeinsame Arbeiten erscheinen nur bei der ersten zugeordneten Person in der alphabetischen Report-Reihenfolge; das bezeichnet keine Erstautorenschaft._\n\n### Aidan Gomez _(foundation-models)_\n\n- **2027-01-01** · [CCDC 2489566: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pkllg) — OpenAlex · The Cambridge Structural Database\n- **2027-01-01** · [CCDC 2489565: Experimental Crystal Structure Determination](https://doi.org/10.5517/ccdc.csd.cc2pklkf) — OpenAlex · The Cambridge Structural Database\n\n### John Duchi _(optimization-mathematics)_\n\n- **2027-01-01** · [Evaluation of Tutorials in Post-Secondary Education](https://doi.org/10.17605/osf.io/4wr2q) — OpenAlex · Open Science Framework\n\n\n> **Teilweise Abfrage:** Wegen einer Zugriffsbeschränkung nicht vollständig durchsucht: arxiv (Wartezeit bis 2027-01-02 10:49 UTC). Ein späterer Lauf setzt die Abfrage an der offenen Stelle fort.\n\n<!-- bigbraintracker-report:5d0246a221743b21 -->\n"
+  }
+ ]
 }
